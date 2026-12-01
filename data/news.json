@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-30T12:01:52.734Z",
+  "generatedAt": "2026-12-01T19:43:18.542Z",
   "timezone": "Asia/Kolkata",
   "provider": "Google News RSS public search feeds",
-  "itemCount": 191,
-  "todayCount": 13,
+  "itemCount": 196,
+  "todayCount": 17,
   "streamCount": 34,
-  "successfulStreams": 27,
+  "successfulStreams": 34,
   "note": "Public web news discovery, not a complete record of all online or offline information. Tone and priority are keyword triage labels, not verified conclusions. Review original sources.",
   "streams": [
     {
@@ -20,9 +20,8 @@
     },
     {
       "label": "undefined · undefined",
-      "status": "failed",
-      "items": 0,
-      "error": "HTTP 429"
+      "status": "ok",
+      "items": 0
     },
     {
       "label": "undefined · undefined",
@@ -71,72 +70,8 @@
     },
     {
       "label": "undefined · undefined",
-      "status": "failed",
-      "items": 0,
-      "error": "HTTP 429"
-    },
-    {
-      "label": "undefined · undefined",
       "status": "ok",
-      "items": 7
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "failed",
-      "items": 0,
-      "error": "HTTP 429"
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "failed",
-      "items": 0,
-      "error": "HTTP 429"
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "failed",
-      "items": 0,
-      "error": "HTTP 429"
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 3
+      "items": 2
     },
     {
       "label": "undefined · undefined",
@@ -145,9 +80,18 @@
     },
     {
       "label": "undefined · undefined",
-      "status": "failed",
-      "items": 0,
-      "error": "HTTP 429"
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
     },
     {
       "label": "undefined · undefined",
@@ -156,14 +100,38 @@
     },
     {
       "label": "undefined · undefined",
-      "status": "failed",
-      "items": 0,
-      "error": "HTTP 429"
+      "status": "ok",
+      "items": 3
     },
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 1
+      "items": 3
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 3
     },
     {
       "label": "undefined · undefined",
@@ -183,17 +151,156 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
       "items": 3
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 6
     }
   ],
   "todayItems": [
     {
+      "id": "73321ff3",
+      "title": "SEBI eyes faster REIT, InvIT listings to accelerate asset monetisation; reduce listing timeline to T+3 - The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWFlfZDRRQ244am5ESElYbktmRllyS2xKUTJqdEJOMVlQd0dpMF9QbmJJYjNqdTJ4cnNRQUdvV3kyOFh5N3dPRjhya08xOUVidHVYeDVMcVMtVTVwSFB5NHBuUUhSXzIzb0VieFlpci1HaDJsZG5TRGhmMlJTb0twM3dJcDVnYnE4OTRSVUQ3aEpCRFBhbjFXZm9aRkREbmtPSlNoRGx6UlhvQWhyWnpOY3JoYjVDcjcxSzV5enY5Zm05eDhYZUFSeGI2M3lFd0hJa1ZuWTlLYkQ1Wk01OXdkWjZDZXkyVUh6VHVxSzU3VdIB7wFBVV95cUxNWFlfZDRRQ244am5ESElYbktmRllyS2xKUTJqdEJOMVlQd0dpMF9QbmJJYjNqdTJ4cnNRQUdvV3kyOFh5N3dPRjhya08xOUVidHVYeDVMcVMtVTVwSFB5NHBuUUhSXzIzb0VieFlpci1HaDJsZG5TRGhmMlJTb0twM3dJcDVnYnE4OTRSVUQ3aEpCRFBhbjFXZm9aRkREbmtPSlNoRGx6UlhvQWhyWnpOY3JoYjVDcjcxSzV5enY5Zm05eDhYZUFSeGI2M3lFd0hJa1ZuWTlLYkQ1Wk01OXdkWjZDZXkyVUh6VHVxSzU3VQ?oc=5",
+      "description": "SEBI eyes faster REIT, InvIT listings to accelerate asset monetisation; reduce listing timeline to T+3 &nbsp;&nbsp; The Hindu",
+      "source": "The Hindu",
+      "publishedAt": "2026-12-01T13:53:51.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "f55c2a03",
+      "title": "Sebi plans faster listings for REIT and InvIT market - Urban Acres",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByUjNxb3lPQ0ZMb3p0VkFkSDJ2U0Zvc1NOWTZHWWloMXFIS2RMRjdkeElFblhTcnFZX19NSmQza0ZnR2RwWDVhLVkzRFNpNTRCMTBQS21RaUZZOTFqdHlWZjgzODNyWW9HVjY0RXNMXzQ0QUpndDlsUFhn?oc=5",
+      "description": "Sebi plans faster listings for REIT and InvIT market &nbsp;&nbsp; Urban Acres",
+      "source": "Urban Acres",
+      "publishedAt": "2026-12-01T13:07:32.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "a7ac97dc",
+      "title": "India's REIT, InvIT market scales Rs 10.5 lakh crore; Sebi eyes next phase of growth - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNMWFMNi1MaTZHcTI3RVNEelVUNTRKMHNCQnlrWGJGdlpRUWozZjJhb19CRVEzZHRaMVBtQlZyZ0tIREpyTVhNUXh1ZTh3Vnl5N1dpUDF3aGY3UTFFckkzX095OXg4eTB4MHh1WFdDVFdJRUpXVU12NGdZcnJBd0JYcjZaWENXa0E0U0tqdjhBaE02TGlyN3l5YkRFczFySEZweU82N2h3ZjJfemRDUHFoeVV4QzdGTGJ5VU93Z3U2YjZxalhGSzY5V3l1QTV0djA4QnFRUmNsTDNJSzlXN1ZqM3NpSm1sNjg5TlY3RHpqUmthYmpUa0dza0o0eXYzbXV6VVZsdzZn0gGLAkFVX3lxTE1iNWRlamZaZzZBekVlMFBId2xEdTdoRFhDZFBuNExtRmc3QVQ1Njk0R2t4NnpQVUpYZVBWcG9pZlo2c2FOWFR2dURzeHRoUVlCdlRuSnBTYlZqRlRhN0psV3dQNXFmaTlrOGV2aXhzQkdFdDZ1Q2tleHF6SmFVOFdtWGIyZnE0enJzTlU1Z1VuY1Z1SWtGdEs1VTl1X0pRZnNweGRsRnI3b3Z4aHJXWjFuLW50U1RnWlN5Y0tTc28yUVlhTFlEQm1GSGoybDJUdDFyUzZUSVVhLVk5cmZjeTB2bjhXSjJqak1wd0hFN2g1VEJHc0cxV0U0RDlhV19sd3k2TFR1TmFMWUY4bw?oc=5",
+      "description": "India's REIT, InvIT market scales Rs 10.5 lakh crore; Sebi eyes next phase of growth &nbsp;&nbsp; The Economic Times",
+      "source": "The Economic Times",
+      "publishedAt": "2026-12-01T12:40:05.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "2a01bc00",
+      "title": "SEBI Plans Faster REIT and InvIT Listings, Regulatory Reforms - SMEStreet",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ1lQRVFsb19xbDgtcUtpcmhJV3BGNVpxUlF1UHYxOUk0bWp6TlNJVG9ReVhDSWxJci12dmNvbTByTnhlSEc0ZDQ2SzRHZmRGZndOWXFXbWpNQUo3QTFWZ0tHWUVHM3RQbktIY3BNZk9Idk9XeHNSbjFLR05RaG1lbXQyYTdpaDVYbThEbXFacXctWXRDLXQtdnd3Q1Jzd9IBngFBVV95cUxOZ1lQRVFsb19xbDgtcUtpcmhJV3BGNVpxUlF1UHYxOUk0bWp6TlNJVG9ReVhDSWxJci12dmNvbTByTnhlSEc0ZDQ2SzRHZmRGZndOWXFXbWpNQUo3QTFWZ0tHWUVHM3RQbktIY3BNZk9Idk9XeHNSbjFLR05RaG1lbXQyYTdpaDVYbThEbXFacXctWXRDLXQtdnd3Q1Jzdw?oc=5",
+      "description": "SEBI Plans Faster REIT and InvIT Listings, Regulatory Reforms &nbsp;&nbsp; SMEStreet",
+      "source": "SMEStreet",
+      "publishedAt": "2026-12-01T12:14:37.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "e80b0115",
+      "title": "Embassy Developments sells homes worth ₹1,600 cr at Worli luxury project - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMVk2am9CQmtiZ3RTdk1xMGctRlI4dzN6Y19QM3JMSXJkaHRCakVnS05PT3NGTFk1QkFZTDNJeE9WM1Y2aUVrM1dQR2dfTmhsV1pTT3ZoN2VIVkkyaTlNdjBaQmVta3V5dFBIZmxKa19oNGNQSy12cW5oTUpxSDkycWFZTzIxY01VV1MxdU5ZYjV3UUU3dWtZNHdYMlN4ejVhc09hQmp3MGVHcmJDYUZlZm5hekJTd0RDOXJ1T2lzUFZKOFctT1lncDE5blhTQlVzaTgxQ1ZB0gHbAUFVX3lxTE9ZcEdSZjZOUzhRV0xqVGdYTWhjSzg0TXpCV2k5dWNMQ1BBTGNlVVpCVl9xZjkxSXNwcDNhcGtUdUZabXBuTVFLVUR0Nmo2Tk9fdjFyY19pOVdQbEg3c25yT1RaaUZkTzk3akNEdlVPMzhaTklvSGcyMVl5ekxvYVM2cnlodW5pdEY5bTk3d3FZWVQySzI0QkpfUlF4VFdtYTJ4UDlHclFHdnVXcDZUc2VUS05SclkwTEllcEJzRWFPNS1ZZEQzZWdRY2ZBVXVPbjRDZzdCRW54N3lkYw?oc=5",
+      "description": "Embassy Developments sells homes worth ₹1,600 cr at Worli luxury project &nbsp;&nbsp; Business Standard",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-01T11:46:30.000Z",
+      "city": "Bengaluru",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Embassy Developments"
+      ],
+      "stream": "projects"
+    },
+    {
+      "id": "6f8e388a",
+      "title": "SEBI plans faster REIT and InvIT listings, simpler rights issues: What could change for investors - Business Today",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPdGNlRGxhWnVWTTBvamUtRmVuMVhRNHFBQW1fcTlJVzlIS1dOTE03WVNnUjVjY0IyNlhrUG00WTY5OTd4LWZvRG1QMngxQVhUczh4T0ZWb25JRDFJMy1zOFZjODFTSl9UQmQ5Q0VSRGJvX09iemxUUlBueW9Jci1SX1RNMy1PUXBYanRvcTRVS3ZGbC1MQjhDTTAzUy1rRWNvTV93UENEd1RDTmstNHdTMDNDZEVjbFZKXzFRcEtFeUEtNGxKS1V4NHlPZ0ViS3dfeVEtc1A1ekFRUHRWREhhU2ZRdUZ3eUxlTE5zdEVNRlRzbGJsNFFhTtIB_gFBVV95cUxOMFJGWHVteWV1QjZiOUlCSi1nQl9Bdy0tVE9yZ044OVFhRTJLeFd6eTFNZDBWM2R4V0F6YUk0V1FTU0VZaEhjQklqdWEwREw2aEkyQlE3M18xUlVycHdKcl80X2s3M3dDOXNLYks2WktKcVZIaEtUcU9FbzFReGc4bXA3SlBFc3RfOHdnUVY2N1JJYmpBN21XWmFPMDd4dll1WkdYQWZCQm41QXItN1g0TnRmalZQQXVmdnZSZ3BieVFfbFRYZG5paWpZMGdBNDFGM3RGMUlwcU94eHJYYkw1cHJCZHZKelJKZ2hpcGJJOFVlZkZLWGdtSmUwX3VQQQ?oc=5",
+      "description": "SEBI plans faster REIT and InvIT listings, simpler rights issues: What could change for investors &nbsp;&nbsp; Business Today",
+      "source": "Business Today",
+      "publishedAt": "2026-12-01T10:43:44.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "ff9fe1ad",
+      "title": "SEBI targets faster REIT listing timelines in India - Urban Acres",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1pUFo0T3BNUjJFb3NFOFZnSVljQ2ZlcHJ3aWozaFFYQnVFdDdad0c4Qm9lcFFaemNVeUMyV2UxWEY2U2lpblBYekUtNmtsRjUzcEpQdWxCQXNIeVZLWlozbzRqVWZ6VHNLZW5FNXBDRnpiYWl0VFZBSTRn?oc=5",
+      "description": "SEBI targets faster REIT listing timelines in India &nbsp;&nbsp; Urban Acres",
+      "source": "Urban Acres",
+      "publishedAt": "2026-12-01T08:36:52.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "37f4ff0b",
+      "title": "Kalyani Nagar, Pune Property Guide 2026: Property Prices, Connectivity, Lifestyle and What Homebuyers Should Check - Pune Mirror",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPOUFjcGpMZzZ1anRoeDdkWExkS0J3SkFzNjVmbjhzT0tGMzdKcWhYMHA5aUFvSHBNdG44MDlhcWZpQkZFWS1XaWhFMjhsbmY5cFg1NWVUU2RmeTJsTlZVYjhEOS1SalJRaGQ5d19GQVZzWDNzbDNCNXl0cEYtQWlpODkxZzJ1UWNqNW5meWd4NWtPVUlIQVlzekVUUFRKWnVBXzhkdGNEMEVPeFh3dlppMm1aLVcwaHBXS19YbzVfNFNiNkxpU2tsMVVGel8tNWF0TXdqaXVkdE9XRDU3YmstcURyQ3VSSGdibEJiWUNkRHRJRVM1eVVoZHdpOExuV2ZubEU2RC03S2lFNlU?oc=5",
+      "description": "Kalyani Nagar, Pune Property Guide 2026: Property Prices, Connectivity, Lifestyle and What Homebuyers Should Check &nbsp;&nbsp; Pune Mirror",
+      "source": "Pune Mirror",
+      "publishedAt": "2026-12-01T07:16:37.000Z",
+      "city": "Pune",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "projects"
+    },
+    {
       "id": "d3c8213d",
       "title": "RBI December Monetary Policy: What the Real Estate Sector Expects from the Repo Rate Decision - The Realty Today",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTE4yUjBJUVRrVWdJeF9xNUlJV3NCLVVvN1d0YTlPZlVhTklEZnBrdEVnb2t1N2tmY19ZSFplOU55UlBtMGk5c25BUkdPWGJFY1B1aFVDcVlBbnFzdWVrT003eDhsLXVNaXR0Z1F6QVVOWkNsWlBnUXlEUEtYeG9Fd3NMOXdpTWlwTHBaeVF3MURkV3hIUURwMFRTb0tYMFA1cFRCNGl2U3VnX3MycnpJNjcxdmpxTFNaZjlFemNRekdlcGZfVENGQlliNUNmT09kSHNQdUdB?oc=5",
       "description": "RBI December Monetary Policy: What the Real Estate Sector Expects from the Repo Rate Decision &nbsp;&nbsp; The Realty Today",
       "source": "The Realty Today",
-      "publishedAt": "2026-11-30T11:34:45.000Z",
+      "publishedAt": "2026-11-30T17:17:58.000Z",
       "city": "India",
       "category": "Capital & lending",
       "tone": "neutral",
@@ -202,9 +309,23 @@
       "stream": "funds"
     },
     {
-      "id": "cc800e61",
+      "id": "6549dbc0",
+      "title": "NORD India invests Rs 4 billion in Pune facility - Construction World",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS1BXUThaNVBfcWV6U3RWcDBHSV9NRm1QUGpIMnUzZFRrZWRpMThoNmQ1UFVmZ1paSHN1WVNFa0lKSEhxekprQmhHMklqMjJEV0x2cUQ5REpYT3QwV2J3ekJTOFg5akxZN3U2UnpLblAyODQwaVI4dHBxOGUwdkRqNjlXR3JmNmw2aG10RlVCdWgxdE53ODRCclJpcnFjNmdVcXZPZ2QwRWpVbEkyVE5LLVVOVFFtSm9Q?oc=5",
+      "description": "NORD India invests Rs 4 billion in Pune facility &nbsp;&nbsp; Construction World",
+      "source": "Construction World",
+      "publishedAt": "2026-11-30T10:35:07.000Z",
+      "city": "Pune",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "projects"
+    },
+    {
+      "id": "77cee060",
       "title": "Puravankara to launch Purva Horizon residential project in Bengaluru on December 5 - CNBC TV18",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYlZWVDZHajBfMnBSUUxCYnI5d3RKMF95a0xNenJQaGxsOEhqVHFiQzh6Q3NOa0VGS0tJYkJiMDJ2XzNBN18wSVdnMzZtelFtQ0RmM3BTeGRjaXI5aDVRQ0djSmQ0NGduWURTWWprRzlaYUVUYXJwNm1LODZEYzRFV1ROcVJDeTlqdEttd2xUS0dDNnFsRnhMLTN4OC1aZ00zaGpzQTdNaUFNbW0ycEFULXhJeWJyZWFWc1RJNTJ3MW05bTM3WHNWcDFWcFFpcmxteDNSNEVkLUIwc2J4V294alBCZ27SAeQBQVVfeXFMTWJWVlQ2R2owXzJwUlFMQmJyOXd0SjBfeWtMTXpyUGhsbDhIalRxYkM4ekNzTmtFRktLSWJCYjAydl8zQTdfMElXZzM2bXpRbUNEZjNwU3hkY2lyOWg1UUNHY0pkNDRnbllEU1lqa0c5WmFFVGFycDZtSzg2RGM0RVdUTnFSQ3k5anRLbXdsVEtHQzZxbEZ4TC0zeDgtWmdNM2hqc0E3TWlBTW1tMnBBVC14SXlicmVhVnNUSTUydzFtOW0zN1hzVnAxVnBRaXJsbXgzUjRFZC1CMHNieFdveGpQQmdu?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVnZQWHVzYmx1MlI0bDdiLVJ1SVh1U214LXBMUFBaeWdJVm9ZQjZwRWlheG02bzFaQUE3N2FTSkp3blV1UzMwWUZuVzFUQlU4S2g1MDBocTMyZWZlSFpRU2dQTU9kTFM1WC1fT1V6b3JCc2lMbl9YQkZaVVJsa0J3T242ckxudmdWQ0RJb3oxSHZCd0owQjByS0VuU1kwY1g3TjJKS2VnQnJYY2tWQVllYTlLbFRlYTBEQ1JRT0EtSGhBT3pZcTBhWGtZLVZTbm5OVWxEQ2RzdzVXcEpMeEcw0gHkAUFVX3lxTE1iVlZUNkdqMF8ycFJRTEJicjl3dEowX3lrTE16clBobGw4SGpUcWJDOHpDc05rRUZLS0liQmIwMnZfM0E3XzBJV2czNm16UW1DRGYzcFN4ZGNpcjloNVFDR2NKZDQ0Z25ZRFNZamtHOVphRVRhcnA2bUs4NkRjNEVXVE5xUkN5OWp0S213bFRLR0M2cWxGeEwtM3g4LVpnTTNoanNBN01pQU1tbTJwQVQteEl5YnJlYVZzVEk1MncxbTltMzdYc1ZwMVZwUWlybG14M1I0RWQtQjBzYnhXb3hqUEJnbg?oc=5",
       "description": "Puravankara to launch Purva Horizon residential project in Bengaluru on December 5 &nbsp;&nbsp; CNBC TV18",
       "source": "CNBC TV18",
       "publishedAt": "2026-11-30T10:33:48.000Z",
@@ -271,7 +392,7 @@
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSFYwY3V4cEFJbEhwRXA1UzYyWlhHSXoxa1FzekV4MUJKZUZucjRMOC1qXzM4UjQzN1BqbVZvRDdkS0pELWo1YVNKTENfdV9HaGthYlI5NHJYTUZTeXREM2dCRGo4aEdFaE9ZdDZQMHVkRmRrT2NDbVU3NjlfSl9aRDlBbmc1cnlvcHhpbThyWlVhdjAyRE1RNkxDc3JBQTlGM09DTjllcVlpMWlhQk9UR3o4ckRlQU5pU19WZVBQYjhlSkpuSzdmU3Vsd1M5ckUtSGxFS3YzX0YteXVYZHc?oc=5",
       "description": "Aparna Constructions to invest INR 1,825 crore in housing projects in Bengaluru and Hyderabad &nbsp;&nbsp; PropNewsTime",
       "source": "PropNewsTime",
-      "publishedAt": "2026-11-30T09:00:50.000Z",
+      "publishedAt": "2026-11-30T09:02:40.000Z",
       "city": "Bengaluru",
       "category": "Projects & launches",
       "tone": "neutral",
@@ -310,84 +431,124 @@
         "Lodha Developers"
       ],
       "stream": "land"
-    },
-    {
-      "id": "68bca8f5",
-      "title": "The Godrej Properties Paradox India's Real Estate Superstar Or A Developer Struggling With Delivery, Compliance And Accountability? - Inventiva",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORU1hUTRyMWVyZnVhZXlxLUF2RFpVUTlHS0l1TlUxaE1xeU5tS3VjOEl1REVfaXZvV2E4NHMtZ0NMYW91WmJ6V3RGT3JtOTlCY2oyS2tjYjhxYzZGZjlkc1VsMGRhQUNGMVdHNmFnX2syb1pVWnUzS2d6R1U4RXB0clRfZzQxZzBIcWctbklseEt1VTZjWjBkN3l3Y3RYaVg5eVg0T0ZKd2xiRzdsWnVvVmNIVzN1U0NDb1ZLYmpkbnJSTFgtT1RKTkE0bF9pZTA3NzN2a2QtTEhZTGZpU08wU1E1M18td290VTJDSnN2TzU2OFlnRjNZ?oc=5",
-      "description": "The Godrej Properties Paradox India's Real Estate Superstar Or A Developer Struggling With Delivery, Compliance And Accountability? &nbsp;&nbsp; Inventiva",
-      "source": "Inventiva",
-      "publishedAt": "2026-11-29T17:17:18.000Z",
-      "city": "Mumbai",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [
-        "Godrej Properties"
-      ],
-      "stream": "projects"
-    },
-    {
-      "id": "956ae34c",
-      "title": "Mumbai: NCLT Admits Insolvency Plea Against Mirador Construction Over ₹6.58 Crore Default To 15 Investors - Free Press Journal",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZS1BZ29EOTRuNjJMV2IwYnpNQWlzT2dZRENzZ3V2aVVEeEdyamlFOWwtZFZva0NadkM4ZTBOTGFSTVAzYnZ3Y1JTclFac1FCVlZiSWZ4cmRDemtjV09aajl5X1FMZ3ZVRmM4WndZV2dBMXptWEp5aV9RazhMbjRWa25BX0MzZlU2ZlJGLUJrb3ptUmNyREQxQngxYnpXdmg5cWZSdzMyeDNEaUQyZ284ai05U2V5ZkVfMGR6MXBpeFR0d2lwekViYlFkLWQwRTNONk14eGJEZkjSAd4BQVVfeXFMT0tFUjVLRGlHWFlRZTRTUndmZkpPWllYLWNZZVRUei1CT2RsRXVnLUpyVG5rWXpUcEp2eS1qaGlObTF3ZzFoUzhKN3MtcldVU2dBdEwyNEp6MUJnTVBVWU1JTXpkcEl4dk9MUG56QVJvelBRSnNjUVA4WTBUY1pCY2dlVjZPOUw3VV9tWkpuTGF0XzA0NE1wVjNPVnFkZXRXeFl5U0ZmQmdQQ1NWbmhWajlVcTR4WTk4cENDbm5HN3pUaUxmcHRGWWZ6dGNsbUljUEZ6b25ENlFpZUgwNFZR?oc=5",
-      "description": "Mumbai: NCLT Admits Insolvency Plea Against Mirador Construction Over ₹6.58 Crore Default To 15 Investors &nbsp;&nbsp; Free Press Journal",
-      "source": "Free Press Journal",
-      "publishedAt": "2026-11-28T23:17:26.000Z",
-      "city": "Mumbai",
-      "category": "Legal & risk",
-      "tone": "negative",
-      "priority": "high",
-      "entities": [],
-      "stream": "risk"
-    },
-    {
-      "id": "73eab64a",
-      "title": "Mumbai: MahaRERA Orders Developer To Refund Borivali Homebuyer ₹1.26 Crore With Interest For Delayed - Free Press Journal",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQjZ1TW1pQkk1VngtRHpsSWJHdlNVSDAyTHVfT1dfTzREb0s4cEk4VHRCZm91Z3dOUUxUQ1ZsWmpBdVctV0tKSlJHOGtNX2tWdXVaVVlqcTh3amQ4U3RXM0NlNDdnUGdTNk13Z3RWS2ZSNDEwYlI0SnF0Q19SMzhNcU1MVkR2ZEVBSlZRZkpKZWU0ZUxZdlBULVR0TVFxeFpnZVExUFZSZldmTXBNVW1neTJWeUhEdEdjSEdJR0pfZV9ETHJlVXJ5a3ZPQ0JHTlQzZ0pXMVEwMzZBTTktVVVQX9IB5gFBVV95cUxQVUstS3k3dVA2cFF3a0o5eE44blJHdXprZzhobGVEUThkVi1YN1p2M3k3OVhKSXVJUERtN0xHa09EeU5sWVh2MnJaV3I1cXl0dm54WjBlUUNhclhTTFExV2dZVkYwRTFQY1ZIeUdrd3NxQ25XSVNqRXFKYTdyMU8xT2VybzFjeTluZVNYQVRvN1BzcXB2MHJScW5kSG9xQ1puY0xHdmQtMTNRODI3R2NJbHpnb0dvaHZnZ0dtQUZwZW5qRFMwdXJ1NXpKN2kxSXpOdkd6U2c0alZjUlZvVWJ0T0RSMmdEQQ?oc=5",
-      "description": "Mumbai: MahaRERA Orders Developer To Refund Borivali Homebuyer ₹1.26 Crore With Interest For Delayed &nbsp;&nbsp; Free Press Journal",
-      "source": "Free Press Journal",
-      "publishedAt": "2026-11-28T22:39:21.000Z",
-      "city": "Mumbai",
-      "category": "Approvals & regulation",
-      "tone": "negative",
-      "priority": "watch",
-      "entities": [],
-      "stream": "policy"
-    },
-    {
-      "id": "890acfa8",
-      "title": "Lodha Developers to Reduce Land Acquisition with Rs. 2 tn Inventory - Construction World",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNDhENy0tVHQ5dWt4azZNZjhfLUR0dndJeGlpTXpFUnRIQXhOOEdtcXZfZmhZd2xaZk9PbUJIdnhCRlYtSWxqbGVZRC1Ed25hNGRZTEVkU2ZfaWZubk1EOEpXU2RvdUVCa21JZmJ4SzUyNzE1anAxUXlDUm9jbldsemRQc1ZOa092V1NLbXZEN0tTd0hKMHJkVWxSZjJFelBYMmdud3RNZkQ1OWRrZkJCckhKLVlUUHVUT0RES0VERkIxaHRCRk9ITTllZ19HMVUxbW9pbUtGZEJNRG1kbjMwcFdLMA?oc=5",
-      "description": "Lodha Developers to Reduce Land Acquisition with Rs. 2 tn Inventory &nbsp;&nbsp; Construction World",
-      "source": "Construction World",
-      "publishedAt": "2026-11-28T16:03:35.000Z",
-      "city": "Mumbai",
-      "category": "Land & acquisitions",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [
-        "Lodha Developers"
-      ],
-      "stream": "land"
-    },
-    {
-      "id": "58bc8367",
-      "title": "Godrej Property Penalised, From Haryana In North To Chennai In South - Inventiva",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWFNidU1salhvQ19LTEgxX1VkU2dPVVdvSlF1YTlQamlNYTY1SnllaFQzX0pCdkcydEJhdUFPMGdFMFdGZlVGdDh0NWZrY3lJR2dZTmo2Y1lSWk5DbWdhYXVVaHlSdkE4U3VnaHNaN3IyM2wtblV3eGtfV1BrLWlxb2J3YUJ1dmh1VWZXTjgyMFJzZWNmTGxKa1pnYWpza1o2dk95UXpn?oc=5",
-      "description": "Godrej Property Penalised, From Haryana In North To Chennai In South &nbsp;&nbsp; Inventiva",
-      "source": "Inventiva",
-      "publishedAt": "2026-11-28T12:19:16.000Z",
-      "city": "Chennai",
-      "category": "Approvals & regulation",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "policy"
     }
   ],
   "items": [
     {
+      "id": "73321ff3",
+      "title": "SEBI eyes faster REIT, InvIT listings to accelerate asset monetisation; reduce listing timeline to T+3 - The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWFlfZDRRQ244am5ESElYbktmRllyS2xKUTJqdEJOMVlQd0dpMF9QbmJJYjNqdTJ4cnNRQUdvV3kyOFh5N3dPRjhya08xOUVidHVYeDVMcVMtVTVwSFB5NHBuUUhSXzIzb0VieFlpci1HaDJsZG5TRGhmMlJTb0twM3dJcDVnYnE4OTRSVUQ3aEpCRFBhbjFXZm9aRkREbmtPSlNoRGx6UlhvQWhyWnpOY3JoYjVDcjcxSzV5enY5Zm05eDhYZUFSeGI2M3lFd0hJa1ZuWTlLYkQ1Wk01OXdkWjZDZXkyVUh6VHVxSzU3VdIB7wFBVV95cUxNWFlfZDRRQ244am5ESElYbktmRllyS2xKUTJqdEJOMVlQd0dpMF9QbmJJYjNqdTJ4cnNRQUdvV3kyOFh5N3dPRjhya08xOUVidHVYeDVMcVMtVTVwSFB5NHBuUUhSXzIzb0VieFlpci1HaDJsZG5TRGhmMlJTb0twM3dJcDVnYnE4OTRSVUQ3aEpCRFBhbjFXZm9aRkREbmtPSlNoRGx6UlhvQWhyWnpOY3JoYjVDcjcxSzV5enY5Zm05eDhYZUFSeGI2M3lFd0hJa1ZuWTlLYkQ1Wk01OXdkWjZDZXkyVUh6VHVxSzU3VQ?oc=5",
+      "description": "SEBI eyes faster REIT, InvIT listings to accelerate asset monetisation; reduce listing timeline to T+3 &nbsp;&nbsp; The Hindu",
+      "source": "The Hindu",
+      "publishedAt": "2026-12-01T13:53:51.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "f55c2a03",
+      "title": "Sebi plans faster listings for REIT and InvIT market - Urban Acres",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByUjNxb3lPQ0ZMb3p0VkFkSDJ2U0Zvc1NOWTZHWWloMXFIS2RMRjdkeElFblhTcnFZX19NSmQza0ZnR2RwWDVhLVkzRFNpNTRCMTBQS21RaUZZOTFqdHlWZjgzODNyWW9HVjY0RXNMXzQ0QUpndDlsUFhn?oc=5",
+      "description": "Sebi plans faster listings for REIT and InvIT market &nbsp;&nbsp; Urban Acres",
+      "source": "Urban Acres",
+      "publishedAt": "2026-12-01T13:07:32.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "a7ac97dc",
+      "title": "India's REIT, InvIT market scales Rs 10.5 lakh crore; Sebi eyes next phase of growth - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNMWFMNi1MaTZHcTI3RVNEelVUNTRKMHNCQnlrWGJGdlpRUWozZjJhb19CRVEzZHRaMVBtQlZyZ0tIREpyTVhNUXh1ZTh3Vnl5N1dpUDF3aGY3UTFFckkzX095OXg4eTB4MHh1WFdDVFdJRUpXVU12NGdZcnJBd0JYcjZaWENXa0E0U0tqdjhBaE02TGlyN3l5YkRFczFySEZweU82N2h3ZjJfemRDUHFoeVV4QzdGTGJ5VU93Z3U2YjZxalhGSzY5V3l1QTV0djA4QnFRUmNsTDNJSzlXN1ZqM3NpSm1sNjg5TlY3RHpqUmthYmpUa0dza0o0eXYzbXV6VVZsdzZn0gGLAkFVX3lxTE1iNWRlamZaZzZBekVlMFBId2xEdTdoRFhDZFBuNExtRmc3QVQ1Njk0R2t4NnpQVUpYZVBWcG9pZlo2c2FOWFR2dURzeHRoUVlCdlRuSnBTYlZqRlRhN0psV3dQNXFmaTlrOGV2aXhzQkdFdDZ1Q2tleHF6SmFVOFdtWGIyZnE0enJzTlU1Z1VuY1Z1SWtGdEs1VTl1X0pRZnNweGRsRnI3b3Z4aHJXWjFuLW50U1RnWlN5Y0tTc28yUVlhTFlEQm1GSGoybDJUdDFyUzZUSVVhLVk5cmZjeTB2bjhXSjJqak1wd0hFN2g1VEJHc0cxV0U0RDlhV19sd3k2TFR1TmFMWUY4bw?oc=5",
+      "description": "India's REIT, InvIT market scales Rs 10.5 lakh crore; Sebi eyes next phase of growth &nbsp;&nbsp; The Economic Times",
+      "source": "The Economic Times",
+      "publishedAt": "2026-12-01T12:40:05.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "2a01bc00",
+      "title": "SEBI Plans Faster REIT and InvIT Listings, Regulatory Reforms - SMEStreet",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ1lQRVFsb19xbDgtcUtpcmhJV3BGNVpxUlF1UHYxOUk0bWp6TlNJVG9ReVhDSWxJci12dmNvbTByTnhlSEc0ZDQ2SzRHZmRGZndOWXFXbWpNQUo3QTFWZ0tHWUVHM3RQbktIY3BNZk9Idk9XeHNSbjFLR05RaG1lbXQyYTdpaDVYbThEbXFacXctWXRDLXQtdnd3Q1Jzd9IBngFBVV95cUxOZ1lQRVFsb19xbDgtcUtpcmhJV3BGNVpxUlF1UHYxOUk0bWp6TlNJVG9ReVhDSWxJci12dmNvbTByTnhlSEc0ZDQ2SzRHZmRGZndOWXFXbWpNQUo3QTFWZ0tHWUVHM3RQbktIY3BNZk9Idk9XeHNSbjFLR05RaG1lbXQyYTdpaDVYbThEbXFacXctWXRDLXQtdnd3Q1Jzdw?oc=5",
+      "description": "SEBI Plans Faster REIT and InvIT Listings, Regulatory Reforms &nbsp;&nbsp; SMEStreet",
+      "source": "SMEStreet",
+      "publishedAt": "2026-12-01T12:14:37.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "e80b0115",
+      "title": "Embassy Developments sells homes worth ₹1,600 cr at Worli luxury project - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMVk2am9CQmtiZ3RTdk1xMGctRlI4dzN6Y19QM3JMSXJkaHRCakVnS05PT3NGTFk1QkFZTDNJeE9WM1Y2aUVrM1dQR2dfTmhsV1pTT3ZoN2VIVkkyaTlNdjBaQmVta3V5dFBIZmxKa19oNGNQSy12cW5oTUpxSDkycWFZTzIxY01VV1MxdU5ZYjV3UUU3dWtZNHdYMlN4ejVhc09hQmp3MGVHcmJDYUZlZm5hekJTd0RDOXJ1T2lzUFZKOFctT1lncDE5blhTQlVzaTgxQ1ZB0gHbAUFVX3lxTE9ZcEdSZjZOUzhRV0xqVGdYTWhjSzg0TXpCV2k5dWNMQ1BBTGNlVVpCVl9xZjkxSXNwcDNhcGtUdUZabXBuTVFLVUR0Nmo2Tk9fdjFyY19pOVdQbEg3c25yT1RaaUZkTzk3akNEdlVPMzhaTklvSGcyMVl5ekxvYVM2cnlodW5pdEY5bTk3d3FZWVQySzI0QkpfUlF4VFdtYTJ4UDlHclFHdnVXcDZUc2VUS05SclkwTEllcEJzRWFPNS1ZZEQzZWdRY2ZBVXVPbjRDZzdCRW54N3lkYw?oc=5",
+      "description": "Embassy Developments sells homes worth ₹1,600 cr at Worli luxury project &nbsp;&nbsp; Business Standard",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-01T11:46:30.000Z",
+      "city": "Bengaluru",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Embassy Developments"
+      ],
+      "stream": "projects"
+    },
+    {
+      "id": "6f8e388a",
+      "title": "SEBI plans faster REIT and InvIT listings, simpler rights issues: What could change for investors - Business Today",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPdGNlRGxhWnVWTTBvamUtRmVuMVhRNHFBQW1fcTlJVzlIS1dOTE03WVNnUjVjY0IyNlhrUG00WTY5OTd4LWZvRG1QMngxQVhUczh4T0ZWb25JRDFJMy1zOFZjODFTSl9UQmQ5Q0VSRGJvX09iemxUUlBueW9Jci1SX1RNMy1PUXBYanRvcTRVS3ZGbC1MQjhDTTAzUy1rRWNvTV93UENEd1RDTmstNHdTMDNDZEVjbFZKXzFRcEtFeUEtNGxKS1V4NHlPZ0ViS3dfeVEtc1A1ekFRUHRWREhhU2ZRdUZ3eUxlTE5zdEVNRlRzbGJsNFFhTtIB_gFBVV95cUxOMFJGWHVteWV1QjZiOUlCSi1nQl9Bdy0tVE9yZ044OVFhRTJLeFd6eTFNZDBWM2R4V0F6YUk0V1FTU0VZaEhjQklqdWEwREw2aEkyQlE3M18xUlVycHdKcl80X2s3M3dDOXNLYks2WktKcVZIaEtUcU9FbzFReGc4bXA3SlBFc3RfOHdnUVY2N1JJYmpBN21XWmFPMDd4dll1WkdYQWZCQm41QXItN1g0TnRmalZQQXVmdnZSZ3BieVFfbFRYZG5paWpZMGdBNDFGM3RGMUlwcU94eHJYYkw1cHJCZHZKelJKZ2hpcGJJOFVlZkZLWGdtSmUwX3VQQQ?oc=5",
+      "description": "SEBI plans faster REIT and InvIT listings, simpler rights issues: What could change for investors &nbsp;&nbsp; Business Today",
+      "source": "Business Today",
+      "publishedAt": "2026-12-01T10:43:44.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "ff9fe1ad",
+      "title": "SEBI targets faster REIT listing timelines in India - Urban Acres",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1pUFo0T3BNUjJFb3NFOFZnSVljQ2ZlcHJ3aWozaFFYQnVFdDdad0c4Qm9lcFFaemNVeUMyV2UxWEY2U2lpblBYekUtNmtsRjUzcEpQdWxCQXNIeVZLWlozbzRqVWZ6VHNLZW5FNXBDRnpiYWl0VFZBSTRn?oc=5",
+      "description": "SEBI targets faster REIT listing timelines in India &nbsp;&nbsp; Urban Acres",
+      "source": "Urban Acres",
+      "publishedAt": "2026-12-01T08:36:52.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "37f4ff0b",
+      "title": "Kalyani Nagar, Pune Property Guide 2026: Property Prices, Connectivity, Lifestyle and What Homebuyers Should Check - Pune Mirror",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPOUFjcGpMZzZ1anRoeDdkWExkS0J3SkFzNjVmbjhzT0tGMzdKcWhYMHA5aUFvSHBNdG44MDlhcWZpQkZFWS1XaWhFMjhsbmY5cFg1NWVUU2RmeTJsTlZVYjhEOS1SalJRaGQ5d19GQVZzWDNzbDNCNXl0cEYtQWlpODkxZzJ1UWNqNW5meWd4NWtPVUlIQVlzekVUUFRKWnVBXzhkdGNEMEVPeFh3dlppMm1aLVcwaHBXS19YbzVfNFNiNkxpU2tsMVVGel8tNWF0TXdqaXVkdE9XRDU3YmstcURyQ3VSSGdibEJiWUNkRHRJRVM1eVVoZHdpOExuV2ZubEU2RC03S2lFNlU?oc=5",
+      "description": "Kalyani Nagar, Pune Property Guide 2026: Property Prices, Connectivity, Lifestyle and What Homebuyers Should Check &nbsp;&nbsp; Pune Mirror",
+      "source": "Pune Mirror",
+      "publishedAt": "2026-12-01T07:16:37.000Z",
+      "city": "Pune",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "projects"
+    },
+    {
       "id": "d3c8213d",
       "title": "RBI December Monetary Policy: What the Real Estate Sector Expects from the Repo Rate Decision - The Realty Today",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTE4yUjBJUVRrVWdJeF9xNUlJV3NCLVVvN1d0YTlPZlVhTklEZnBrdEVnb2t1N2tmY19ZSFplOU55UlBtMGk5c25BUkdPWGJFY1B1aFVDcVlBbnFzdWVrT003eDhsLXVNaXR0Z1F6QVVOWkNsWlBnUXlEUEtYeG9Fd3NMOXdpTWlwTHBaeVF3MURkV3hIUURwMFRTb0tYMFA1cFRCNGl2U3VnX3MycnpJNjcxdmpxTFNaZjlFemNRekdlcGZfVENGQlliNUNmT09kSHNQdUdB?oc=5",
@@ -402,9 +563,39 @@
       "stream": "funds"
     },
     {
+      "id": "6549dbc0",
+      "title": "NORD India invests Rs 4 billion in Pune facility - Construction World",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS1BXUThaNVBfcWV6U3RWcDBHSV9NRm1QUGpIMnUzZFRrZWRpMThoNmQ1UFVmZ1paSHN1WVNFa0lKSEhxekprQmhHMklqMjJEV0x2cUQ5REpYT3QwV2J3ekJTOFg5akxZN3U2UnpLblAyODQwaVI4dHBxOGUwdkRqNjlXR3JmNmw2aG10RlVCdWgxdE53ODRCclJpcnFjNmdVcXZPZ2QwRWpVbEkyVE5LLVVOVFFtSm9Q?oc=5",
+      "description": "NORD India invests Rs 4 billion in Pune facility &nbsp;&nbsp; Construction World",
+      "source": "Construction World",
+      "publishedAt": "2026-11-30T10:35:07.000Z",
+      "city": "Pune",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "projects"
+    },
+    {
       "id": "cc800e61",
       "title": "Puravankara to launch Purva Horizon residential project in Bengaluru on December 5 - CNBC TV18",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYlZWVDZHajBfMnBSUUxCYnI5d3RKMF95a0xNenJQaGxsOEhqVHFiQzh6Q3NOa0VGS0tJYkJiMDJ2XzNBN18wSVdnMzZtelFtQ0RmM3BTeGRjaXI5aDVRQ0djSmQ0NGduWURTWWprRzlaYUVUYXJwNm1LODZEYzRFV1ROcVJDeTlqdEttd2xUS0dDNnFsRnhMLTN4OC1aZ00zaGpzQTdNaUFNbW0ycEFULXhJeWJyZWFWc1RJNTJ3MW05bTM3WHNWcDFWcFFpcmxteDNSNEVkLUIwc2J4V294alBCZ27SAeQBQVVfeXFMTWJWVlQ2R2owXzJwUlFMQmJyOXd0SjBfeWtMTXpyUGhsbDhIalRxYkM4ekNzTmtFRktLSWJCYjAydl8zQTdfMElXZzM2bXpRbUNEZjNwU3hkY2lyOWg1UUNHY0pkNDRnbllEU1lqa0c5WmFFVGFycDZtSzg2RGM0RVdUTnFSQ3k5anRLbXdsVEtHQzZxbEZ4TC0zeDgtWmdNM2hqc0E3TWlBTW1tMnBBVC14SXlicmVhVnNUSTUydzFtOW0zN1hzVnAxVnBRaXJsbXgzUjRFZC1CMHNieFdveGpQQmdu?oc=5",
+      "description": "Puravankara to launch Purva Horizon residential project in Bengaluru on December 5 &nbsp;&nbsp; CNBC TV18",
+      "source": "CNBC TV18",
+      "publishedAt": "2026-11-30T10:33:48.000Z",
+      "city": "Bengaluru",
+      "category": "Projects & launches",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [
+        "Puravankara Limited"
+      ],
+      "stream": "projects"
+    },
+    {
+      "id": "77cee060",
+      "title": "Puravankara to launch Purva Horizon residential project in Bengaluru on December 5 - CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVnZQWHVzYmx1MlI0bDdiLVJ1SVh1U214LXBMUFBaeWdJVm9ZQjZwRWlheG02bzFaQUE3N2FTSkp3blV1UzMwWUZuVzFUQlU4S2g1MDBocTMyZWZlSFpRU2dQTU9kTFM1WC1fT1V6b3JCc2lMbl9YQkZaVVJsa0J3T242ckxudmdWQ0RJb3oxSHZCd0owQjByS0VuU1kwY1g3TjJKS2VnQnJYY2tWQVllYTlLbFRlYTBEQ1JRT0EtSGhBT3pZcTBhWGtZLVZTbm5OVWxEQ2RzdzVXcEpMeEcw0gHkAUFVX3lxTE1iVlZUNkdqMF8ycFJRTEJicjl3dEowX3lrTE16clBobGw4SGpUcWJDOHpDc05rRUZLS0liQmIwMnZfM0E3XzBJV2czNm16UW1DRGYzcFN4ZGNpcjloNVFDR2NKZDQ0Z25ZRFNZamtHOVphRVRhcnA2bUs4NkRjNEVXVE5xUkN5OWp0S213bFRLR0M2cWxGeEwtM3g4LVpnTTNoanNBN01pQU1tbTJwQVQteEl5YnJlYVZzVEk1MncxbTltMzdYc1ZwMVZwUWlybG14M1I0RWQtQjBzYnhXb3hqUEJnbg?oc=5",
       "description": "Puravankara to launch Purva Horizon residential project in Bengaluru on December 5 &nbsp;&nbsp; CNBC TV18",
       "source": "CNBC TV18",
       "publishedAt": "2026-11-30T10:33:48.000Z",
@@ -510,6 +701,20 @@
         "Lodha Developers"
       ],
       "stream": "land"
+    },
+    {
+      "id": "2970139a",
+      "title": "MP Developers acquires Pilot Theatre property in Chennai for proposed INR 200 crore residential project - PropNewsTime",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONk5qNUc0UlFBdG1vRUgwd1J1M0NYaTlaMjhqOHprU3Z0b0FkblptcUJhWHlZeGxYaE9LMmxXWUhiSnY3S1JFVjdIcXhJd2hkWk5UT1RSV041WC0zd3gwQ3lmdWhSTlhrdE9kYk93YVBGcDN2dFBEWENuUGRubnQyN1l0WjVhTWVyd04tbjZvcW9fM0Ixem5rMDZaVHJldXZpb0VJRk1zcVF2a3FEQ0haVGNXOUJiVXhpYlFuUk5zcmxSYjRvZ2RRYkNpbjFrbWJOLThZeGxMYWFVME9TV1JSM2Z0Yl9sTWdZbU1F?oc=5",
+      "description": "MP Developers acquires Pilot Theatre property in Chennai for proposed INR 200 crore residential project &nbsp;&nbsp; PropNewsTime",
+      "source": "PropNewsTime",
+      "publishedAt": "2026-11-29T10:31:42.000Z",
+      "city": "Chennai",
+      "category": "Projects & launches",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "projects"
     },
     {
       "id": "ee729d52",
@@ -1085,6 +1290,22 @@
       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPbDU1QmZUSHk0U3R6b0NHa0k5TG5tY2NOeEY4OHcwY1MxV2hMcFNFZnhBTFNFbnlvZTdiTzZNWm1hWVVBVmY3aGVoOHY1eXF2SHlYSXlDclpMdzhObVZnRjQxVWFhcEFoa19ZSk9nZHhWbHM1Z0Z1WWRDVEJxWHlnV0EweW9KcUlncEpieW50cElWSm5XLXZmYWNVSl93ajdyeWFDUXB5MkZrUEdvTjBsVm9JNjlRVENXdWpKd3ppNU9VNjdnRkhNMmhSWHhDak51bWM3NWZ2VE9TSmVIYnhzckJfcF9NRlVqREk5TG1FWGR4WExZWXhDT2xDVF9UaHJacEVB?oc=5",
       "description": "Brigade Enterprises shares gain up to 7% as real estate developer sells homes worth Rs 1,600 crore in Bengaluru &nbsp;&nbsp; TradingView",
       "source": "TradingView",
+      "publishedAt": "2026-11-25T08:32:05.000Z",
+      "city": "Bengaluru",
+      "category": "Land & acquisitions",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Brigade Enterprises"
+      ],
+      "stream": "land"
+    },
+    {
+      "id": "86bfa12d",
+      "title": "Brigade Enterprises shares gain up to 7% as real estate developer sells homes worth Rs 1,600 crore in Bengaluru - Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPaGhKQl8xaFVkcU8tTGkzSkVZVWhQTDA5RHl5UEVfN3B1bVZWcndqZmtKVVpmZFlhOUtmSHpMNnppRDk0NFlycENIYkZqcmFEVHpLekh6UkN4TDl0TWNUWnVTNUhsY2g4ZmF2WktjZ3RRSGdJT1kwdWFPZGEtNEp2VXF1eTVEWEpDOUxha1o5SEQ4TUdqcWRGX2JKcU5oRFJ3WEJSZVdrWXhzU2gxbnBfYjY3VGZ5V3NxdUZibktIdHIteWJhZjM0MWxJWWoxRjYweFYyc09xSXRZXzhYYURCQ2xPZTdidEhsTUdMSllHUkd6RUdYLUR3X0lCTzlDTGRyZC1JZDJR?oc=5",
+      "description": "Brigade Enterprises shares gain up to 7% as real estate developer sells homes worth Rs 1,600 crore in Bengaluru &nbsp;&nbsp; Moneycontrol.com",
+      "source": "Moneycontrol.com",
       "publishedAt": "2026-11-25T08:32:05.000Z",
       "city": "Bengaluru",
       "category": "Land & acquisitions",
@@ -3086,106 +3307,6 @@
       "priority": "normal",
       "entities": [],
       "stream": "funds"
-    },
-    {
-      "id": "97d3377",
-      "title": "G Square Housing enters Maharashtra with 125-acre Panvel project - Prop News Time",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQktqZUdySE9WMmdnSl9zSHZiZ3EtSXg1NEtVandfcmE2V21qVkdKVHVwSkhjUEctYzN5UlptZEZlclF1TGUtdWFlQzhMSlpWWXA3dkFCLVpjaDkyOTZZLWRfYWZZS2wtb1RhZGZaMGZnXzl2X1I1cUgtQVRvNnRNbVFkTkcxcnJoTWd3cnRwNnNuLW1fbU5Nelg5NHNJUnFMWWVydElrZ0d4Z0pHUUdiNVRDeDQ5blE?oc=5",
-      "description": "G Square Housing enters Maharashtra with 125-acre Panvel project &nbsp;&nbsp; Prop News Time",
-      "source": "Prop News Time",
-      "publishedAt": "2026-11-01T14:31:16.000Z",
-      "city": "Mumbai",
-      "category": "Land & acquisitions",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "land"
-    },
-    {
-      "id": "73b942d2",
-      "title": "Brookfield India Real Estate Trust revises Q2FY27 earnings call timing - scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcHd3UmMyT0JSRklOZ0xlRjdLRGdna3VHTmNMS2NmN1VZQnRrWjN2V3ljQVNROXEtT2hBU29ZR1JJNnczOEdacnBXLXp1bHJubUtkb3ZFWlc2UXBUZTBqclhfUHJ0aVFkRV9sd25iYmpPbllHOFhHUDJ4b01lTnl0SE1zT2hQR3lqSEpXWmlpUEJWYnhZbHU2eDhmT0Ytd3QwTUZwNnR5TkItS3hHcjJvVlhsaXZUYkJRbEFQcVg5ZDAtdGxMeEE?oc=5",
-      "description": "Brookfield India Real Estate Trust revises Q2FY27 earnings call timing &nbsp;&nbsp; scanx.trade",
-      "source": "scanx.trade",
-      "publishedAt": "2026-11-01T14:06:16.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [
-        "Brookfield India Real Estate Trust"
-      ],
-      "stream": "reit"
-    },
-    {
-      "id": "b47baa38",
-      "title": "Jhamtani launches high-rise commercial project in Rahatani, Pune - Prop News Time",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSmdybmFGSjJSY2hKMlVTTjEtZDRrS3B6SXVITG92VGVJODlsMDJma1VyeGxzNGN2QkMwZUxYTlF6TElZUU1zUWt0bGVGdDZBZTFZTVVKLTljZ3ZoVXlxdVNVNU9BSlpNYjhZR1kyM3ptaVJRTjhpVjZ2a1B5RzN4WlIyQUwzY01pRDZTMlE2VWhvc0F5VVYtQ20wMC1sb0tpMjJhaWVNQk9WUXp1djU3WGlYYkV4dw?oc=5",
-      "description": "Jhamtani launches high-rise commercial project in Rahatani, Pune &nbsp;&nbsp; Prop News Time",
-      "source": "Prop News Time",
-      "publishedAt": "2026-11-01T06:49:27.000Z",
-      "city": "Pune",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "5b1dea3f",
-      "title": "Marathon Nextgen Realty to buy Adani Group's 60 pc stake in Mumbai project for Rs 335 crore - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOb2s0OUZaVjN6Yk53WldvbFJUcS0xQ3h4QVJQZDFSYms5VU1kOFFMM3pPOC1USXE0MFRrcmNTNFpYWUpwSlJveGZpdV9hUmlTMzRyRF9nd3ZrVXNPR0J2MjZSRk5PNS1LRkVsLUkySjJxSUhwOHVmcXlKZ25oSXV6TFFWZjdqMDlQT2VKNDZaM09WQVRfUlJKQm5QeXY0TGJhYnd3MmgtQWdDajdldXdTZ0doWWk4Q1ctUmVRYVdKZy1raVYyQWN3S19Uekk0V2pEYWNYWDBGQjg0SUE2c0RIRXcxU3RTb2I1bjVHbDhaNVlYQl9CdVh3T2d0bnFsZzlqMTlzVVRkVDQxaGhmelJyUHZ0ellLTlptZkZlbmJB0gGXAkFVX3lxTFAtTkJsb3NHcWg4Zk9xZzVFQThlekxwT3pBbGNyMHVNTm56LUZvRkx3RTJBdVo5UE9MY0dUeGlSYVJnM0xtblJNVWdpVmktaDAyZGZDTlZiWlEwbXBxUmVkdlQ4VVd5MmJIYkgxSEdESHpiTlpQcmwyX0ZKSExYaEh1ajFPZG9LYzV2RUR2ejludGlqaWVvWERKMGRFUHNqZmRaUm9KaUtfUW5mM3MwMjBUOEk2LUNMd3MyOW8zanIzR1VEcU0yS1NRVkVKODFMLVlDQWRZMXJBOTNlVnlEb05oOUZKYUdBYUdpbFRseU1XbHoyRmhIYmVJNEU2VHVGSldTMTA1TV9xcHU1V2ZhcWNBNlQ2TU5NSQ?oc=5",
-      "description": "Marathon Nextgen Realty to buy Adani Group's 60 pc stake in Mumbai project for Rs 335 crore &nbsp;&nbsp; The Economic Times",
-      "source": "The Economic Times",
-      "publishedAt": "2026-10-31T15:38:47.000Z",
-      "city": "Mumbai",
-      "category": "Land & acquisitions",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "land"
-    },
-    {
-      "id": "946402d3",
-      "title": "Marathon Nextgen Realty to buy Adani Group's 60 pc stake in Mumbai project for Rs 335 crore - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPMFQwRGdiQ3ZPSjZNR2VpQklrNXBlc1hJN2ZCeXhBd1Y4SkJSOFFsRkR1OGxVWFF2LUpmYlFYTkhqckJxVm9VSXFWeWxrZVU1ZTZTRG9WM2tNN2NMYmdsaENCaFpoMjZGeVRpUHp5WWdBMVoxMWZpRklOU2RLM0N0VzlFYkswZ243SWs1dUg0OGNJMktLSUwxeXVtVVNjUDBrREJnREthT1BTZkZZUGVLN0VCUVRmUFJ2N2RTMFIwQjQyYWJCNG9CWEdFaEhsejliUHZ5SHBkTkJPT0piUnR5S19od29FTnVBNFVWRUtUN1oxdHl1NUY4WWk1LUxIME90czB2MDBxQ3VyMEF6SWk2azZB0gGXAkFVX3lxTFAtTkJsb3NHcWg4Zk9xZzVFQThlekxwT3pBbGNyMHVNTm56LUZvRkx3RTJBdVo5UE9MY0dUeGlSYVJnM0xtblJNVWdpVmktaDAyZGZDTlZiWlEwbXBxUmVkdlQ4VVd5MmJIYkgxSEdESHpiTlpQcmwyX0ZKSExYaEh1ajFPZG9LYzV2RUR2ejludGlqaWVvWERKMGRFUHNqZmRaUm9KaUtfUW5mM3MwMjBUOEk2LUNMd3MyOW8zanIzR1VEcU0yS1NRVkVKODFMLVlDQWRZMXJBOTNlVnlEb05oOUZKYUdBYUdpbFRseU1XbHoyRmhIYmVJNEU2VHVGSldTMTA1TV9xcHU1V2ZhcWNBNlQ2TU5NSQ?oc=5",
-      "description": "Marathon Nextgen Realty to buy Adani Group's 60 pc stake in Mumbai project for Rs 335 crore &nbsp;&nbsp; The Economic Times",
-      "source": "The Economic Times",
-      "publishedAt": "2026-10-31T15:38:47.000Z",
-      "city": "Mumbai",
-      "category": "Land & acquisitions",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "land"
-    },
-    {
-      "id": "5230c4b6",
-      "title": "Marathon Nextgen Realty to buy Adani Group's 60 pc stake in Mumbai project for Rs 335 crore - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQLU5CbG9zR3FoOGZPcWc1RUE4ZXpMcE96QWxjcjB1TU5uei1Gb0ZMd0UyQXVaOVBPTGNHVHhpUmFSZzNMbW5STVVnaVZpLWgwMmRmQ05WYlpRMG1wcVJlZHZUOFVXeTJiSGJIMUhHREh6Yk5aUHJsMl9GSkhMWGhIdWoxT2RvS2M1dkVEdno5bnRpamllb1hESjBkRVBzamZkWlJvSmlLX1FuZjNzMDIwVDhJNi1DTHdzMjlvM2pyM0dVRHFNMktTUVZFSjgxTC1ZQ0FkWTFyQTkzZVZ5RG9OaDlGSmFHQWFHaWxUbHlNV2x6MkZoSGJlSTRFNlR1RkpXUzEwNU1fcXB1NVdmYXFjQTZUNk1OTUnSAZcCQVVfeXFMUC1OQmxvc0dxaDhmT3FnNUVBOGV6THBPekFsY3IwdU1ObnotRm9GTHdFMkF1WjlQT0xjR1R4aVJhUmczTG1uUk1VZ2lWaS1oMDJkZkNOVmJaUTBtcHFSZWR2VDhVV3kyYkhiSDFIR0RIemJOWlBybDJfRkpITFhoSHVqMU9kb0tjNXZFRHZ6OW50aWppZW9YREowZEVQc2pmZFpSb0ppS19RbmYzczAyMFQ4STYtQ0x3czI5bzNqcjNHVURxTTJLU1FWRUo4MUwtWUNBZFkxckE5M2VWeURvTmg5RkphR0FhR2lsVGx5TVdsejJGaEhiZUk0RTZUdUZKV1MxMDVNX3FwdTVXZmFxY0E2VDZNTk1J?oc=5",
-      "description": "Marathon Nextgen Realty to buy Adani Group's 60 pc stake in Mumbai project for Rs 335 crore &nbsp;&nbsp; The Economic Times",
-      "source": "The Economic Times",
-      "publishedAt": "2026-10-31T15:38:00.000Z",
-      "city": "Mumbai",
-      "category": "Land & acquisitions",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "land"
-    },
-    {
-      "id": "1aa82ea4",
-      "title": "Marathon Nextgen Buys Adani's 60% Stake in Mumbai Project - Rediff MoneyWiz",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOEEzYkV6ZnVyZ1FwdXpKZ0RtR3M1c18xdG1teGtoX2xiUHBoQ09UU3kzZVQ1X2dkaEJ0VEV4UnJzaTYtV3FIZk1zOHVBd0Q1Q1dWcXMwcGZicmdWRURuV0g3bEpOaVBJOTY4S0ViREhSTk96aDdkOHhrX2Uxc29mcjJzd2FWMHRudndOWHIxLTN2VVN1aEdPZVpHaUl4Qi1uV0F3MWZjVHVZNHpa0gGyAUFVX3lxTE41V0k5OEc1dVd2ekZoWDZjTTFucnAwbXhjYzB2UzU2SVpKUzI2Vk9XQ1dBYzk3bWRQSldwUFJVaFN1RVBNX09XbnZJLXluc2tENG4yRmhKOERlclRfdmlUazI3SHMtSkhGZlZvWi0yakNpbHJHcE9UYWR4WkVCaVQ2MzRzMVQ3X2JBNUlyRTQtb1VkNlM3YkVRTi1jdjBwQl9aVG9pel9oc05uT0kyc1FsbGc?oc=5",
-      "description": "Marathon Nextgen Buys Adani's 60% Stake in Mumbai Project &nbsp;&nbsp; Rediff MoneyWiz",
-      "source": "Rediff MoneyWiz",
-      "publishedAt": "2026-10-31T14:59:25.000Z",
-      "city": "Mumbai",
-      "category": "Land & acquisitions",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "land"
     }
   ]
 }
