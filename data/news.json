@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-04T03:26:38.528Z",
+  "generatedAt": "2026-12-05T11:00:01.606Z",
   "timezone": "Asia/Kolkata",
   "provider": "Google News RSS public search feeds",
-  "itemCount": 175,
-  "todayCount": 11,
+  "itemCount": 186,
+  "todayCount": 17,
   "streamCount": 34,
   "successfulStreams": 34,
   "note": "Public web news discovery, not a complete record of all online or offline information. Tone and priority are keyword triage labels, not verified conclusions. Review original sources.",
@@ -11,7 +11,7 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 3
+      "items": 6
     },
     {
       "label": "undefined · undefined",
@@ -71,7 +71,7 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 3
+      "items": 2
     },
     {
       "label": "undefined · undefined",
@@ -101,16 +101,16 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
       "items": 1
     },
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
       "items": 0
     },
     {
@@ -131,7 +131,7 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 4
+      "items": 6
     },
     {
       "label": "undefined · undefined",
@@ -176,149 +176,49 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 4
+      "items": 17
     }
   ],
   "todayItems": [
     {
-      "id": "198528b5",
-      "title": "UMH Properties (NYSE: UMH) Adds Fixed-Rate Financing for a Housing Community - Kalkine India",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaW4wM0hxMHdmanRrNU0wOUYzYjRVeF8yQ1hOeG8teDRlbkpEYnREWGJLRFNwV01VUE13anZKU3cwZTFvMGROX3U1M3dob1J2MmxYUmNaRkFpX3o3M0RPbTZGbjh1bHFmb2hjZ1drUk5HbU9xUmJmbmNab2pHaHgzcWo5Qmw1dXRGZFFPbDQ1a1NKUVItckt0b1Q3Wmt1VTZsNW14OGZyT0dHMHZucXEzV0l3Y1BxRU5rYU80?oc=5",
-      "description": "UMH Properties (NYSE: UMH) Adds Fixed-Rate Financing for a Housing Community &nbsp;&nbsp; Kalkine India",
-      "source": "Kalkine India",
-      "publishedAt": "2026-12-03T13:36:00.000Z",
-      "city": "India",
-      "category": "Capital & lending",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "funds"
-    },
-    {
-      "id": "349869b4",
-      "title": "Puravankara to Launch Purva Horizon in Bengaluru on December 5 - Construction World",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRDUzS3N1Z2NHLUhOem94dENoNkkxSVoyUGZPMHUwQlFyNDhTeWNhMEJFWVFmUkM3N0JneGo5M0s1WExuWTFJZ3pfT3pPMWhSUF8teUIzTE9ueXdycVpFdW92RnV1ZXdkT0hvLTBMM2Z3TW9IZFVpVHd1V0VmQ201UXljdjNtcW1FR3I1VkxhRlc5LWN3OHZacTRFMWlGM0piWXctRkk1TWdTdVExb1pkZXR1MkIyYkJRWkJRdjF2cDlEZndjM3lRZUlWRndnekhXblcxX2Z4Tjd2MURG?oc=5",
-      "description": "Puravankara to Launch Purva Horizon in Bengaluru on December 5 &nbsp;&nbsp; Construction World",
-      "source": "Construction World",
-      "publishedAt": "2026-12-03T13:09:06.000Z",
-      "city": "Bengaluru",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [
-        "Puravankara Limited"
-      ],
-      "stream": "projects"
-    },
-    {
-      "id": "bcbd35a8",
-      "title": "Chandak Group Raises Rs. 200 Crore from Japanese Investors for Chembur Project - The Realty Today",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZTVYRWhVaGVUMUY3S3NIWHgtSm5wUXdISGZraFlWTDlJWDdZQkx5OGlUZVkzZ2ZDR3o5RjVSYnVOUEZad2swWnM2eHlNc2p2YjZlZTF6eENnQzU0MnZwSy0xT25nVEhYTXBSeVBULTVRMFplbFc0TUpJWnF4R21TY0RMZEdfQzVFdlctendHY2YzOXJMV3MxZ1ZOQjhwTVU3VlJGNmltU1RuQnIwbnRtNGl2NGZqaEg3RnhzU013?oc=5",
-      "description": "Chandak Group Raises Rs. 200 Crore from Japanese Investors for Chembur Project &nbsp;&nbsp; The Realty Today",
+      "id": "7bbcb158",
+      "title": "Sattva Group expands residential footprint in Hyderabad with the launch of 42 luxury villas in Narsingi - The Realty Today",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcTZ0Q1dfWmVWUVhrMy1lVnpjaW5kVFBQMW5nN1lVcUxNVHR0QVdILWZaMHQ2QUFGWUJNRXJPaUQzOGh5Q0d6WFAySXdlcjZFbzdpWEw1X2tHV1RnbG9xR1Q1UHl3WG1SRWVrQUZ3WnJGSy1vbnRJVm9QaEZXd3RJNm5tNVkwWFlnMWp1T2R1a0V5Q1pBYVhWUGlENWx2ano1NzdWNUN5VUxpSTFHNndUbHEzbzVxVXlTZmRIVVVVd2dTbEhUZDJzQW8tbjBDdUdfRUZjUDJac3JYSUhuWEphZw?oc=5",
+      "description": "Sattva Group expands residential footprint in Hyderabad with the launch of 42 luxury villas in Narsingi &nbsp;&nbsp; The Realty Today",
       "source": "The Realty Today",
-      "publishedAt": "2026-12-03T12:01:23.000Z",
-      "city": "Mumbai",
+      "publishedAt": "2026-12-05T06:59:24.000Z",
+      "city": "Bengaluru",
       "category": "Projects & launches",
       "tone": "positive",
       "priority": "normal",
-      "entities": [],
+      "entities": [
+        "Sattva Group"
+      ],
       "stream": "projects"
     },
     {
-      "id": "91c89346",
-      "title": "Rate Sensitive Stocks Before RBI Policy: Banks, Autos, Realty - Univest",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMlJYYmRXczc2bTN3M0hUMXBlNlV1aFNSTF9SR3M3ZkdXbkRtbDl1N1NlR1JZdUM5Nlc1U0dReS1mZDJsb3BJcGlSTnJ6TDZpNGc0UkZlRDNMSVdKR0pkU2gwQnlqQllnSVU2QkZ2OVh2aW9wSVFGVi0teTZBcGNINzNodmRDd1RkeG1IYlM4U21ZNWR0NXN0cjJSVW5vN09l?oc=5",
-      "description": "Rate Sensitive Stocks Before RBI Policy: Banks, Autos, Realty &nbsp;&nbsp; Univest",
-      "source": "Univest",
-      "publishedAt": "2026-12-03T10:25:00.000Z",
-      "city": "India",
-      "category": "Capital & lending",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "lenders"
-    },
-    {
-      "id": "a4450641",
-      "title": "Hebbal commercial project adds 0.94m sq ft to pipeline - Urban Acres",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWRk9tUFdjTExyWnBNQThHMzFRSUlGamV3c1MxSWlUZm9FR0k3UlFYNF9UMnBudjdyM1hBb1VuMF9IZHI5OXFRTDhUSmsxNDMybEZzVDdlZjZWRkxYRXhHV2w4aGh0R0RiUDZvc3lyaWZKNHFCajdZeUJB?oc=5",
-      "description": "Hebbal commercial project adds 0.94m sq ft to pipeline &nbsp;&nbsp; Urban Acres",
-      "source": "Urban Acres",
-      "publishedAt": "2026-12-03T07:51:33.000Z",
-      "city": "Bengaluru",
-      "category": "Land & acquisitions",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "land"
-    },
-    {
-      "id": "927a47de",
-      "title": "What is driving India's real estate investment shift? - Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRmJVR1ZHSVh2REM5SXdBMHNkbmpLakxkeDlPV2tPZVlPRHd5RFNfOWRTVFBTLVlEYUVlNnk5bXdDcmpFaGJKcWp6U1ZxQmtwRUJrUDVxeDlMSURBV0k3UWhleUg3bURZUGtDbjQtdzROemZtb0ZmZE5KRTUyR093OXBCcUxaZjAwcHUtYVpuSjVEWXNvZ2tHbExhTzRiWUpDa2ZJY0sxRHNJMTBC0gGyAUFVX3lxTE9IQ0VFeTFmOGpHYlFwcl8zbW9NT3NoRDBQeXZKdl9iMjZCM2Y2Yk5RRFRiOHlMenRvYkVHSV9wdWNBOFdkTjdKOU94b0pMRHZVR1RTcEd5aEI4QVhrR2xHVG1HN01JejdZdGE4WFdGVkVxUWhDb0ZKQzVzdzl4STJreHIwLVowbVdONWZOWjd4Y3NBS3RCcGVQMUZVN3FQN0dSMnNrNS1tZUlKT1Nob2N0YXc?oc=5",
-      "description": "What is driving India's real estate investment shift? &nbsp;&nbsp; Moneycontrol.com",
-      "source": "Moneycontrol.com",
-      "publishedAt": "2026-12-03T04:23:50.000Z",
-      "city": "India",
-      "category": "Capital & lending",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "funds"
-    },
-    {
-      "id": "9025ad9c",
-      "title": "WS Industries approves binding term sheet for Chennai senior living project - scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRG5rT0xTRGNEVklsWnloQTFNMlpDSDF2N0Yyam5rOVE1Yk1QWHloeUMyc19va0xHOFVsdC1CUl9Ga2Jmd0tkZW1ESnI3OVcwT0MxTnFMdFNjWUI0ZzdUbFYyMW13d3EwNVpDTkNxYnV6TUx3NFRxQ1VaWkdpQWxqS3lFb0pER2MtWWlYdHBMSHlVREhzVHVKZnA0LXVOX1BmazF3VjVvSmI2WEtMMkNfdTU0UWhEa29MVGpIUUc1V3FqLVZrM003VnRSdk9SbWdKazFsSHZiRnl5ZURteFdadDUzOFFBaUE?oc=5",
-      "description": "WS Industries approves binding term sheet for Chennai senior living project &nbsp;&nbsp; scanx.trade",
-      "source": "scanx.trade",
-      "publishedAt": "2026-12-02T21:30:53.000Z",
-      "city": "Chennai",
-      "category": "Land & acquisitions",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "land"
-    },
-    {
-      "id": "b29f05a2",
-      "title": "Top 3 Real Estate Stocks with Strong Q2 Results to Watch in 2027: Lodha, Sri Lotus and Anant Raj - Univest",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxcDFIYnJtTVZOMUR6VWd1aDFNNTBOcWpRX2pSOFF6NHNiYUlBeDFJSzE5Mmw1dGZERGRlS1paZWtSTTh3ck5ERXpjVWczRXNuTHhxbTZCbW9IN2F5TXlGS3NzY1lKZi1YQU41OTFBNEp2NkNOWFliS3VwMA?oc=5",
-      "description": "Top 3 Real Estate Stocks with Strong Q2 Results to Watch in 2027: Lodha, Sri Lotus and Anant Raj &nbsp;&nbsp; Univest",
-      "source": "Univest",
-      "publishedAt": "2026-12-02T06:46:00.000Z",
-      "city": "Mumbai",
-      "category": "Land & acquisitions",
+      "id": "d627f864",
+      "title": "Hyderabad’s luxury housing pull draws Sattva Group back - The Hans India",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOG5GRGpzZXNxX19Lc0FXSmpST1pSWERkQXdaNi0tZ3E3aFFuM0FsZzEwUzA2V3FGQkctcmpDNXU3UEg2blc0b1hacnplOUdrNmlSQnhxZ2JkR0RLSktHQXZyNXl4SVRLNS1OSTVaT1g3TVFSMUJqSzlVVG5xQnNhLWVTeGo5c0x3c3c3NFlvZFd4cVlqYjZZWkVxNzVYdXllXzRBaTRjMzhBaUladDBhUEhCZ1hNVnNrVWNR0gG7AUFVX3lxTE84bkZEanNlc3FfX0tzQVdKalJPWlJYRGRBd1o2LS1ncTdoUW4zQWxnMTBTMDZXcUZCRy1yakM1dTdQSDZuVzRvWFpyemU5R2s2aVJCeHFnYmRHREtKS0dBdnI1eXhJVEs1LU5JNVpPWDdNUVIxQmpLOVVUbnFCc2EtZVN4ajlzTHdzdzc0WW9kV3hxWWpiNllaRXE3NVh1eWVfNEFpNGMzOEFpSVp0MGFQSEJnWE1Wc2tVY1E?oc=5",
+      "description": "Hyderabad’s luxury housing pull draws Sattva Group back &nbsp;&nbsp; The Hans India",
+      "source": "The Hans India",
+      "publishedAt": "2026-12-04T22:15:07.000Z",
+      "city": "Hyderabad",
+      "category": "Market & policy",
       "tone": "neutral",
       "priority": "normal",
       "entities": [
-        "Lodha Developers"
+        "Sattva Group"
       ],
-      "stream": "land"
+      "stream": "reit"
     },
     {
-      "id": "f3dc2b13",
-      "title": "Puravankara Acquires 4-Acre Land in Bengaluru for Commercial Project - Rediff Money",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQlUzcm41Mk5WSFA4QWRWVUFvR0htOXV2ZU83X3Fsby1aSGRQUzA1X3ZweVhzLV9LVDhLVTNwVno1S1lVb2VxT3lQVE42b0gwV2xrM2JiTXhrYUxVelF5bEdHa1Q3c0JDcUJmUHFBRDVmTU9LLWdCaVRSQWdXbndiTElLaGlnWkxfaUhwY1p0aElVelRaY1dvOWp2SXJicHV6eGdIa05xNkdaTU43eS1BZlR1eHNmNjliTDJIWlVXdzVmQdIBwgFBVV95cUxQQlUzcm41Mk5WSFA4QWRWVUFvR0htOXV2ZU83X3Fsby1aSGRQUzA1X3ZweVhzLV9LVDhLVTNwVno1S1lVb2VxT3lQVE42b0gwV2xrM2JiTXhrYUxVelF5bEdHa1Q3c0JDcUJmUHFBRDVmTU9LLWdCaVRSQWdXbndiTElLaGlnWkxfaUhwY1p0aElVelRaY1dvOWp2SXJicHV6eGdIa05xNkdaTU43eS1BZlR1eHNmNjliTDJIWlVXdzVmQQ?oc=5",
-      "description": "Puravankara Acquires 4-Acre Land in Bengaluru for Commercial Project &nbsp;&nbsp; Rediff Money",
-      "source": "Rediff Money",
-      "publishedAt": "2026-12-02T05:21:14.000Z",
-      "city": "Bengaluru",
-      "category": "Land & acquisitions",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [
-        "Puravankara Limited"
-      ],
-      "stream": "land"
-    },
-    {
-      "id": "893c9039",
-      "title": "Sebi to slash listing time for REITs, InvITs to 3 days - Construction Week India",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ01FTVh5bXRNR1MyekE4WVM3WkJqc3FiUHVGTFpUZnhyMV9TWDE2TEVLS1l4bFY3ajV1NVMyV1UwOElQa29LaGs0Y3JWQ2pjMkJCUDFObkc0V3hZQmdqQV9sWFFxUllTcWRYUFZuZnNDS0p5akRfUURna1BQVG01Y3dGdlJqVUJSOXJ2cmx0anBwYnFlYmlCZDJkVWlhYmxlWGc?oc=5",
-      "description": "Sebi to slash listing time for REITs, InvITs to 3 days &nbsp;&nbsp; Construction Week India",
-      "source": "Construction Week India",
-      "publishedAt": "2026-12-02T03:55:00.000Z",
+      "id": "f20195c3",
+      "title": "SEBI plans to cut REIT and InvIT listing timeline from six working days to three - PropNewsTime",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNakxKMFZseGJsTGsxTzVkVVNCanM5alEyWjZmenVBcmZHdk5FdHpFc3lBdS1IMzU2VmU5ZUllWHZzTEd0aWVDUFh5c3pyaXpsc3JTakJoN0hoTGZDSTRLODlzWkZmcUFlZFZNbkd3RTZNSWlXbmxOZ3o4a3pjeVFENTNXQXp2cjJaTVh2c0FfODUwRktwajY4a0dZdDZQVXZWWktuU0dITFJqUWhzRHo2dlNoaENxWHhvVjJ3S1hEU0kyNTk4a2w5Q1d3blk?oc=5",
+      "description": "SEBI plans to cut REIT and InvIT listing timeline from six working days to three &nbsp;&nbsp; PropNewsTime",
+      "source": "PropNewsTime",
+      "publishedAt": "2026-12-04T12:48:19.000Z",
       "city": "India",
       "category": "Market & policy",
       "tone": "neutral",
@@ -327,23 +227,445 @@
       "stream": "reit"
     },
     {
-      "id": "2e874e3d",
-      "title": "Puravankara acquires 3.68-acre land parcel in Bengaluru for commercial use - scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd09XMVIzVlBkck9yRzlCM0FRSFdIR1ZIeWF2Y2NZd1VEOTEweHI0aGxNaDYyaWdJdmRhNkZzdXk1NnB0QnZrUTBEU0RJcVVKX1F1Zk5FS1RGWGNYbkFYbFdqNWU2cVVzb1JYLWdqTk93MC01RXFJR1lDMFRHLWtJZVVKelpBQi1SYmYwbFJqVnFyZkdNcS0yZ2tpRXhTaXhGaEJnUW9DdVpJbUVfWTZiRnFSUW43Vkt0OXh2NzBWamRvUQ?oc=5",
-      "description": "Puravankara acquires 3.68-acre land parcel in Bengaluru for commercial use &nbsp;&nbsp; scanx.trade",
+      "id": "ac7e776b",
+      "title": "Mindspace REIT Raises Rs 500 Cr via Debentures - Rediff MoneyWiz",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTDlQaXg2QVBxVUFxVXJDXzBXOVRZUHZZbWVNV1M1ajdZRnBNRGp3YVNFMlFkd0ZkTmtrNjM4SmQ1OGhZV1NmeWJtZ01HT0drY2hSVHBtSHc2dkIxaS0ydkhKcGVKTGtYSjRXcmlkeEg5TmE3ZENYYVcwOThqQnl1RXhaVXVhblU0cFpWX24tR01MSXhpanJtR3R1WFFSTk3SAaQBQVVfeXFMTXdMOE1KUFpYMW16TWRIaHREc093dElYVDdUeW5tUUFzSlU2SC1LMmZFY1RhZkJUM0F2NzJEdG55ZU0xZ2daV3Q1WXQ3OE9HSVlyMW1FX1FzQVV5WHVUd3dfSUNWZEZGRTBfeUtJMHpVdzFqOXZfbTJmNWtOM1hYaXJzeXgtRDNsd2J6THkzcWxhTEJIc0IyNjdneGZfak5EbFdkRno?oc=5",
+      "description": "Mindspace REIT Raises Rs 500 Cr via Debentures &nbsp;&nbsp; Rediff MoneyWiz",
+      "source": "Rediff MoneyWiz",
+      "publishedAt": "2026-12-04T11:37:30.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "ace3b8f7",
+      "title": "Brookfield India REIT wins Climate Bonds India Award 2026 for bond issuance - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMmdYbkpOQVJoM1pxd20xeG8wWlhjX2lpd0ctX1Bya3VjejEyUE81Z2FpWlVwd1ZlM1dTZVNJM0hmYlpMZEpZM2dVY0xOdmZJMlk2N0JRUUM1YVZTUkJFX25icE9FdE9vZC1BMHRXOXRsLTJYbU5aWGZOTWVrTUM3bXpzd2JQUVJ6bEdxdWtTbElWWDJDVnZET0xrOEJXR3EwVG9BNTg4QUJzbHBMalhLWVQyQmtYVTJJcmU5Nnh3MA?oc=5",
+      "description": "Brookfield India REIT wins Climate Bonds India Award 2026 for bond issuance &nbsp;&nbsp; scanx.trade",
       "source": "scanx.trade",
-      "publishedAt": "2026-12-02T03:52:45.000Z",
+      "publishedAt": "2026-12-04T11:36:02.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [
+        "Brookfield India Real Estate Trust"
+      ],
+      "stream": "reit"
+    },
+    {
+      "id": "d960fd38",
+      "title": "Embassy REIT approves Rs 540 million acquisition of retail space at Mumbai's FIFC - Indian Infrastructure Magazine",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVWtnT2FNLWVqU3VpVUo1YTRPTEpKRlh3V0RBN0hncW5kNE9ieWRYaUR2Zm0zcGNwN1BKTzd3RC1tTktNczRKYktBanpJZzlxaUJHaFZKc0Vqa1doR1RSbDFuQVpTQk9mdUhVd3JveGZuTEVwTVE0Y2RNemVDQ0V0NVZkUVprbkhBX19MNTZlemdUYUVFUndzM0cwWEZTTlBOamhxOEdwQWI4cFltT0ZFQ1hVSEVVbDJreW1mVDJ2ZVVtTnMxdGlDaTlaTm5vd28?oc=5",
+      "description": "Embassy REIT approves Rs 540 million acquisition of retail space at Mumbai's FIFC &nbsp;&nbsp; Indian Infrastructure Magazine",
+      "source": "Indian Infrastructure Magazine",
+      "publishedAt": "2026-12-04T10:19:18.000Z",
+      "city": "Mumbai",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "34f40de2",
+      "title": "Sattva Group aims ₹900 cr revenue from luxury housing project in Hyderabad - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdzNhZmRPTXhEZ1FPd0RJdVNxYnJxdmJmNW9lNjQ3Y1NIUng3QnU0Ni1CN0EyUlk0MnFlQy1xU1RFY1U0eGpnXzJka0wwQWlicWxpYVNSXzZ4MkkzcTdMRGJleTFJS3JwV0ZzRGhibGdiUU5iMWZzVFpackM3NFVWNGJBVFFCYzFMckVUUHJvb1YtcUJDR24zSUEzYU1DbWs0Zklvak9vRVBnWnM4QndPdEUtdXZidHRJMGx2T09mTTBET1hjdTVtc19XRjNKTnE5RWRqbFZ6bVrSAd4BQVVfeXFMT1lUQjVfR3pfTFlzaW1IeDVZZXhUOFllRXNyLThYbWxMbDhtOXZLZkFWYW1xUlZNRlp1a0gtbVh0ZFloYzR1bEVEeWtEeFFldVNWVnZMWjdFWEpPR1BmT3dDelQ3N1Z2X0E2ZG0zS0xoRF9lWmV4SkNtS3JiTk5mVm8tOVoxZFNFcWpsdWxBalNfVzlMc3BVeWEya05kNjlCSEVoaUZoYlgtbDVld04zREVNbndTTHFxX2tPcUQwcF9PQ3JET0FaU2ZSVVNqTjNuOGhRWkxxYXVLWEpzTWt3?oc=5",
+      "description": "Sattva Group aims ₹900 cr revenue from luxury housing project in Hyderabad &nbsp;&nbsp; Business Standard",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-04T10:12:08.000Z",
+      "city": "Hyderabad",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [
+        "Sattva Group"
+      ],
+      "stream": "reit"
+    },
+    {
+      "id": "5860ec33",
+      "title": "Sattva Group Aims ₹900 Cr from Hyderabad Luxury Housing Project - Rediff MoneyWiz",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNXI0M0lyOEIxTUlVWVFXT0xRMU42c3JKd3ZIS2MxdGthTTVUYlJHYURoaHF4MTdEbFAzcU52SE9sbTJiRXROb1lZNlhxekQtU3dUV2tjMDRjTmxoeUJvYXRncDBmX3VYclJuTWptMVI5cGc4RTcwRFVzd1lXSHVHaDliYlhuSFZXRm1SWWhGUTNNUmVtaWpKb3lob1ZGUW56UDQ4VHdQcjJCT0ZROVY1NExPVWk5Vm9FN0HSAboBQVVfeXFMTzVyNDNJcjhCMU1JVVlRV09MUTFONnNySnd2SEtjMXRrYU01VGJSR2FEaGhxeDE3RGxQM3FOdkhPbG0yYkV0Tm9ZWTZYcXpELVN3VFdrYzA0Y05saHlCb2F0Z3AwZl91WHJSbk1qbTFSOXBnOEU3MERVc3dZV0h1R2g5YmJYbkhWV0ZtUlloRlEzTVJlbWlqSm95aG9WRlFuelA0OFR3UHIyQk9GUTlWNTRMT1VpOVZvRTdB?oc=5",
+      "description": "Sattva Group Aims ₹900 Cr from Hyderabad Luxury Housing Project &nbsp;&nbsp; Rediff MoneyWiz",
+      "source": "Rediff MoneyWiz",
+      "publishedAt": "2026-12-04T10:03:34.000Z",
+      "city": "Hyderabad",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Sattva Group"
+      ],
+      "stream": "reit"
+    },
+    {
+      "id": "16e1f859",
+      "title": "Puravankara to unveil luxe residential project in Bengaluru’s Hennur - Construction Week India",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNV3BnQVBRNkFsZGIwd1I4Wk1xUHJRbHZ2cko1cE5tTWVfTzVTMUpNbGFzbTRvS3U2MUdwTEdGalJWaWRWSVgxcWY5WHhoZHl6U3lqcV95ZnZYYTNUOWE2MDF1elF0RF9UMm5OcXpBQXdZMDZ5c3haTHRiQ2x5eG40clM1bUtCclIyRGpha3NJY1FKeXVqejNMQTgzRV9qWkl4a3QzcjVSUkJQa1laT0kyNEJ1ZVRKemZoaUZSUVBWRQ?oc=5",
+      "description": "Puravankara to unveil luxe residential project in Bengaluru’s Hennur &nbsp;&nbsp; Construction Week India",
+      "source": "Construction Week India",
+      "publishedAt": "2026-12-04T09:53:04.000Z",
       "city": "Bengaluru",
-      "category": "Land & acquisitions",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Puravankara Limited"
+      ],
+      "stream": "projects"
+    },
+    {
+      "id": "de236739",
+      "title": "Brigade Group, IFC to Invest Up to Rs. 840 Crore in Mid-Segment Housing Across South India - The Realty Today",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcXZLd25OdW1wUThMVmdDNDZIMll5WEIzMU9xeVhWb3drcnFVVlpnLThUTEhHZ3Q1M3VuWHlMTGh0cVViNFpndUNfTTZNdkczWHdOUEE4OFR0cWF4eUs2U3JVSy15TnZhQWRSWV9NUzdJRmlkRWQ0UXZKYjhzc3paazlHZC0zcDJZUXREQmN1c2FuT3F4NUJqRWhTdF9OTDBCMVY4Sm5nRU4wYXNQd05YWHZJZTQ4am9aNDZkQ2xJTTNGRnc4VmJMeWd4Ymo?oc=5",
+      "description": "Brigade Group, IFC to Invest Up to Rs. 840 Crore in Mid-Segment Housing Across South India &nbsp;&nbsp; The Realty Today",
+      "source": "The Realty Today",
+      "publishedAt": "2026-12-04T07:29:53.000Z",
+      "city": "India",
+      "category": "Capital & lending",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Brigade Enterprises"
+      ],
+      "stream": "funds"
+    },
+    {
+      "id": "acb387ee",
+      "title": "Puravankara to launch three-acre housing project in Bengaluru; acquires 3.68-acre Hebbal land - ET Realty",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTTdISEVDcVdfcE9YMzA4RTFsVmhWNE5Rejh2MFJDUm94SmVkc3hfSW9wVTZQNHFzSUUxS3c2ZE9sSTMwWWIzNUwxQlZZcUJoenVhSEUtYW1iY0FPclJGdE1KOUVGRnAxUkx1VTlkZThwUmoxN1JLckxNT1IwVHBFZkJNbjFGb2cydGJLQUo0clF4eEwzQnlDS2xJZjRVNkVtcXhJdTd0S3NGcmRtWWFpNVl6b0FvQWFFVjBkUDFhZUFDRWRHaXVNNmcxVVh0YnJaRDFqUW9mbjB2Ml9aN2pOdThaMjBrelY0OUZrOWdyRlI2TkdpUWg00gH3AUFVX3lxTE1NN0hIRUNxV19wT1gzMDhFMWxWaFY0TlF6OHYwUkNSb3hKZWRzeF9Jb3BVNlA0cXNJRTFLdzZkT2xJMzBZYjM1TDFCVllxQmh6dWFIRS1hbWJjQU9yUkZ0TUo5RUZGcDFSTHVVOWRlOHBSajE3UktyTE1PUjBUcEVmQk1uMUZvZzJ0YktBSjRyUXh4TDNCeUNLbElmNFU2RW1xeEl1N3RLc0ZyZG1ZYWk1WXpvQW9BYUVWMGRQMWFlQUNFZEdpdU02ZzFVWHRiclpEMWpRb2ZuMHYyX1o3ak51OFoyMGt6VjQ5Rms5Z3JGUjZOR2lRaDQ?oc=5",
+      "description": "Puravankara to launch three-acre housing project in Bengaluru; acquires 3.68-acre Hebbal land &nbsp;&nbsp; ET Realty",
+      "source": "ET Realty",
+      "publishedAt": "2026-12-04T05:30:00.000Z",
+      "city": "Bengaluru",
+      "category": "Projects & launches",
       "tone": "positive",
       "priority": "normal",
       "entities": [
         "Puravankara Limited"
       ],
+      "stream": "projects"
+    },
+    {
+      "id": "6e4182dd",
+      "title": "Mumbai Housing Grows as Affordable Segment Weakens - ET Edge Insights",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRnFiMmpETVg3M2hsU3Q2b3A3ZUU2V0FZU044cHZmN05LbENHVFVBSm1EdmNla09GZEVmS0JjMUZ6bHkzNE5PUXNGb054QUR1aHhwczJYOWxGQ1JDT3UxZllZUWZPZmI4V2NHTndlQk5TLVZydjlOSGF5RXZZcWZRMVJnOWRBejdrWWdHZ1JiRnJhX2w3VW1sbTBWTk96U21PYjhTMjYwTXR5b29fNUJHbnZwWFZzWkxFdFJHSTl4Y2ZiT0tMeHc?oc=5",
+      "description": "Mumbai Housing Grows as Affordable Segment Weakens &nbsp;&nbsp; ET Edge Insights",
+      "source": "ET Edge Insights",
+      "publishedAt": "2026-12-04T04:30:11.000Z",
+      "city": "Mumbai",
+      "category": "Land & acquisitions",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
       "stream": "land"
+    },
+    {
+      "id": "3672f0c6",
+      "title": "Sebi revises exit offer norms for REITs, InvITs - ET Realty",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZy1keG1HcGJ0d21XRjhKTFdTeDJrbmhiblZMSkF2ZjR1M25lTmVmRHlDY3V3UVdueGtmMHdzSEJweEo5SXVZX1NhOWpZUWxSWklfZ2UzdFpEa0VXNjF2UVdHZk0xQkVxQTRCdXlkLXFLcm95cndWMXZ3UzBtYnZ5c0dPNGY2YnJ1MFdlZXlabnZJZ0htc2R1YnpOUENUa1U4UlV3RExEaFJEcmpTbGk4a0tCQ0EtVE3SAbwBQVVfeXFMUDhrRWZLbjV1alZVcVVjZHh1ZlVNdTB2UEZVWnlKVlhkQXNtX1dydi1vUWRXNmdOWXV4eGJadWhpTVhXaHB4bHdobUJHX2RvTnBtdlZsSU5JNGlMVlNDRXZweVVrbnI4bVcyNjkyREg2YV9ZS2pxWThIV2huZ0FpSllKelY4bnVkaFctZFdnczJXNUw2enZ3UVFPX2JrNVFBLWllZWpOeVpEZU00VDVDWUJJWHBVT3p4Nnh4Z3I?oc=5",
+      "description": "Sebi revises exit offer norms for REITs, InvITs &nbsp;&nbsp; ET Realty",
+      "source": "ET Realty",
+      "publishedAt": "2026-12-04T04:19:24.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "5c9a84c9",
+      "title": "Puravankara unveils ₹650 crore luxury residential project in North Bengaluru - Business Upturn",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXpjWVJOaXplOGhzTk5oU18tSkpoODhzSWtXZUREcHRvREU0ek5kajlsR2RiMWhsUVFZb0lvNF81LTg1bkpqU2g3MEM5TC1yNTlPMy1uZVdZTnpmTmZjWWZHU1hLRVpVUVV1cURqWmd3N0dsRVVSSW9VZFV2TXdvejZQTTNiWnlXSFpRUmZvdXJROGg5R2hYWnR3dG9ySng4SDdHUnRxMWNMNWMxZ1lfNEI0cU8?oc=5",
+      "description": "Puravankara unveils ₹650 crore luxury residential project in North Bengaluru &nbsp;&nbsp; Business Upturn",
+      "source": "Business Upturn",
+      "publishedAt": "2026-12-04T03:54:54.000Z",
+      "city": "Bengaluru",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Puravankara Limited"
+      ],
+      "stream": "projects"
+    },
+    {
+      "id": "d0659a67",
+      "title": "SEBI Eases InvIT Conversion With 75% Votes Cast Rule, Tightens REIT and InvIT Investor Exits - Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNGpOZWs3bG1ld2lqWlZkTV9DbkNiVmFTcnZiNE1LRjh0c1VsNEU0cVg1ODZWTFY0M1BnbXhZLU9XcHNZWEZhRF95WUplaGtwVXFnUkdOZUxTREhuaU9yYW96VHZ6TXFIWUxxZHY2NkJ2ZEJmMGxFRmpBRkEtcEYzaUlWUmFOMlhxOFRYQ1pvS2psVGZOWlFUbzViQzIxdlYxR3Q5QUJRTlRQdHU2MVcxRklpMDBwaDVkRjJwQ0Q2WQ?oc=5",
+      "description": "SEBI Eases InvIT Conversion With 75% Votes Cast Rule, Tightens REIT and InvIT Investor Exits &nbsp;&nbsp; Kotak Neo",
+      "source": "Kotak Neo",
+      "publishedAt": "2026-12-04T03:48:44.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "198528b5",
+      "title": "UMH Properties (NYSE: UMH) Adds Fixed-Rate Financing for a Housing Community - Kalkine India",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaW4wM0hxMHdmanRrNU0wOUYzYjRVeF8yQ1hOeG8teDRlbkpEYnREWGJLRFNwV01VUE13anZKU3cwZTFvMGROX3U1M3dob1J2MmxYUmNaRkFpX3o3M0RPbTZGbjh1bHFmb2hjZ1drUk5HbU9xUmJmbmNab2pHaHgzcWo5Qmw1dXRGZFFPbDQ1a1NKUVItckt0b1Q3Wmt1VTZsNW14OGZyT0dHMHZucXEzV0l3Y1BxRU5rYU80?oc=5",
+      "description": "UMH Properties (NYSE: UMH) Adds Fixed-Rate Financing for a Housing Community &nbsp;&nbsp; Kalkine India",
+      "source": "Kalkine India",
+      "publishedAt": "2026-12-03T13:36:00.000Z",
+      "city": "India",
+      "category": "Capital & lending",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "funds"
+    },
+    {
+      "id": "bcbd35a8",
+      "title": "Chandak Group Raises Rs. 200 Crore from Japanese Investors for Chembur Project - The Realty Today",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZTVYRWhVaGVUMUY3S3NIWHgtSm5wUXdISGZraFlWTDlJWDdZQkx5OGlUZVkzZ2ZDR3o5RjVSYnVOUEZad2swWnM2eHlNc2p2YjZlZTF6eENnQzU0MnZwSy0xT25nVEhYTXBSeVBULTVRMFplbFc0TUpJWnF4R21TY0RMZEdfQzVFdlctendHY2YzOXJMV3MxZ1ZOQjhwTVU3VlJGNmltU1RuQnIwbnRtNGl2NGZqaEg3RnhzU013?oc=5",
+      "description": "Chandak Group Raises Rs. 200 Crore from Japanese Investors for Chembur Project &nbsp;&nbsp; The Realty Today",
+      "source": "The Realty Today",
+      "publishedAt": "2026-12-03T12:01:23.000Z",
+      "city": "Mumbai",
+      "category": "Projects & launches",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "projects"
     }
   ],
   "items": [
+    {
+      "id": "7bbcb158",
+      "title": "Sattva Group expands residential footprint in Hyderabad with the launch of 42 luxury villas in Narsingi - The Realty Today",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcTZ0Q1dfWmVWUVhrMy1lVnpjaW5kVFBQMW5nN1lVcUxNVHR0QVdILWZaMHQ2QUFGWUJNRXJPaUQzOGh5Q0d6WFAySXdlcjZFbzdpWEw1X2tHV1RnbG9xR1Q1UHl3WG1SRWVrQUZ3WnJGSy1vbnRJVm9QaEZXd3RJNm5tNVkwWFlnMWp1T2R1a0V5Q1pBYVhWUGlENWx2ano1NzdWNUN5VUxpSTFHNndUbHEzbzVxVXlTZmRIVVVVd2dTbEhUZDJzQW8tbjBDdUdfRUZjUDJac3JYSUhuWEphZw?oc=5",
+      "description": "Sattva Group expands residential footprint in Hyderabad with the launch of 42 luxury villas in Narsingi &nbsp;&nbsp; The Realty Today",
+      "source": "The Realty Today",
+      "publishedAt": "2026-12-05T06:59:24.000Z",
+      "city": "Bengaluru",
+      "category": "Projects & launches",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [
+        "Sattva Group"
+      ],
+      "stream": "projects"
+    },
+    {
+      "id": "d627f864",
+      "title": "Hyderabad’s luxury housing pull draws Sattva Group back - The Hans India",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOG5GRGpzZXNxX19Lc0FXSmpST1pSWERkQXdaNi0tZ3E3aFFuM0FsZzEwUzA2V3FGQkctcmpDNXU3UEg2blc0b1hacnplOUdrNmlSQnhxZ2JkR0RLSktHQXZyNXl4SVRLNS1OSTVaT1g3TVFSMUJqSzlVVG5xQnNhLWVTeGo5c0x3c3c3NFlvZFd4cVlqYjZZWkVxNzVYdXllXzRBaTRjMzhBaUladDBhUEhCZ1hNVnNrVWNR0gG7AUFVX3lxTE84bkZEanNlc3FfX0tzQVdKalJPWlJYRGRBd1o2LS1ncTdoUW4zQWxnMTBTMDZXcUZCRy1yakM1dTdQSDZuVzRvWFpyemU5R2s2aVJCeHFnYmRHREtKS0dBdnI1eXhJVEs1LU5JNVpPWDdNUVIxQmpLOVVUbnFCc2EtZVN4ajlzTHdzdzc0WW9kV3hxWWpiNllaRXE3NVh1eWVfNEFpNGMzOEFpSVp0MGFQSEJnWE1Wc2tVY1E?oc=5",
+      "description": "Hyderabad’s luxury housing pull draws Sattva Group back &nbsp;&nbsp; The Hans India",
+      "source": "The Hans India",
+      "publishedAt": "2026-12-04T22:15:07.000Z",
+      "city": "Hyderabad",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Sattva Group"
+      ],
+      "stream": "reit"
+    },
+    {
+      "id": "f20195c3",
+      "title": "SEBI plans to cut REIT and InvIT listing timeline from six working days to three - PropNewsTime",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNakxKMFZseGJsTGsxTzVkVVNCanM5alEyWjZmenVBcmZHdk5FdHpFc3lBdS1IMzU2VmU5ZUllWHZzTEd0aWVDUFh5c3pyaXpsc3JTakJoN0hoTGZDSTRLODlzWkZmcUFlZFZNbkd3RTZNSWlXbmxOZ3o4a3pjeVFENTNXQXp2cjJaTVh2c0FfODUwRktwajY4a0dZdDZQVXZWWktuU0dITFJqUWhzRHo2dlNoaENxWHhvVjJ3S1hEU0kyNTk4a2w5Q1d3blk?oc=5",
+      "description": "SEBI plans to cut REIT and InvIT listing timeline from six working days to three &nbsp;&nbsp; PropNewsTime",
+      "source": "PropNewsTime",
+      "publishedAt": "2026-12-04T12:48:19.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "ac7e776b",
+      "title": "Mindspace REIT Raises Rs 500 Cr via Debentures - Rediff MoneyWiz",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTDlQaXg2QVBxVUFxVXJDXzBXOVRZUHZZbWVNV1M1ajdZRnBNRGp3YVNFMlFkd0ZkTmtrNjM4SmQ1OGhZV1NmeWJtZ01HT0drY2hSVHBtSHc2dkIxaS0ydkhKcGVKTGtYSjRXcmlkeEg5TmE3ZENYYVcwOThqQnl1RXhaVXVhblU0cFpWX24tR01MSXhpanJtR3R1WFFSTk3SAaQBQVVfeXFMTXdMOE1KUFpYMW16TWRIaHREc093dElYVDdUeW5tUUFzSlU2SC1LMmZFY1RhZkJUM0F2NzJEdG55ZU0xZ2daV3Q1WXQ3OE9HSVlyMW1FX1FzQVV5WHVUd3dfSUNWZEZGRTBfeUtJMHpVdzFqOXZfbTJmNWtOM1hYaXJzeXgtRDNsd2J6THkzcWxhTEJIc0IyNjdneGZfak5EbFdkRno?oc=5",
+      "description": "Mindspace REIT Raises Rs 500 Cr via Debentures &nbsp;&nbsp; Rediff MoneyWiz",
+      "source": "Rediff MoneyWiz",
+      "publishedAt": "2026-12-04T11:37:30.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "ace3b8f7",
+      "title": "Brookfield India REIT wins Climate Bonds India Award 2026 for bond issuance - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMmdYbkpOQVJoM1pxd20xeG8wWlhjX2lpd0ctX1Bya3VjejEyUE81Z2FpWlVwd1ZlM1dTZVNJM0hmYlpMZEpZM2dVY0xOdmZJMlk2N0JRUUM1YVZTUkJFX25icE9FdE9vZC1BMHRXOXRsLTJYbU5aWGZOTWVrTUM3bXpzd2JQUVJ6bEdxdWtTbElWWDJDVnZET0xrOEJXR3EwVG9BNTg4QUJzbHBMalhLWVQyQmtYVTJJcmU5Nnh3MA?oc=5",
+      "description": "Brookfield India REIT wins Climate Bonds India Award 2026 for bond issuance &nbsp;&nbsp; scanx.trade",
+      "source": "scanx.trade",
+      "publishedAt": "2026-12-04T11:36:02.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [
+        "Brookfield India Real Estate Trust"
+      ],
+      "stream": "reit"
+    },
+    {
+      "id": "d960fd38",
+      "title": "Embassy REIT approves Rs 540 million acquisition of retail space at Mumbai's FIFC - Indian Infrastructure Magazine",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVWtnT2FNLWVqU3VpVUo1YTRPTEpKRlh3V0RBN0hncW5kNE9ieWRYaUR2Zm0zcGNwN1BKTzd3RC1tTktNczRKYktBanpJZzlxaUJHaFZKc0Vqa1doR1RSbDFuQVpTQk9mdUhVd3JveGZuTEVwTVE0Y2RNemVDQ0V0NVZkUVprbkhBX19MNTZlemdUYUVFUndzM0cwWEZTTlBOamhxOEdwQWI4cFltT0ZFQ1hVSEVVbDJreW1mVDJ2ZVVtTnMxdGlDaTlaTm5vd28?oc=5",
+      "description": "Embassy REIT approves Rs 540 million acquisition of retail space at Mumbai's FIFC &nbsp;&nbsp; Indian Infrastructure Magazine",
+      "source": "Indian Infrastructure Magazine",
+      "publishedAt": "2026-12-04T10:19:18.000Z",
+      "city": "Mumbai",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "34f40de2",
+      "title": "Sattva Group aims ₹900 cr revenue from luxury housing project in Hyderabad - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdzNhZmRPTXhEZ1FPd0RJdVNxYnJxdmJmNW9lNjQ3Y1NIUng3QnU0Ni1CN0EyUlk0MnFlQy1xU1RFY1U0eGpnXzJka0wwQWlicWxpYVNSXzZ4MkkzcTdMRGJleTFJS3JwV0ZzRGhibGdiUU5iMWZzVFpackM3NFVWNGJBVFFCYzFMckVUUHJvb1YtcUJDR24zSUEzYU1DbWs0Zklvak9vRVBnWnM4QndPdEUtdXZidHRJMGx2T09mTTBET1hjdTVtc19XRjNKTnE5RWRqbFZ6bVrSAd4BQVVfeXFMT1lUQjVfR3pfTFlzaW1IeDVZZXhUOFllRXNyLThYbWxMbDhtOXZLZkFWYW1xUlZNRlp1a0gtbVh0ZFloYzR1bEVEeWtEeFFldVNWVnZMWjdFWEpPR1BmT3dDelQ3N1Z2X0E2ZG0zS0xoRF9lWmV4SkNtS3JiTk5mVm8tOVoxZFNFcWpsdWxBalNfVzlMc3BVeWEya05kNjlCSEVoaUZoYlgtbDVld04zREVNbndTTHFxX2tPcUQwcF9PQ3JET0FaU2ZSVVNqTjNuOGhRWkxxYXVLWEpzTWt3?oc=5",
+      "description": "Sattva Group aims ₹900 cr revenue from luxury housing project in Hyderabad &nbsp;&nbsp; Business Standard",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-04T10:12:08.000Z",
+      "city": "Hyderabad",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [
+        "Sattva Group"
+      ],
+      "stream": "reit"
+    },
+    {
+      "id": "5860ec33",
+      "title": "Sattva Group Aims ₹900 Cr from Hyderabad Luxury Housing Project - Rediff MoneyWiz",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNXI0M0lyOEIxTUlVWVFXT0xRMU42c3JKd3ZIS2MxdGthTTVUYlJHYURoaHF4MTdEbFAzcU52SE9sbTJiRXROb1lZNlhxekQtU3dUV2tjMDRjTmxoeUJvYXRncDBmX3VYclJuTWptMVI5cGc4RTcwRFVzd1lXSHVHaDliYlhuSFZXRm1SWWhGUTNNUmVtaWpKb3lob1ZGUW56UDQ4VHdQcjJCT0ZROVY1NExPVWk5Vm9FN0HSAboBQVVfeXFMTzVyNDNJcjhCMU1JVVlRV09MUTFONnNySnd2SEtjMXRrYU01VGJSR2FEaGhxeDE3RGxQM3FOdkhPbG0yYkV0Tm9ZWTZYcXpELVN3VFdrYzA0Y05saHlCb2F0Z3AwZl91WHJSbk1qbTFSOXBnOEU3MERVc3dZV0h1R2g5YmJYbkhWV0ZtUlloRlEzTVJlbWlqSm95aG9WRlFuelA0OFR3UHIyQk9GUTlWNTRMT1VpOVZvRTdB?oc=5",
+      "description": "Sattva Group Aims ₹900 Cr from Hyderabad Luxury Housing Project &nbsp;&nbsp; Rediff MoneyWiz",
+      "source": "Rediff MoneyWiz",
+      "publishedAt": "2026-12-04T10:03:34.000Z",
+      "city": "Hyderabad",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Sattva Group"
+      ],
+      "stream": "reit"
+    },
+    {
+      "id": "16e1f859",
+      "title": "Puravankara to unveil luxe residential project in Bengaluru’s Hennur - Construction Week India",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNV3BnQVBRNkFsZGIwd1I4Wk1xUHJRbHZ2cko1cE5tTWVfTzVTMUpNbGFzbTRvS3U2MUdwTEdGalJWaWRWSVgxcWY5WHhoZHl6U3lqcV95ZnZYYTNUOWE2MDF1elF0RF9UMm5OcXpBQXdZMDZ5c3haTHRiQ2x5eG40clM1bUtCclIyRGpha3NJY1FKeXVqejNMQTgzRV9qWkl4a3QzcjVSUkJQa1laT0kyNEJ1ZVRKemZoaUZSUVBWRQ?oc=5",
+      "description": "Puravankara to unveil luxe residential project in Bengaluru’s Hennur &nbsp;&nbsp; Construction Week India",
+      "source": "Construction Week India",
+      "publishedAt": "2026-12-04T09:53:04.000Z",
+      "city": "Bengaluru",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Puravankara Limited"
+      ],
+      "stream": "projects"
+    },
+    {
+      "id": "de236739",
+      "title": "Brigade Group, IFC to Invest Up to Rs. 840 Crore in Mid-Segment Housing Across South India - The Realty Today",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcXZLd25OdW1wUThMVmdDNDZIMll5WEIzMU9xeVhWb3drcnFVVlpnLThUTEhHZ3Q1M3VuWHlMTGh0cVViNFpndUNfTTZNdkczWHdOUEE4OFR0cWF4eUs2U3JVSy15TnZhQWRSWV9NUzdJRmlkRWQ0UXZKYjhzc3paazlHZC0zcDJZUXREQmN1c2FuT3F4NUJqRWhTdF9OTDBCMVY4Sm5nRU4wYXNQd05YWHZJZTQ4am9aNDZkQ2xJTTNGRnc4VmJMeWd4Ymo?oc=5",
+      "description": "Brigade Group, IFC to Invest Up to Rs. 840 Crore in Mid-Segment Housing Across South India &nbsp;&nbsp; The Realty Today",
+      "source": "The Realty Today",
+      "publishedAt": "2026-12-04T07:29:53.000Z",
+      "city": "India",
+      "category": "Capital & lending",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Brigade Enterprises"
+      ],
+      "stream": "funds"
+    },
+    {
+      "id": "acb387ee",
+      "title": "Puravankara to launch three-acre housing project in Bengaluru; acquires 3.68-acre Hebbal land - ET Realty",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTTdISEVDcVdfcE9YMzA4RTFsVmhWNE5Rejh2MFJDUm94SmVkc3hfSW9wVTZQNHFzSUUxS3c2ZE9sSTMwWWIzNUwxQlZZcUJoenVhSEUtYW1iY0FPclJGdE1KOUVGRnAxUkx1VTlkZThwUmoxN1JLckxNT1IwVHBFZkJNbjFGb2cydGJLQUo0clF4eEwzQnlDS2xJZjRVNkVtcXhJdTd0S3NGcmRtWWFpNVl6b0FvQWFFVjBkUDFhZUFDRWRHaXVNNmcxVVh0YnJaRDFqUW9mbjB2Ml9aN2pOdThaMjBrelY0OUZrOWdyRlI2TkdpUWg00gH3AUFVX3lxTE1NN0hIRUNxV19wT1gzMDhFMWxWaFY0TlF6OHYwUkNSb3hKZWRzeF9Jb3BVNlA0cXNJRTFLdzZkT2xJMzBZYjM1TDFCVllxQmh6dWFIRS1hbWJjQU9yUkZ0TUo5RUZGcDFSTHVVOWRlOHBSajE3UktyTE1PUjBUcEVmQk1uMUZvZzJ0YktBSjRyUXh4TDNCeUNLbElmNFU2RW1xeEl1N3RLc0ZyZG1ZYWk1WXpvQW9BYUVWMGRQMWFlQUNFZEdpdU02ZzFVWHRiclpEMWpRb2ZuMHYyX1o3ak51OFoyMGt6VjQ5Rms5Z3JGUjZOR2lRaDQ?oc=5",
+      "description": "Puravankara to launch three-acre housing project in Bengaluru; acquires 3.68-acre Hebbal land &nbsp;&nbsp; ET Realty",
+      "source": "ET Realty",
+      "publishedAt": "2026-12-04T05:30:00.000Z",
+      "city": "Bengaluru",
+      "category": "Projects & launches",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [
+        "Puravankara Limited"
+      ],
+      "stream": "projects"
+    },
+    {
+      "id": "6e4182dd",
+      "title": "Mumbai Housing Grows as Affordable Segment Weakens - ET Edge Insights",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRnFiMmpETVg3M2hsU3Q2b3A3ZUU2V0FZU044cHZmN05LbENHVFVBSm1EdmNla09GZEVmS0JjMUZ6bHkzNE5PUXNGb054QUR1aHhwczJYOWxGQ1JDT3UxZllZUWZPZmI4V2NHTndlQk5TLVZydjlOSGF5RXZZcWZRMVJnOWRBejdrWWdHZ1JiRnJhX2w3VW1sbTBWTk96U21PYjhTMjYwTXR5b29fNUJHbnZwWFZzWkxFdFJHSTl4Y2ZiT0tMeHc?oc=5",
+      "description": "Mumbai Housing Grows as Affordable Segment Weakens &nbsp;&nbsp; ET Edge Insights",
+      "source": "ET Edge Insights",
+      "publishedAt": "2026-12-04T04:30:11.000Z",
+      "city": "Mumbai",
+      "category": "Land & acquisitions",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "land"
+    },
+    {
+      "id": "3672f0c6",
+      "title": "Sebi revises exit offer norms for REITs, InvITs - ET Realty",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZy1keG1HcGJ0d21XRjhKTFdTeDJrbmhiblZMSkF2ZjR1M25lTmVmRHlDY3V3UVdueGtmMHdzSEJweEo5SXVZX1NhOWpZUWxSWklfZ2UzdFpEa0VXNjF2UVdHZk0xQkVxQTRCdXlkLXFLcm95cndWMXZ3UzBtYnZ5c0dPNGY2YnJ1MFdlZXlabnZJZ0htc2R1YnpOUENUa1U4UlV3RExEaFJEcmpTbGk4a0tCQ0EtVE3SAbwBQVVfeXFMUDhrRWZLbjV1alZVcVVjZHh1ZlVNdTB2UEZVWnlKVlhkQXNtX1dydi1vUWRXNmdOWXV4eGJadWhpTVhXaHB4bHdobUJHX2RvTnBtdlZsSU5JNGlMVlNDRXZweVVrbnI4bVcyNjkyREg2YV9ZS2pxWThIV2huZ0FpSllKelY4bnVkaFctZFdnczJXNUw2enZ3UVFPX2JrNVFBLWllZWpOeVpEZU00VDVDWUJJWHBVT3p4Nnh4Z3I?oc=5",
+      "description": "Sebi revises exit offer norms for REITs, InvITs &nbsp;&nbsp; ET Realty",
+      "source": "ET Realty",
+      "publishedAt": "2026-12-04T04:19:24.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "5c9a84c9",
+      "title": "Puravankara unveils ₹650 crore luxury residential project in North Bengaluru - Business Upturn",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXpjWVJOaXplOGhzTk5oU18tSkpoODhzSWtXZUREcHRvREU0ek5kajlsR2RiMWhsUVFZb0lvNF81LTg1bkpqU2g3MEM5TC1yNTlPMy1uZVdZTnpmTmZjWWZHU1hLRVpVUVV1cURqWmd3N0dsRVVSSW9VZFV2TXdvejZQTTNiWnlXSFpRUmZvdXJROGg5R2hYWnR3dG9ySng4SDdHUnRxMWNMNWMxZ1lfNEI0cU8?oc=5",
+      "description": "Puravankara unveils ₹650 crore luxury residential project in North Bengaluru &nbsp;&nbsp; Business Upturn",
+      "source": "Business Upturn",
+      "publishedAt": "2026-12-04T03:54:54.000Z",
+      "city": "Bengaluru",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Puravankara Limited"
+      ],
+      "stream": "projects"
+    },
+    {
+      "id": "d0659a67",
+      "title": "SEBI Eases InvIT Conversion With 75% Votes Cast Rule, Tightens REIT and InvIT Investor Exits - Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNGpOZWs3bG1ld2lqWlZkTV9DbkNiVmFTcnZiNE1LRjh0c1VsNEU0cVg1ODZWTFY0M1BnbXhZLU9XcHNZWEZhRF95WUplaGtwVXFnUkdOZUxTREhuaU9yYW96VHZ6TXFIWUxxZHY2NkJ2ZEJmMGxFRmpBRkEtcEYzaUlWUmFOMlhxOFRYQ1pvS2psVGZOWlFUbzViQzIxdlYxR3Q5QUJRTlRQdHU2MVcxRklpMDBwaDVkRjJwQ0Q2WQ?oc=5",
+      "description": "SEBI Eases InvIT Conversion With 75% Votes Cast Rule, Tightens REIT and InvIT Investor Exits &nbsp;&nbsp; Kotak Neo",
+      "source": "Kotak Neo",
+      "publishedAt": "2026-12-04T03:48:44.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
     {
       "id": "198528b5",
       "title": "UMH Properties (NYSE: UMH) Adds Fixed-Rate Financing for a Housing Community - Kalkine India",
@@ -403,6 +725,22 @@
       "stream": "lenders"
     },
     {
+      "id": "7c43388f",
+      "title": "DLF gets RERA approval for second phase of Mumbai's The Westpark; launch likely this month - Fortune India",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTWVJNUFZTGtsdXNOUzJTWUtGd3I2LVlCcElyVlVRZlpDcXNnMV9kOG5WbGZWaV9KaHZDaVR2eHFkek9XbkhrODFVSzZiZnRuSDVVRUFjd1RlM1lNNDNSaDNzX21PejR4WnFzWTlVSVIyYXhEdDU2UUk0NUlTMnNvcmxoTUFfcDY4YlVRS090bVZYc0M5ZjdITEV2ZC1HMEJuMEkzSW5NZ185aFJNY1I4WnUtUVdROTNhYzBrTUx0Z3hzTTdjUGdDMkJMaWJHbHZTa2fSAd8BQVVfeXFMUEY3YzhPak5JWHRyc1J6WXFQQ0w2MEdMSi1uMXFndmVRRG8zT09pbWkwMnM1dHNoZWJ2clpMSlNUbm1BUGU4bVI1MTNmczNVUmFnenpRaS1WZTRxS1Y5OG9JaGdGRGItV29ITklhLWhHZVpKcHMwejR2TDg3aXdtS2JtR3hfcGViSG1RUDU5YTVmTmptalNjRjZFZmRILW5qTmdtdk1CX3d1emp0QlBaYzhsSjBNTmxaTlFzdGZkQVNKajhvTjBGRWFuWUFOUlBhblNZa0Jac2w2QUpYa1NzTQ?oc=5",
+      "description": "DLF gets RERA approval for second phase of Mumbai's The Westpark; launch likely this month &nbsp;&nbsp; Fortune India",
+      "source": "Fortune India",
+      "publishedAt": "2026-12-03T08:22:18.000Z",
+      "city": "Mumbai",
+      "category": "Projects & launches",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [
+        "DLF Limited"
+      ],
+      "stream": "projects"
+    },
+    {
       "id": "a4450641",
       "title": "Hebbal commercial project adds 0.94m sq ft to pipeline - Urban Acres",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWRk9tUFdjTExyWnBNQThHMzFRSUlGamV3c1MxSWlUZm9FR0k3UlFYNF9UMnBudjdyM1hBb1VuMF9IZHI5OXFRTDhUSmsxNDMybEZzVDdlZjZWRkxYRXhHV2w4aGh0R0RiUDZvc3lyaWZKNHFCajdZeUJB?oc=5",
@@ -418,9 +756,9 @@
     },
     {
       "id": "927a47de",
-      "title": "What is driving India's real estate investment shift? - Moneycontrol.com",
+      "title": "OPINION | What is driving India's real estate investment shift? - Moneycontrol.com",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRmJVR1ZHSVh2REM5SXdBMHNkbmpLakxkeDlPV2tPZVlPRHd5RFNfOWRTVFBTLVlEYUVlNnk5bXdDcmpFaGJKcWp6U1ZxQmtwRUJrUDVxeDlMSURBV0k3UWhleUg3bURZUGtDbjQtdzROemZtb0ZmZE5KRTUyR093OXBCcUxaZjAwcHUtYVpuSjVEWXNvZ2tHbExhTzRiWUpDa2ZJY0sxRHNJMTBC0gGyAUFVX3lxTE9IQ0VFeTFmOGpHYlFwcl8zbW9NT3NoRDBQeXZKdl9iMjZCM2Y2Yk5RRFRiOHlMenRvYkVHSV9wdWNBOFdkTjdKOU94b0pMRHZVR1RTcEd5aEI4QVhrR2xHVG1HN01JejdZdGE4WFdGVkVxUWhDb0ZKQzVzdzl4STJreHIwLVowbVdONWZOWjd4Y3NBS3RCcGVQMUZVN3FQN0dSMnNrNS1tZUlKT1Nob2N0YXc?oc=5",
-      "description": "What is driving India's real estate investment shift? &nbsp;&nbsp; Moneycontrol.com",
+      "description": "OPINION | What is driving India's real estate investment shift? &nbsp;&nbsp; Moneycontrol.com",
       "source": "Moneycontrol.com",
       "publishedAt": "2026-12-03T04:23:50.000Z",
       "city": "India",
@@ -635,6 +973,48 @@
       "priority": "normal",
       "entities": [],
       "stream": "projects"
+    },
+    {
+      "id": "53d70836",
+      "title": "Sebi weighs faster listings for REIT and InvIT rules - Urban Acres",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9HaXRRV1FoMURld0o3Z0tfQ2t0a2o3SHIzR2VjcFdENzIyUUFGZ2JQMUlIdUZ2UmtTQm90T0g5VG80ME5ZWUpyaHRxTTZEY18zVGZULTRQU2p0d204S0xZZ0s4cHlMaDFTVWoxc1A4ekZtZXJTLUJQXw?oc=5",
+      "description": "Sebi weighs faster listings for REIT and InvIT rules &nbsp;&nbsp; Urban Acres",
+      "source": "Urban Acres",
+      "publishedAt": "2026-12-01T10:24:50.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "408514b0",
+      "title": "SEBI targets faster REIT and InvIT listings for asset recycling - Urban Acres",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YT2U5YThvS0ZaRUZCNjl1cVpLQUlta2xLOVZKY0ljMWozb2VYSkNRbGVpZ0Vodk0tZ1NXMlBvRFlXMFQ5WlU2Q29QQmRvOEVQdG1aQ2lXT1dNMTRZd09xT3padExtU3ZXRDRzZ0stMnZQTUZ6NExiakJR?oc=5",
+      "description": "SEBI targets faster REIT and InvIT listings for asset recycling &nbsp;&nbsp; Urban Acres",
+      "source": "Urban Acres",
+      "publishedAt": "2026-12-01T10:07:09.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "48ba3ad7",
+      "title": "Sebi wants stronger REIT, InvIT rules as combined assets hit Rs 10.5 lakh crore - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbFFJbmhwVGNPbGZCLTA3YWZ2VzZwci00SEdZcjdOYVRGeDZjbkVkelBGRDNtYW1NTHAwZ29TR1hBOVlSZVBfa2x2X3lwMWhLTUNkZWswZ2I1VDNFZVRzT3dmMEk4RXZjTVZEQlZ3OF9RemEtekJMRlVRVjVVdHlQNkhkRFlPWnlaTGRuTldnUTY0dXY0cjVWUWVhWW5PWnJ0bkpDVUNpVzhsalBBeHFxNmYxZlRCRGhSS0poYzFlTU1aVnQ2akt2d0dtMENuSTk0TS1IMkV1LVl5TWw3M1ljYVdGcDhXQUXSAewBQVVfeXFMTmdGWXE3WnZKZHlicjBZamhORmFBWER2cGZ3WTVZdWFwVUx3RTc3c19MMFQyV2RRSzF3VGFqYzVjOGpnYVlVODY5TTFMVzY0RlZEYWZnOXNoVXNpcmFsV2x4emNfNWFaVzRIMjNJZkN2b0RuY0tfWUVNejNNR3FTUWdCYXYwZFA2SjJyWmVMSDFRTXVmNTYwWVJlTFRHallMTWNMb0hOX0gteDRzYUVsMVdSUzAzcHBBTGJrUS1Cb3otRWlXOFRXa0NsbmdkSzdsbmY5aE5XdUxFYVg5ZmpUaWlrbmlhSjNORGJsSng?oc=5",
+      "description": "Sebi wants stronger REIT, InvIT rules as combined assets hit Rs 10.5 lakh crore &nbsp;&nbsp; The Economic Times",
+      "source": "The Economic Times",
+      "publishedAt": "2026-12-01T10:03:34.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
     },
     {
       "id": "ff9fe1ad",
@@ -2779,118 +3159,6 @@
       "priority": "normal",
       "entities": [],
       "stream": "projects"
-    },
-    {
-      "id": "8d6365b4",
-      "title": "Rubics Realty launches 41-storey BeauMonte Tower C residential project at Sion Circle, Mumbai - Prop News Time",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMzBwRXpNTGtHRXdldU1RZURZY19VdDRBaHh5U0hEY1hGNXFibE01d09zMVlOcU9tQk82bHRwdTRXb3R6aEtSbXRjdUJIeW02TTZ2V0EwdHllSHVCcjVHSnNWY3hOV2R4R1ZiRjRrUm1kQnNKYWktUXo0MjJzTU9wNDQwUTJpSl9DNlNGVG5nMzBtWGthVWpLak9QVVhtMjVZZ0FwTTdXYlNvV1RKRWd1dWFUZ2Exc0FnRGZEUFBuT3A2dHd3NmlJWVY5Z1hfeEpCMzJNRkJVM0dWeVJ6?oc=5",
-      "description": "Rubics Realty launches 41-storey BeauMonte Tower C residential project at Sion Circle, Mumbai &nbsp;&nbsp; Prop News Time",
-      "source": "Prop News Time",
-      "publishedAt": "2026-11-05T06:00:23.000Z",
-      "city": "Mumbai",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "3f35123c",
-      "title": "Earnings call transcript: Boardwalk REIT misses Q3 2026 revenue forecast By Investing.com - Investing.com India",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcVpaTGNUdXdaWGNLeUFLVEUwb1k0bzlqQnBQdmdoTklwZnpjV0tQNGxaSlJKUTBORzBWbzJSakJ0TWljRkpQNmx6clRiYng4NXF1cEI5VkRENjBJcmkwQ0c3T3M3TWhGQ2FBRmp3OUdQT3FobTgzTUZzaTkxZ016Y3lVeFZmM1dLZXRldGZRZTZZNFdLeXBnaHRWWlJZVkpNeUVySHRPRGNmNTlSYUVJc0M3S1VCZmJaeGVsV1hHV21SdzlBSVhQWGVla0w?oc=5",
-      "description": "Earnings call transcript: Boardwalk REIT misses Q3 2026 revenue forecast By Investing.com &nbsp;&nbsp; Investing.com India",
-      "source": "Investing.com India",
-      "publishedAt": "2026-11-04T19:16:56.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "a07a3509",
-      "title": "Bengaluru construction costs rise 33% as Tamil Nadu material curbs squeeze developers - Prop News Time",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOHdaeDhTd09ZZHYxNXlFYVY0N3VhZkhCeHRWSW9VbGVkM2ZpWWtOTXJUaXhpX0RwWGwtWUx2NGxJUmhpb1hEQXZ0ZWNFZ3FJUUhmZHZ1eDBJdE9FcWNtdGhjMFlRejd4aEV2YWp1b0dFa2RPS0loV3lIYW9rMHVCNmRKZ1o4R3JwX1N2dlgwV2kyOFQtUVdMemVQQUxtSkE2LUhQVFR3cUlTRHRSRkphR0pWWFQ0TzV3TEZ1T3RaZzUtSWI0ZjhnV3FSTUh3eDNKSkRj?oc=5",
-      "description": "Bengaluru construction costs rise 33% as Tamil Nadu material curbs squeeze developers &nbsp;&nbsp; Prop News Time",
-      "source": "Prop News Time",
-      "publishedAt": "2026-11-04T16:01:41.000Z",
-      "city": "Bengaluru",
-      "category": "Land & acquisitions",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "land"
-    },
-    {
-      "id": "c58b514e",
-      "title": "Real Estate Investment Trusts In India (2014) - IMPRI Impact and Policy Research Institute",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSE0zdGRFSnlyOVhLT3Q4R0FXSnRfaHFRdk9sNmdxUTFnbHhlem5MSEM3NktpWF9DeWhZMjNTaF9FR0x5OEtVaERUVEl5a29TNnV1TngzZ0VSTDZSeDBMZlp5TElhZnFXd0xHNVY2OVdFbGRWdFo5NnBYVHRUS2ptUDVJWXZPeDZEN1huNUxjdndDdlU4NDlxd2FB?oc=5",
-      "description": "Real Estate Investment Trusts In India (2014) &nbsp;&nbsp; IMPRI Impact and Policy Research Institute",
-      "source": "IMPRI Impact and Policy Research Institute",
-      "publishedAt": "2026-11-04T15:43:03.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "13797fa2",
-      "title": "Earnings call transcript: Aptus Value Housing Finance posts strong Q2 2026 growth - Investing.com India",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOTZ1ZEJ4Vk13OVQtTXIxRFBqZzVnLU1uOVc4MG53bU5JUmFkUGhQRkJtdmd5N2lnd3hZSGtiUkhmTlp2VkRXc2Zpa2E0U3U3U1dOWFhmR3VHWF8xa1N5N2RJZ3ZzLTJfTUhqcUxXSmEtZGFiQ0J6UmF6LThzNW5xaElLMHNKVXZ5RGo1ckoxd0RWQmJkU0VlbkFib1RhZmM2bFlvUk41bm81WGF2dS1EZ1BDNzlvTkh3enROSTRMc21vSTdrX3g1VjN0TGp6STVCWV81X0NrVGE?oc=5",
-      "description": "Earnings call transcript: Aptus Value Housing Finance posts strong Q2 2026 growth &nbsp;&nbsp; Investing.com India",
-      "source": "Investing.com India",
-      "publishedAt": "2026-11-04T13:06:41.000Z",
-      "city": "India",
-      "category": "Capital & lending",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "lenders"
-    },
-    {
-      "id": "192f5d2e",
-      "title": "Rohan vs Shapoorji Pallonji vs Birla Estates: Three Developers Compared in Pune: PTM Builder Audit 2026 - Pune Mirror",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQd0hkNEhwMTV6NWpScDJCSjVlMlExalVVX1UwR2YwbFMtTmdXUWw4cnNSY285UHlsc1NPQ0RfYmh3aG5zdUhReTZyN1psYVpIZTNXQ1QzQ21uRVRRYmZiWGZkRG5yMWcwb3RzUGc5UFhVQndhT21CYWs0ZEZjUURVblNUa0hyMk96Z0lMRGRFVGRRc3lBeVBJdDJmR0V4R0FJMzRYRVA2V2hiMmwtX3BwZkMycVZWZFlub3lmMDJYVURoOVl4ZkNZNmZSLUhCYXhBdy1DUXZvaEZja29zVzhETFpFZnhScEg0c0pTQTlkSE5fZG02WkxramJNN2Vsdw?oc=5",
-      "description": "Rohan vs Shapoorji Pallonji vs Birla Estates: Three Developers Compared in Pune: PTM Builder Audit 2026 &nbsp;&nbsp; Pune Mirror",
-      "source": "Pune Mirror",
-      "publishedAt": "2026-11-04T10:16:54.000Z",
-      "city": "Pune",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "25fda3cf",
-      "title": "Pune Real Estate Market 2026: Prices, Growth Areas, Builders & Infrastructure - Pune Mirror",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTHdFN1dRbUE2M1hWcGdBTVB6X1dqNlBuekM0Z1RfM1QzVDBCVEVDTzVvN1ltbXNYVng0cnlQZVpYR0xwSmRjd1NnSjNtTDJtSEEtVXl3RThsT1Z2ZHZtcUEyWWxUV1RqWWR3Nnl2eUpaWXIwS25SWjlIeWdmN1RyX1oxLUhGTzFMaHlMY196ZHRod3QzQ05CUC1PdWdmTjV4d3FpMGo3VUxZMXNRY1ZpWDNudnhSNk1aUWt6TDZQd1JLdw?oc=5",
-      "description": "Pune Real Estate Market 2026: Prices, Growth Areas, Builders & Infrastructure &nbsp;&nbsp; Pune Mirror",
-      "source": "Pune Mirror",
-      "publishedAt": "2026-11-04T08:58:35.000Z",
-      "city": "Pune",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "c7c93580",
-      "title": "India's REIT revolution: Can real estate deliver 15% returns? | Ramesh Nair, Mindspace REIT - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOdVNwcDFVN2hVSlU2Zmd4NU14Y2hSX1lPVUI2WW42Um5iYnRyTjhVYzFrbFBTRjQ5TzlybFNqOWZKcW05a0htRTRGc25TbkxfY2Jmck9BS3NhUFJQNDN4THRrTUpraHBleXdCQkpfNFZ2cnZNZ3JnLWNjTWdSS3FQTnI1LVFITkJMNHlFUll6aG16OWl3Rlg0RzRrdHJ2eV9VYzNzd0pNQmhDVHNNMGt1Qjg4TGRtR2RDajNUenA5aC1GenpkbUljRzJnYlFlYW9Gdk1YVF9nOU4xb2FKVTVDQnNHcGNQcmJ1M0hhWGliNE1NU09PQ2ZxS0ZpTk5JREJZMjVB0gGIAkFVX3lxTE4yT2JMaVBjR2dtbjlXQ2dEaVZwYTVRbHl4QUFzLTdRaC1FX1lFaGpvMVZ4NmpFMnFBVTB2bklfdEFrY3FFOEY2aG96blp1Q0Y4WngwY0t2VU92OF9aa0hHZjRKeUhGNzlTX3Y2ZmtVV2JPSDJlZU5FVEFfMTc2QlZCWHc0LTNFdS1za3VLM19HWUJ2dG5rVVZWU2N1YUFSUEJrSjgxdF9iSWkxdjVDMGF2b3h3ZElzSnR0b2RzZmc4c1ppbHEzY29ONnpYNkRwYXpQZ3BuZFFkY1hhb2Zzb2l3Y3NvNW1LaWU2R2pfdy1Ed0FYNDhjMDRVUWFLT2wxUDU5UU4xYzhwdg?oc=5",
-      "description": "India's REIT revolution: Can real estate deliver 15% returns? | Ramesh Nair, Mindspace REIT &nbsp;&nbsp; The Economic Times",
-      "source": "The Economic Times",
-      "publishedAt": "2026-11-04T08:53:26.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
     }
   ]
 }
