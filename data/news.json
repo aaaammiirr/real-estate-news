@@ -1,133 +1,13 @@
 {
-  "generatedAt": "2026-12-09T15:14:54.116Z",
+  "generatedAt": "2026-12-10T17:06:30.624Z",
   "timezone": "Asia/Kolkata",
   "provider": "Google News RSS public search feeds",
-  "itemCount": 229,
-  "todayCount": 25,
+  "itemCount": 235,
+  "todayCount": 19,
   "streamCount": 34,
   "successfulStreams": 34,
   "note": "Public web news discovery, not a complete record of all online or offline information. Tone and priority are keyword triage labels, not verified conclusions. Review original sources.",
   "streams": [
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 8
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
     {
       "label": "undefined · undefined",
       "status": "ok",
@@ -136,7 +16,32 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 3
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 2
     },
     {
       "label": "undefined · undefined",
@@ -161,7 +66,32 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 3
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
     },
     {
       "label": "undefined · undefined",
@@ -176,10 +106,194 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 21
+      "items": 1
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 8
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 18
     }
   ],
   "todayItems": [
+    {
+      "id": "c2b42419",
+      "title": "RBI finalises fourfold increase in housing loan ceiling for rural co-operative banks to Rs 3 crore - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQVd5ak9FSWhpUW4zYzdDMGxBekE3U1I1LV9TY3NiRzRLSC14THF5RnhPRWNMUkV3dWRSQ3NOZlZKWE1tNm4wVm1OUEVsMHhEVVBUUVdPSFAzZ0h6V014WUp0ZUZYNTQ0LVF1NF9qQTdhdVFxaTc2aE9OanZyal96YWtkRTlzeXZIc3BwX0hPOF9jektxcFE3b3JURTRXRk5PdFF6MktxTC1YNnRUVVRHa2xET09lVGFzc3V6Q2xGSHhUVXl1d3BKUXBiVDI2OTdKaEUtcldsTUtzd01hOVVFVkNCV0XSAesBQVVfeXFMUGVsdGNzSlU3aXhtenZoMDNFTFg5UGxRRUdxak1ZZWxuVHo0U1RqSE5nSnlMNW8yaFFxc2pEN21JVElDaUF3akpQQ01yTXFUNUhpbWtjVldidW9VYWYzOUp1RS10N0E2Y0lVcHRsVzlJclFnN1RGb04xdHpRVkpOdmMzNm02RkN0eG9vcHVUUlRaUGppcXZMelluUFdQLTJNM0dHeG9jMGtNbE1TMEREVWgwN3lrQVZMWE9WLU9qMnpFU0dpTEJJLTgwZHdzZzJlSzRvSnpvdkRKQmVlWVVhWk5Pdm01RlVaQWZGQQ?oc=5",
+      "description": "RBI finalises fourfold increase in housing loan ceiling for rural co-operative banks to Rs 3 crore &nbsp;&nbsp; ANI News",
+      "source": "ANI News",
+      "publishedAt": "2026-12-10T14:53:00.000Z",
+      "city": "India",
+      "category": "Capital & lending",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "lenders"
+    },
+    {
+      "id": "1a533ff0",
+      "title": "Embassy Office Parks REIT to host investor meet with Waterfield Advisors - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNHJRVVR2WGoxbjhQUE1sbndMZ3J4MUNFMDhSTWhIT05BLVRpMGUxYnQteFVQcE5TUUlzZURLQ2M1T0IxdGFzUHVfRnduNm1SYVlYZkVCRVF3cjRQc3RRNHFQTmpBcnVlRHV3RjAyaEFfc25PYlVnM2FuM3JXZGYyRFRmV3VROG9fQ2hBRHdjek5jTkJVNTFfN2g5clpRV1ZMQ2JQLWI3WTZDOGxmT3AzZ1VOSUgyaU1NVkdDbzZ3?oc=5",
+      "description": "Embassy Office Parks REIT to host investor meet with Waterfield Advisors &nbsp;&nbsp; scanx.trade",
+      "source": "scanx.trade",
+      "publishedAt": "2026-12-10T09:30:17.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Embassy Developments"
+      ],
+      "stream": "reit"
+    },
+    {
+      "id": "f835c401",
+      "title": "Prescon gets RERA nod for Worli office project - Construction Week India",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeVQ4ZGVtWGVmbGk0QS15cXRKUkh5Vmg1U3doalBIZFdSNVlrS0pkT2dIeUp0c2xVb1NxcV96YWlheEtYYWl6cUpsek43ZGotRGJiSGdtRVBoekdsSjhQUG1JM3dJWXdDQllSRE5abzNHamhSaXRWT2NPRVRfc3UxYTNJQXZmRXF1UGltOFdLREZpY3N3eEJWZ0lGamY1RkNIanRR?oc=5",
+      "description": "Prescon gets RERA nod for Worli office project &nbsp;&nbsp; Construction Week India",
+      "source": "Construction Week India",
+      "publishedAt": "2026-12-10T09:17:14.000Z",
+      "city": "Mumbai",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "projects"
+    },
+    {
+      "id": "3cd0d313",
+      "title": "Pune Property Due Diligence Guide 2026: What Buyers Must Check in 21 Localities - Pune Mirror",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWGtqTS11T1I0aGw3SFIzNkZtWHQ5WWJIUDEzcXRRc1FqYkdNZXhnZjdHX254Q0ExeDNkc2l3cUdrRmlfb1lfbm5oLTU3Q01icldDWDluckFYMVdSdGc3OFNTQi1zU0E0bG5MRFF2SWNzOHFncDVUYjBIcG8zQ2s0QzR6WTZvWXpBcS1OSlZjenFmcWdlOE5feFRvOHRMek9FX1NVdmJUbm92TjY0NlpHUW02X1RSYlRjcEdiY3l1dzVUZXk1MEJVSVRGLWFpVjVfVmZTUDVUMi1VT2l5ams5VQ?oc=5",
+      "description": "Pune Property Due Diligence Guide 2026: What Buyers Must Check in 21 Localities &nbsp;&nbsp; Pune Mirror",
+      "source": "Pune Mirror",
+      "publishedAt": "2026-12-10T06:13:00.000Z",
+      "city": "Pune",
+      "category": "Land & acquisitions",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "land"
+    },
+    {
+      "id": "3621cf81",
+      "title": "Realty+ Conclave & Excellence Awards 2026 decodes South India’s real estate growth story - Exchange4Media",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRDhzdkJ2TFQyMzdWaWFLMGdtZFp0aFhkamJsZm5zUjZvMWMyTnExUm1ZOFBkcGE5Q1JkamJ1UUhBd1BKeWZ0bnV3djlya0Q2UllkS0pVYWU4SkN2T3BfWjA3eDVlQ1Z5TEQ4bzdSdXhGa2UtSHdlVEtsMHRkWGdzemFiNE5tNlV6LVdmTGFiRFpyMmFoNzZLSUpwRFNad1BOZ083eVJITjZmQlpkbmFoc2FWSUF4YVQzQnNEMEtLb2ExVEdLdXRfVEgzWnRhTk4zeWhEMU5VN1d2QTFoUEd3?oc=5",
+      "description": "Realty+ Conclave & Excellence Awards 2026 decodes South India’s real estate growth story &nbsp;&nbsp; Exchange4Media",
+      "source": "Exchange4Media",
+      "publishedAt": "2026-12-10T04:44:37.000Z",
+      "city": "India",
+      "category": "Company & leadership",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "companies"
+    },
+    {
+      "id": "d7bc8748",
+      "title": "Table Space gets Sebi's nod to launch IPO - ET Realty",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORTVLRElUOElFZGZRaW50dFNPcWxOWE92OEY2Z0ptSDQ4RDRDTWVGR1BrTTNnZGl4ZUROTVZrODc5bjVCMXdkbjlCUDI1TmZRMzNZMlVTUXVXcV9TNlNXWDFwWmJSdXJZaFR0eEx4RjdyUUhXRHJaV1hCc2ZaUEM0VGRPQ3VpSGRJaTlncm5VcGxrdXdaY3hfR0xBNXBLWFpZVUxKR3E2aEYwdFBnakxV0gG0AUFVX3lxTE95ckpuVklNSjNxSFRrZVUyMTlnY204MkNHNzd2Q1VfdWhXWW1mcVRNRTJNaXZqUDJWaU0yTEZfU19IU0JvbWpPRThJTmZBM3JkU0N0SkRyYlZEYnQ0bWtSQm00eFhCS3ZwSGVYcUJwbXl5cHVZcDJncHRMQ0VOZXlvQ3FZcngyZGYzSWhqdnNmVDdnZFN4eFdMMXBIQS0zWUFpakFBLVFZekVzWW1XTFB0UVo4eg?oc=5",
+      "description": "Table Space gets Sebi's nod to launch IPO &nbsp;&nbsp; ET Realty",
+      "source": "ET Realty",
+      "publishedAt": "2026-12-09T17:41:06.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "1f2b98ba",
+      "title": "Knowledge Realty Trust raises ₹1,850 crore in debt from European bank - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOS1BNM0ZrNDBTb1pjSkhWUTZ5YXRoV1lrRlg0Tl9sUzEyMnYyaWdFeXhGUUZuZzYtZzA2Z1VlQnQ5TWc2ZEliYkk4c3dWUVcxVnVUcVg0VFVWaW5JZkdWSFo5R3pMSjFqVDVZRm5WeTFGTTVZZlpzRlkwaVhVVjZCNXBvMVlRTmxJeEdfVktfbTdZRFk2VDVLdFJ4NEJHQ3c3cndpenIxTVVsMnNjQzl5M0lwblJHeW1tTFBndzhVdkE0c3V1MlNBWjgybUZQQV9r0gHWAUFVX3lxTE9VdnEwZW9SQkpielU2M3ExUV9DWHhzSDlMUFo0Zl9kTnFGTVI1V0ZZOGRJbnhaeEhuVk15OGU5V3F3Y0o4c3dKQTlLZ1U2QmJLUFhGSS1uQ25CbVRJUmxaeXVXVVBiODFPamN0MklrZHZOQk1DNFlDVms0X0ZaVUhFdlJXU2FBMEcxSklMUE5EbE0xWDB1OVA5NWE4S2loSkxBcEJjMFhKTjA0ZDhxVE5QN0R1blpNejRGQVA0cDhqb1hlLVlNUTY1UGRuVmU5Ri15UHRRb1E?oc=5",
+      "description": "Knowledge Realty Trust raises ₹1,850 crore in debt from European bank &nbsp;&nbsp; Business Standard",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-09T15:18:34.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "1dec93f8",
+      "title": "Knowledge Realty Trust Secures Rs 1,850 Cr Debt At 7.53% - BW Businessworld",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY0U1T29fSWtBTUN5el9YNFZOV1liUGd3aUkta1A1b0FkdXlPMzFWOTN1UEI2c2RrcWhnOG5TSDIzZ211UXJDUmw2YlJOcWZzcnJIdXUxX21vczROaWpHS2htaElIS0xQQmZzLU5PMkhVZTVOVHJYMGVVSTY0bWRSNmVubnFrbFFoWkpGVzR6Z3RrS1VGOFdNLVNfcl9LcGVG?oc=5",
+      "description": "Knowledge Realty Trust Secures Rs 1,850 Cr Debt At 7.53% &nbsp;&nbsp; BW Businessworld",
+      "source": "BW Businessworld",
+      "publishedAt": "2026-12-09T14:57:27.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
     {
       "id": "c087b2dc",
       "title": "Knowledge Realty Trust raises Rs 1,850 cr in debt to refinance borrowings - The Times of India",
@@ -246,20 +360,6 @@
       "city": "India",
       "category": "Market & policy",
       "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "f54f69b3",
-      "title": "Knowledge Realty Trust raises Rs 1,850 cr in fixed-rate debt from European bank - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPYlJtRG1jVTNTdGNPOGZiaDE1RDN4N1BmR2pHU1U5d3ZUWGFjUU9ZSnVPbHdDNFIyMzU0eDQ3MkN0WkFvMXN2V3VELWJLaDhkQmR4X2NmT3lsSjFsZzlNUHQ5RFczWHlmM0tudzNVYkxqZFdDbHJOdFZDWFlUWDJqTUlMWDNqTWE4TTNmVXF1QjUyb25wMXMyQ2U3bllJQXBCLU5DaWQwVm9qSk9RZmw0My1TOWlIZ1JrU1NTclFnbjdQeFg1MlBOM2pJUGEtYzlIb2wzdzlMQUxTelQ1U3hhd0tiZUV3V0tZdGtkcDltOV9aSW5sOVV5NmFUZzg0QmlzVmJvRUN1b1ZjT0hUaVHSAYcCQVVfeXFMUFNtdi1hYTZTSGRpTUxGVVpJQS02VG5OWjZQbzF0WnlnbUtrbnprajdVcU5EVTJpbTNFdjBzVmswcW1UYTIxSU1TMGtOdk9xYU9UZzNaNjRVckd4a1ZiZlgyVGpYM2VuaWE4MHZHcmxyX1NlVzF3YUcwNnRaQXlQNFZwdFpzMlYzTF9TQWN3S2dHTVdORzk5NW5FcUpYRWRJTmg4aUl4dGx1a1hUb3Z2YnZvUGFnMl9KRUxjb0kxeUxIa1QzWm1jNzFUQ3NLVEtHSUJpdng2ejJsakljckQ5SjloQ1RjZ1VhQzNSY015aUhPcTVPT2ZFZE01anU2d2ZTZ3NIbzNzN1E?oc=5",
-      "description": "Knowledge Realty Trust raises Rs 1,850 cr in fixed-rate debt from European bank &nbsp;&nbsp; The Economic Times",
-      "source": "The Economic Times",
-      "publishedAt": "2026-12-09T08:18:00.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "positive",
       "priority": "normal",
       "entities": [],
       "stream": "reit"
@@ -309,22 +409,6 @@
       "stream": "reit"
     },
     {
-      "id": "ee70a23b",
-      "title": "Embassy Developments Eyes ₹2,000 Crore GDV From 18-Acre Whitefield Residential Project - Sahi",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTERIZWFrM1VZaWF6cTdmRDJGSVp2VUs0NDV0c0N3LUZQaXZmRXJIWG92dE5HSS1jMnFjZjdldkgzNW5iek1QT0Joa3hIQmZTeVZQb0hhMEZ6NWpLWFhLZXJYdXRabHhldVhWNXBKaDB0LVdQaDlKN2M5ckZ5akw2TGpwRDRwc29qVVZmZWJ6bFExTzdTLWJLMEhJUEYtYWJTLTI2LTJBNUsxaUxDWXJKWA?oc=5",
-      "description": "Embassy Developments Eyes ₹2,000 Crore GDV From 18-Acre Whitefield Residential Project &nbsp;&nbsp; Sahi",
-      "source": "Sahi",
-      "publishedAt": "2026-12-09T04:59:24.000Z",
-      "city": "Bengaluru",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [
-        "Embassy Developments"
-      ],
-      "stream": "projects"
-    },
-    {
       "id": "3cd724f1",
       "title": "Puravankara unveils Purva Parkhill in Mumbai - Construction Week India",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOWVsSG5kTGpaY2xlRGk4d0xKOFhVT01VdXlRTjU0bENmVm9SYWNOWE9kM2RVd3poYWttTnFjclJfeVZGRV80OWkxQ2ZmNzRLeExTeXBhMnFTVXlzSUpzcGM3blR6dEVqQm9LWVpyUTVRcTBZeXdoQWU3NHFVVDZpb21SdE9UOWZjUmtmanZvRm9rcnJTeXZLdkFXVTRoaFQ3?oc=5",
@@ -339,34 +423,6 @@
         "Puravankara Limited"
       ],
       "stream": "projects"
-    },
-    {
-      "id": "989afa77",
-      "title": "REIT Stocks in India 2026 - HDFC Sky",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwbHNhMXp1ODN5Yjg1eS1sNUhQTzdzV1pFMVdOT214T2RSRHkzS2xPN3kzVmJLOTRmdXB0WDVLc1JWSkdCVjdHR0JLaVppTTBKS2ZQR2VqbFMwZw?oc=5",
-      "description": "REIT Stocks in India 2026 &nbsp;&nbsp; HDFC Sky",
-      "source": "HDFC Sky",
-      "publishedAt": "2026-12-09T02:50:25.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "1dec93f8",
-      "title": "Knowledge Realty Trust Secures Rs 1,850 Cr Debt At 7.53% - BW Businessworld",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY0U1T29fSWtBTUN5el9YNFZOV1liUGd3aUkta1A1b0FkdXlPMzFWOTN1UEI2c2RrcWhnOG5TSDIzZ211UXJDUmw2YlJOcWZzcnJIdXUxX21vczROaWpHS2htaElIS0xQQmZzLU5PMkhVZTVOVHJYMGVVSTY0bWRSNmVubnFrbFFoWkpGVzR6Z3RrS1VGOFdNLVNfcl9LcGVG?oc=5",
-      "description": "Knowledge Realty Trust Secures Rs 1,850 Cr Debt At 7.53% &nbsp;&nbsp; BW Businessworld",
-      "source": "BW Businessworld",
-      "publishedAt": "2026-12-09T01:30:05.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
     },
     {
       "id": "f2043765",
@@ -395,160 +451,109 @@
       "priority": "normal",
       "entities": [],
       "stream": "reit"
-    },
-    {
-      "id": "780d15aa",
-      "title": "Bombay HC seeks SEBI reply on plea alleging disclosure lapses by Embassy REIT; Embassy strongly refutes allegations - India's News.Net",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOLUNSbXY2WW9JQ2owcmpkb3dJa3FMb19TLTRHT0gtcVlhUi1Kc3JQd01GZllHNTZyMkVCUFR5QlBoeVRNX2dscUppRkZQQVZSZWVwdThxRjJiWVpFaU43VFdBVmhqSXVIYXRBVi0wV190UnRUczJGSTlQYmxHU3BocDluRVR0TEh1MHBvdm5DTy1veTNKdXdyQ0tSbUp4ODQyeW8zRlM4RlRtbE5DVHlMLXlMa09DNDhCZ0lOcVpnWmktMmNsVVlDWERjaTRacXFITW5OSVdWa1BrUDl2eVJoYndLMVJOWXU0ckQtag?oc=5",
-      "description": "Bombay HC seeks SEBI reply on plea alleging disclosure lapses by Embassy REIT; Embassy strongly refutes allegations &nbsp;&nbsp; India's News.Net",
-      "source": "India's News.Net",
-      "publishedAt": "2026-12-08T18:26:00.000Z",
-      "city": "Mumbai",
-      "category": "Market & policy",
-      "tone": "negative",
-      "priority": "watch",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "f98e6116",
-      "title": "L&T Realty Unveils a New Brand Avatar - India's News.Net",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU3hWVVVjR3JyTTFjQkFtTktJZFpUQzZhYTh2V0RKcUNSTG1XaVRESzlJNWNtOTljZmUtRjB4cUctN18zQjJVMjdoY2E3WG4tOFFBelZEQkJEYU9ucGNuUVRzTmRVUG5qX1drRkNoYXpVUFpxdjZldWFpOU1lNE94RE1uTHc?oc=5",
-      "description": "L&T Realty Unveils a New Brand Avatar &nbsp;&nbsp; India's News.Net",
-      "source": "India's News.Net",
-      "publishedAt": "2026-12-08T18:15:00.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "e365dbb0",
-      "title": "Mindspace REIT's Pearl Club becomes India's first IGBC NB v4 Platinum project - scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbTlvM3hNa0VTUzJRb003RTVtVlVZUE5ueVgyOVRFMUtjNFhENUdmOUtIbC1DYlpYdUN6ZGFkeTRhcU01U2p4VE0yb3JpR2JhdExVeFFTRlF2dm5vVlZ3VDFlRTdKUWlGb0FaTG41YV82dWVERGN2R1VnTHoyUGNHcjNDSHc1WW45SmtDQzJfWjdsLWZSMFZsYVV3U0NXZUxqRnNOclhidTNXa0JFZXR1dmk3QmlfaVpGNDlpa1FUNWhpbFFP?oc=5",
-      "description": "Mindspace REIT's Pearl Club becomes India's first IGBC NB v4 Platinum project &nbsp;&nbsp; scanx.trade",
-      "source": "scanx.trade",
-      "publishedAt": "2026-12-08T14:46:39.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "b2a0802e",
-      "title": "Puravankara launches 2.65 acres project in Mumbai; Assetz signs 3.6-acre JDA in Bengaluru - ET Realty",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQY0daSHRNVXFTdEtFaHdiZTYyNTkzNlRMdFI4a0NfN3Y3MXRac1RiZnRSSTRyODdIbVBHbmpWYkM0V040M0RlWnlibTIyRFNlUFJoWGFrRi1EWFJRWS1KNmFKTHZaNWxkcjI5VW9VZ2xmaHlsS3p0UTEwNUZ4NXlJX21CWjhRbk9fUTFFMDZ3dGVmeDVJT3JCanE3bVNHdm9GRVR1S1lUbnVuSU1KMEo5cGY4VjdiQUdQdHVLbUJRY1F5bjJQbXo3NERUU2xpNTlTZXpnMUhndVBISDVvMkNHVThjcHg3dmJ4TTBWc3JvY3bSAfYBQVVfeXFMT1VfYU5rei1iYnZiQTFNSXJBQS1qUi02YU5hSmwxbER1dFhjU3JTMzdoMmFKN2xLdXhSOEgxUDM2VElaRjJzLVc3ZnU1d3BPYTdRYnFKUnpCX29DVWdhQzg5ekhZeTFlN1g2RzFlb1l3alBaNV9EZjBLNXhoUEhVRjhnN3V6MTN3amFYNk44Rno4VlJlbWFwaFphRDZ4OFUwQVRpZ2ZBTmxZREt5VnBLenpHUFRPV0s1emhsclluUVNKeFRrX1FXUDRCSGFwZi01ZjNUT3h1c19xTFc1Q281cHQ5T1VJX2QwUFhuNVFPYWNVUE02UkN3?oc=5",
-      "description": "Puravankara launches 2.65 acres project in Mumbai; Assetz signs 3.6-acre JDA in Bengaluru &nbsp;&nbsp; ET Realty",
-      "source": "ET Realty",
-      "publishedAt": "2026-12-08T13:46:32.000Z",
-      "city": "Bengaluru",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [
-        "Puravankara Limited"
-      ],
-      "stream": "projects"
-    },
-    {
-      "id": "b568d616",
-      "title": "Kajol Sells Apartment in Mumbai's Bandra East for Rs. 4.92 Crore - The Realty Today",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNGlERlUtUE1TOUhueFNMb3hsT1dRRVNRbUhoczI0b0lrRmRGNU8tb2drQmZoZV84MzB1RnkySDlaelF3SDNuZU9nMzNvS0VhYmJGbU1YLU1LMGVpdGo1MG5KSW91UFpPNkN3cTBuNGxEWmJXdHduTWJEdUVDWWFBd0hEZzRVWHdIM3E5Q2REbzdWWDhUN05nMXBQMlpvV0Q0NjdROEdlZzc?oc=5",
-      "description": "Kajol Sells Apartment in Mumbai's Bandra East for Rs. 4.92 Crore &nbsp;&nbsp; The Realty Today",
-      "source": "The Realty Today",
-      "publishedAt": "2026-12-08T11:16:04.000Z",
-      "city": "Mumbai",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "1bf7bbc9",
-      "title": "Godrej Properties sells homes worth Rs 2,300 crore in a single day - India Business Trade",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ3U2VHpOQU5vRkJHaTZPZUh0WFdGN2xRZHpkb3BCa3VMREVOaEtyemZ5OHkxOF9pcHJyZm1FYlp1aU10eDZ2ZmNKUVlrbVdsczZ4LUtHcVlvVU1MTTdVM29pWFFWa1FTVkRYVC1nM1ZyVVROZ05HT295UFEtenlnMVM5NFVHQk01Nko5ZDUxSXQ1QnVrMlVlQWFMdFc4M1Ew?oc=5",
-      "description": "Godrej Properties sells homes worth Rs 2,300 crore in a single day &nbsp;&nbsp; India Business Trade",
-      "source": "India Business Trade",
-      "publishedAt": "2026-12-08T08:58:57.000Z",
-      "city": "Mumbai",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [
-        "Godrej Properties"
-      ],
-      "stream": "projects"
-    },
-    {
-      "id": "ccd467ba",
-      "title": "Nifty Realty index up 2%; Godrej Properties, Brigade Enterprises rally up to 5% - what's driving the... - Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVW1VT2ZhMHlRMXFweUdYNnp4R2xGdHdJVEhOR2RZS2xlVWtBRUVDMno3ZGJnRTZrcjRNTER3Q1h6NG1idnVzRl9wc1kzaDYwU1VQZF8tamhFZXdyQU1ZNTlCTU9LcUUxT3VPWEp6MS1JOC14YU9VUkZIWGpzLVJETXZFZ2VEODZSTzM0a1BheTl0WmgzUjA4ay1NUnlQLVFBclYtRWtfUGlkdThwN2xycjlNYVpXS3RzSzJyb0hvVTRST1BFUUlMMjFSRzFiNFR4QV8tUS05UzlVTUFtZ2M0X21CNTJJMFhWUEktMDlSM1ZVMVpPM1ZmMtIB_gFBVV95cUxQU25yb0NnOXowdnkzMEpBRzZwVm42Tnpzb3kxMThFRFAtV1U1Wkk3dm9xUVdwdGNGN1I1cmY0bHlNLXVjRnJYSDhuWmFTVUl3VVk4OWF6NWV6TjczaVhvdU9Jd2Rjbjh5dTZlZmJBYTY1Mmh0U1pyTTR1U2ZkeHdnTEFkazBzLVBCaHpwR1NVb2FvbnJjeFFWUUtKSUFGUVljT0lreVlJSkZXWWtsVGFrODk0S3R1dEs0QjVfLUo2cWowQkNYMGRzUG5DMUEyVUVLRWtseEZIXzE4emM5TFFYM01vbXlDbWJzOThUM2RmNU53NFd3ZUZuT0ZoUmkwdw?oc=5",
-      "description": "Nifty Realty index up 2%; Godrej Properties, Brigade Enterprises rally up to 5% - what's driving the... &nbsp;&nbsp; Moneycontrol.com",
-      "source": "Moneycontrol.com",
-      "publishedAt": "2026-12-08T08:26:24.000Z",
-      "city": "Mumbai",
-      "category": "Land & acquisitions",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [
-        "Brigade Enterprises",
-        "Godrej Properties"
-      ],
-      "stream": "land"
-    },
-    {
-      "id": "8924d658",
-      "title": "Sattva Group launches INR 900 crore luxury villa project in Hyderabad - PropNewsTime",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeC1tRTBhd19lYkhKZ2VOVmIwVUNoNVhBdFhaT18wRGNmUGM0UzA2UDB3ZkFVT1llaklwYUFYRHlZc0RnRllmYm5VcmVsV3FCa2tNTGxmR1F0Z0ViU0RaT3Q5czMwWVBuSEpYNk9fSGVBSmhlZy1FaVNjTW1Tc1pDZ0dEUnpMdEVaWGFtVDJMM01fS0NZRjJncEozUndCQ3BGbmZZcWN2R0JlYTVXWk4yd0xsX3ZleThySGdRTnR3?oc=5",
-      "description": "Sattva Group launches INR 900 crore luxury villa project in Hyderabad &nbsp;&nbsp; PropNewsTime",
-      "source": "PropNewsTime",
-      "publishedAt": "2026-12-08T04:02:40.000Z",
-      "city": "Bengaluru",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [
-        "Sattva Group"
-      ],
-      "stream": "projects"
-    },
-    {
-      "id": "f0f53131",
-      "title": "Mindspace Business Parks REIT raises INR 500 crore through non-convertible debentures - PropNewsTime",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZzZfemZxekxEVS1CR2ZMaVBpQXRiSEF0aERvUnFfX0g1MFgzeWdSUXZ5OUIzSU1ONkZ4eWFQN0dUR3BFZEc0bWlpdDA3Wjgtbk1QZmVST3JpTmhkcUVEdVdVaHU0SEhJcENmZ3NDQkdSSy0zUlVDcUVsSXZHZTMwRW14NVo1RFc3c0ttTzRlaF90Q3lOVktUcXByNUQtRlpYdEo3NjF3b2MyVUYwdG5pc3hscnd0Wnl3OEtBQTNsVGRycEZTTWdYcFo3b0kzbm9LWklZ?oc=5",
-      "description": "Mindspace Business Parks REIT raises INR 500 crore through non-convertible debentures &nbsp;&nbsp; PropNewsTime",
-      "source": "PropNewsTime",
-      "publishedAt": "2026-12-07T22:31:05.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "988a43c7",
-      "title": "Puravankara to launch INR 650 crore luxury housing project in Bengaluru's Kalyan Nagar - PropNewsTime",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNR0ZGU01jUDlDdmNEbjRFVVNrTDNxRk1NdE5INncyVVhTUmZpZmJMQUJfaXQteXlZVW94UlJiYl9hSExjak1xQmRIYW5rOXUydDFtQ0JscVkyYXRXendIZzV0Q1gwdGMxTUM4Vy0tNUVza2I2a25zTElHVkhoQWxMRm16bldjcnV6OHZXVFFaanAxbmZNSFJmNHdDM3ptcEtwV3RGRE5oWU1hZU1VWWdiRmU0WkQyY2I0OWtyOXpEc2VDUWZYWV9Idm9lbU5qVWdfVFBXWQ?oc=5",
-      "description": "Puravankara to launch INR 650 crore luxury housing project in Bengaluru's Kalyan Nagar &nbsp;&nbsp; PropNewsTime",
-      "source": "PropNewsTime",
-      "publishedAt": "2026-12-07T15:48:27.000Z",
-      "city": "Bengaluru",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [
-        "Puravankara Limited"
-      ],
-      "stream": "projects"
     }
   ],
   "items": [
+    {
+      "id": "c2b42419",
+      "title": "RBI finalises fourfold increase in housing loan ceiling for rural co-operative banks to Rs 3 crore - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQVd5ak9FSWhpUW4zYzdDMGxBekE3U1I1LV9TY3NiRzRLSC14THF5RnhPRWNMUkV3dWRSQ3NOZlZKWE1tNm4wVm1OUEVsMHhEVVBUUVdPSFAzZ0h6V014WUp0ZUZYNTQ0LVF1NF9qQTdhdVFxaTc2aE9OanZyal96YWtkRTlzeXZIc3BwX0hPOF9jektxcFE3b3JURTRXRk5PdFF6MktxTC1YNnRUVVRHa2xET09lVGFzc3V6Q2xGSHhUVXl1d3BKUXBiVDI2OTdKaEUtcldsTUtzd01hOVVFVkNCV0XSAesBQVVfeXFMUGVsdGNzSlU3aXhtenZoMDNFTFg5UGxRRUdxak1ZZWxuVHo0U1RqSE5nSnlMNW8yaFFxc2pEN21JVElDaUF3akpQQ01yTXFUNUhpbWtjVldidW9VYWYzOUp1RS10N0E2Y0lVcHRsVzlJclFnN1RGb04xdHpRVkpOdmMzNm02RkN0eG9vcHVUUlRaUGppcXZMelluUFdQLTJNM0dHeG9jMGtNbE1TMEREVWgwN3lrQVZMWE9WLU9qMnpFU0dpTEJJLTgwZHdzZzJlSzRvSnpvdkRKQmVlWVVhWk5Pdm01RlVaQWZGQQ?oc=5",
+      "description": "RBI finalises fourfold increase in housing loan ceiling for rural co-operative banks to Rs 3 crore &nbsp;&nbsp; ANI News",
+      "source": "ANI News",
+      "publishedAt": "2026-12-10T14:53:00.000Z",
+      "city": "India",
+      "category": "Capital & lending",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "lenders"
+    },
+    {
+      "id": "1a533ff0",
+      "title": "Embassy Office Parks REIT to host investor meet with Waterfield Advisors - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNHJRVVR2WGoxbjhQUE1sbndMZ3J4MUNFMDhSTWhIT05BLVRpMGUxYnQteFVQcE5TUUlzZURLQ2M1T0IxdGFzUHVfRnduNm1SYVlYZkVCRVF3cjRQc3RRNHFQTmpBcnVlRHV3RjAyaEFfc25PYlVnM2FuM3JXZGYyRFRmV3VROG9fQ2hBRHdjek5jTkJVNTFfN2g5clpRV1ZMQ2JQLWI3WTZDOGxmT3AzZ1VOSUgyaU1NVkdDbzZ3?oc=5",
+      "description": "Embassy Office Parks REIT to host investor meet with Waterfield Advisors &nbsp;&nbsp; scanx.trade",
+      "source": "scanx.trade",
+      "publishedAt": "2026-12-10T09:30:17.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Embassy Developments"
+      ],
+      "stream": "reit"
+    },
+    {
+      "id": "f835c401",
+      "title": "Prescon gets RERA nod for Worli office project - Construction Week India",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeVQ4ZGVtWGVmbGk0QS15cXRKUkh5Vmg1U3doalBIZFdSNVlrS0pkT2dIeUp0c2xVb1NxcV96YWlheEtYYWl6cUpsek43ZGotRGJiSGdtRVBoekdsSjhQUG1JM3dJWXdDQllSRE5abzNHamhSaXRWT2NPRVRfc3UxYTNJQXZmRXF1UGltOFdLREZpY3N3eEJWZ0lGamY1RkNIanRR?oc=5",
+      "description": "Prescon gets RERA nod for Worli office project &nbsp;&nbsp; Construction Week India",
+      "source": "Construction Week India",
+      "publishedAt": "2026-12-10T09:17:14.000Z",
+      "city": "Mumbai",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "projects"
+    },
+    {
+      "id": "3cd0d313",
+      "title": "Pune Property Due Diligence Guide 2026: What Buyers Must Check in 21 Localities - Pune Mirror",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWGtqTS11T1I0aGw3SFIzNkZtWHQ5WWJIUDEzcXRRc1FqYkdNZXhnZjdHX254Q0ExeDNkc2l3cUdrRmlfb1lfbm5oLTU3Q01icldDWDluckFYMVdSdGc3OFNTQi1zU0E0bG5MRFF2SWNzOHFncDVUYjBIcG8zQ2s0QzR6WTZvWXpBcS1OSlZjenFmcWdlOE5feFRvOHRMek9FX1NVdmJUbm92TjY0NlpHUW02X1RSYlRjcEdiY3l1dzVUZXk1MEJVSVRGLWFpVjVfVmZTUDVUMi1VT2l5ams5VQ?oc=5",
+      "description": "Pune Property Due Diligence Guide 2026: What Buyers Must Check in 21 Localities &nbsp;&nbsp; Pune Mirror",
+      "source": "Pune Mirror",
+      "publishedAt": "2026-12-10T06:13:00.000Z",
+      "city": "Pune",
+      "category": "Land & acquisitions",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "land"
+    },
+    {
+      "id": "3621cf81",
+      "title": "Realty+ Conclave & Excellence Awards 2026 decodes South India’s real estate growth story - Exchange4Media",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRDhzdkJ2TFQyMzdWaWFLMGdtZFp0aFhkamJsZm5zUjZvMWMyTnExUm1ZOFBkcGE5Q1JkamJ1UUhBd1BKeWZ0bnV3djlya0Q2UllkS0pVYWU4SkN2T3BfWjA3eDVlQ1Z5TEQ4bzdSdXhGa2UtSHdlVEtsMHRkWGdzemFiNE5tNlV6LVdmTGFiRFpyMmFoNzZLSUpwRFNad1BOZ083eVJITjZmQlpkbmFoc2FWSUF4YVQzQnNEMEtLb2ExVEdLdXRfVEgzWnRhTk4zeWhEMU5VN1d2QTFoUEd3?oc=5",
+      "description": "Realty+ Conclave & Excellence Awards 2026 decodes South India’s real estate growth story &nbsp;&nbsp; Exchange4Media",
+      "source": "Exchange4Media",
+      "publishedAt": "2026-12-10T04:44:37.000Z",
+      "city": "India",
+      "category": "Company & leadership",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "companies"
+    },
+    {
+      "id": "d7bc8748",
+      "title": "Table Space gets Sebi's nod to launch IPO - ET Realty",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORTVLRElUOElFZGZRaW50dFNPcWxOWE92OEY2Z0ptSDQ4RDRDTWVGR1BrTTNnZGl4ZUROTVZrODc5bjVCMXdkbjlCUDI1TmZRMzNZMlVTUXVXcV9TNlNXWDFwWmJSdXJZaFR0eEx4RjdyUUhXRHJaV1hCc2ZaUEM0VGRPQ3VpSGRJaTlncm5VcGxrdXdaY3hfR0xBNXBLWFpZVUxKR3E2aEYwdFBnakxV0gG0AUFVX3lxTE95ckpuVklNSjNxSFRrZVUyMTlnY204MkNHNzd2Q1VfdWhXWW1mcVRNRTJNaXZqUDJWaU0yTEZfU19IU0JvbWpPRThJTmZBM3JkU0N0SkRyYlZEYnQ0bWtSQm00eFhCS3ZwSGVYcUJwbXl5cHVZcDJncHRMQ0VOZXlvQ3FZcngyZGYzSWhqdnNmVDdnZFN4eFdMMXBIQS0zWUFpakFBLVFZekVzWW1XTFB0UVo4eg?oc=5",
+      "description": "Table Space gets Sebi's nod to launch IPO &nbsp;&nbsp; ET Realty",
+      "source": "ET Realty",
+      "publishedAt": "2026-12-09T17:41:06.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "1f2b98ba",
+      "title": "Knowledge Realty Trust raises ₹1,850 crore in debt from European bank - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOS1BNM0ZrNDBTb1pjSkhWUTZ5YXRoV1lrRlg0Tl9sUzEyMnYyaWdFeXhGUUZuZzYtZzA2Z1VlQnQ5TWc2ZEliYkk4c3dWUVcxVnVUcVg0VFVWaW5JZkdWSFo5R3pMSjFqVDVZRm5WeTFGTTVZZlpzRlkwaVhVVjZCNXBvMVlRTmxJeEdfVktfbTdZRFk2VDVLdFJ4NEJHQ3c3cndpenIxTVVsMnNjQzl5M0lwblJHeW1tTFBndzhVdkE0c3V1MlNBWjgybUZQQV9r0gHWAUFVX3lxTE9VdnEwZW9SQkpielU2M3ExUV9DWHhzSDlMUFo0Zl9kTnFGTVI1V0ZZOGRJbnhaeEhuVk15OGU5V3F3Y0o4c3dKQTlLZ1U2QmJLUFhGSS1uQ25CbVRJUmxaeXVXVVBiODFPamN0MklrZHZOQk1DNFlDVms0X0ZaVUhFdlJXU2FBMEcxSklMUE5EbE0xWDB1OVA5NWE4S2loSkxBcEJjMFhKTjA0ZDhxVE5QN0R1blpNejRGQVA0cDhqb1hlLVlNUTY1UGRuVmU5Ri15UHRRb1E?oc=5",
+      "description": "Knowledge Realty Trust raises ₹1,850 crore in debt from European bank &nbsp;&nbsp; Business Standard",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-09T15:18:34.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
     {
       "id": "c087b2dc",
       "title": "Knowledge Realty Trust raises Rs 1,850 cr in debt to refinance borrowings - The Times of India",
@@ -722,6 +727,34 @@
       "priority": "normal",
       "entities": [],
       "stream": "projects"
+    },
+    {
+      "id": "cb9c7e2a",
+      "title": "Sumitomo plans INR 58,000 crore Mumbai property investment, targets 17.8 million sq ft by FY36 - PropNewsTime",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcTlPRGVyc2U2T1kyY1dITnEwVjhHeWtfeHRtT25OVS1hczZkM0QyU0JOR2t3MU8tVXlpckJYdmZCOTREaFAzYWFRSmxRakJjUG96RXZIUkZEek5uWUJTb3N6eTFOTTNHNUpIekNfbWE2ODJnWlFDbE93THJnRGF3bWVZNXVQVy1ER2Nla2xBbktyc0dsQUZmS1NXYjhick9XcXlQbHhCbE5GaVVGOTM5VXhYdXB6LW5GNHJwaGpGY3FOYzJCRUlVWEwyUExtaE9EODZ5d0J1SXZWNGNhYXc?oc=5",
+      "description": "Sumitomo plans INR 58,000 crore Mumbai property investment, targets 17.8 million sq ft by FY36 &nbsp;&nbsp; PropNewsTime",
+      "source": "PropNewsTime",
+      "publishedAt": "2026-12-08T15:45:03.000Z",
+      "city": "Mumbai",
+      "category": "Projects & launches",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "projects"
+    },
+    {
+      "id": "f1af6809",
+      "title": "Bombay High Court Dismisses Writ Petition Challenging Part Occupation Certificate for Building Height Violation. Flat Purchasers Cannot Seek Revocation of Occupation Certificate as They Have Alternative Remedy Under RERA and No Vested Right to Chall - Lawtext",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BSXJJbHdfczdLcGdJQWdkLTIzYnhxNTZnSEwyS3c1WjRMWkFKY2tLOTVFOG9hN1BxRUo0VndNdXZlSklxbHhDUngweG84N1JaaW5uOVV6RjFYTzR5T3JNOW42RVE1bFlR?oc=5",
+      "description": "Bombay High Court Dismisses Writ Petition Challenging Part Occupation Certificate for Building Height Violation. Flat Purchasers Cannot Seek Revocation of Occupation Certificate as They Have Alternative Remedy Under RERA and No Vested Right to Chall &nbsp;&nbsp; Lawtext",
+      "source": "Lawtext",
+      "publishedAt": "2026-12-08T15:35:57.000Z",
+      "city": "Mumbai",
+      "category": "Approvals & regulation",
+      "tone": "negative",
+      "priority": "high",
+      "entities": [],
+      "stream": "policy"
     },
     {
       "id": "e365dbb0",
@@ -792,6 +825,20 @@
       "category": "Market & policy",
       "tone": "neutral",
       "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "d541708f",
+      "title": "Bombay HC seeks SEBI reply on plea alleging disclosure lapses by Embassy REIT; Embassy strongly refutes allegations - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNREpIVk1yTmtqUGhxcGozUWFoSVhaOTR4czNUaDRTVFdweFVZUE5GdFJ6djJwVVdCbnFUT2doV3luc3FIZ0VzNTdhTFRBR3JUOTRxOU1xUnBGWFVkd0lkNVZ4blo1M2Znay1saURNLXdSemlId2N3c0VhWHRQcjVzb24zSUVwQmtBTFBVXzhiNjJMS2JhMFI3eGdIWDZIU09McWhWRXZ1YklOeVQ5ZnBBUXVSTkYyMGVZZWNaWXNMSU0xLXZ2ZGFYd0lxcHl1S0Ewek5TVDBTYWd5cGhMSmc1c2VvcnZoVFVGUklBRTJFd1ZWSXlybDFkYVd30gGAAkFVX3lxTE1sNHQ5R0lmX2d3ZGp4YnRzUWQzRWpiY3BwMFRJTFNXWWZMd3MxWm4wcTJLQkdxaXNhWGF3SjJxTnJPWmRCeUU5QmZhUjNZZGFyeFJVaEZqQmhFWGwwTGljaHF6aHltY205aVBlckp1NmJPenJ5Y1hiT0swdE1nam0tNlR0bkxwQXgybTVzYkx6dG1iZS1aWG0tYjUySjJadnE5UmxkTUo2RXRLNm50XzRhT3V1eXJYRnF4MkV4bERiREoxZ3llaGVCUHlmWUxkWlJXNjlRZldRSENsUlpvZTRSaVgzc09hTUJlMkdtVGdqbnFtVm1fenk1Wm93bUNRbUQ?oc=5",
+      "description": "Bombay HC seeks SEBI reply on plea alleging disclosure lapses by Embassy REIT; Embassy strongly refutes allegations &nbsp;&nbsp; ANI News",
+      "source": "ANI News",
+      "publishedAt": "2026-12-08T11:54:00.000Z",
+      "city": "Mumbai",
+      "category": "Market & policy",
+      "tone": "negative",
+      "priority": "watch",
       "entities": [],
       "stream": "reit"
     },
@@ -1006,6 +1053,22 @@
       "tone": "neutral",
       "priority": "normal",
       "entities": [],
+      "stream": "projects"
+    },
+    {
+      "id": "346be1ba",
+      "title": "Sattva Group launches 42-villa Sattva Amora in Narsingi, Hyderabad, with INR 900 crore GDV - PropNewsTime",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMkRpUEFHVUp0cGJ1VmxNQTBvMWRfUlJ0dUt4TGhpSnMxeGkzSjVCeFBhbjNSNDRiZE53cVEwcEN4ZGptTGVmOE44djd4U1YyWW5ZTXE2UWhZOUt4bzlINGVRaTNZTEx0WXcwM0lVRFN4eGljVDJXbFlvdkJrdFcxU2c3ZllLNVhFclhxaFh2VzVfNVhScHk4dHU4OGdlRTlBZHpUX2wzSThreU9rVzNleE9SMlRPRGYtcnZ1M1NDV3FReFJrN3FHU2N2MzdZaFZvUUczWlN5cw?oc=5",
+      "description": "Sattva Group launches 42-villa Sattva Amora in Narsingi, Hyderabad, with INR 900 crore GDV &nbsp;&nbsp; PropNewsTime",
+      "source": "PropNewsTime",
+      "publishedAt": "2026-12-06T08:30:08.000Z",
+      "city": "Hyderabad",
+      "category": "Projects & launches",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [
+        "Sattva Group"
+      ],
       "stream": "projects"
     },
     {
@@ -3834,80 +3897,6 @@
       "tone": "neutral",
       "priority": "normal",
       "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "94da0db7",
-      "title": "Godrej Properties plans INR 32,000 crore worth of residential launches in H2 FY27 - Prop News Time",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTjBISHgzNGhpOEdKTjZrRGQ0R3BIbGhnUjMxT1VRZ0cwUjJBNjlxZ3JOMW9nS0x0cklROHdsSDBLR1BrSldmODFyQXloTkhwZGQ4VF9rVmxPZlJlS1hmTUVRV2M5VHNyMXI2RUVLMGNiNExLRE1ONVlmbTNmVmQ2RGZuR29HQWxVaVVJOFFXbkZ4YTl0ejZqMERKb0R0WWxZUW1pUkJUSzRwN216aU5ZbGQ1dVdWWm5IUjVUeXJZM0ZyS1dyMnpOUmpaYVlwdw?oc=5",
-      "description": "Godrej Properties plans INR 32,000 crore worth of residential launches in H2 FY27 &nbsp;&nbsp; Prop News Time",
-      "source": "Prop News Time",
-      "publishedAt": "2026-11-10T16:03:41.000Z",
-      "city": "Mumbai",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [
-        "Godrej Properties"
-      ],
-      "stream": "projects"
-    },
-    {
-      "id": "e7816d7d",
-      "title": "Earnings call transcript: CT REIT posts Q3 2026 revenue beat as growth stays steady By Investing.com - Investing.com India",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUm5jcVhPeUFXb0d5YjAtQ0dUWGJIbW41UFBsQUFiLUw5SjFwVDdtblVuMkRqcTFSWF9VQ1BHTlRxWHJZSEdseFhvYXo3VjBlTWg1MHdGbTNoWmtrSzc0b0oxLXVISGZmVjRvUFdmelJMOFl2R1o1bmR1c0pCTlU0SEQ1S1cwSEprZWNRZlFOaHFyanZWSzNSY1JSWVNlbzhXV0IzWjNYTHlLVk5qZU9rUnMxYXI3Z1dhRHRZdkVNdG95OGFMTmR1TU8xRW84UzJJeHNIZlIzN0ZPX2s?oc=5",
-      "description": "Earnings call transcript: CT REIT posts Q3 2026 revenue beat as growth stays steady By Investing.com &nbsp;&nbsp; Investing.com India",
-      "source": "Investing.com India",
-      "publishedAt": "2026-11-10T14:39:52.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "c20388c4",
-      "title": "Rohan Corporation enters Bengaluru real estate market with new office on Cunningham Road - Prop News Time",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeW9HRlB2cXcyamZwZGc0RENPSGRwNVY0aW5lQ3FOaVB6ZHJpWGpSeVJPc01hZjJVS2xQQTRMMHdfcERCU3JIM3BLTEMyaW8yVHJ4MndhdHpNVERQd1F5Q0RkVDg1bGFWYnlpU2tvTVp2STZET0hoN2Z6aGMyRUhTRkdxckZxeUpHZGp6d2FMdlNmWmhPWmU1bVQzbkRxXzMxMWc4VllvUndVVHV3d1k0eUhWT1U1ZHdKdDNPZG9qMU1IcTRvUExtZ3BXeVJHLUVnZHZQZzN5Yw?oc=5",
-      "description": "Rohan Corporation enters Bengaluru real estate market with new office on Cunningham Road &nbsp;&nbsp; Prop News Time",
-      "source": "Prop News Time",
-      "publishedAt": "2026-11-10T11:47:38.000Z",
-      "city": "Bengaluru",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "60297805",
-      "title": "Hamborner REIT Q3 2026 slides: guidance raised despite FFO decline By Investing.com - Investing.com India",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRzJuYkQta2pXaFUwUHkxQzRWS0M3TE03N3FnR3ZfYnl1bGFFNXkyeDdSTXdFVHNPS0VYWndRbmZYc1c4VFB4OTJncVBTcFYxSGlpbmRVdldzUFlDR0t1TzhrZUxWd1hKTUg2ZG1lemNWNi0tblV6Y2tKcW05aUNXa1FETmJqOWNVcFdzQmFnek1kQURwUjZxaDBPU0Jyb2hBc3RMTkdMeHFKamdHWVhzeU1VY2U3ekdhUlBqeDZaMzJ6WmFG?oc=5",
-      "description": "Hamborner REIT Q3 2026 slides: guidance raised despite FFO decline By Investing.com &nbsp;&nbsp; Investing.com India",
-      "source": "Investing.com India",
-      "publishedAt": "2026-11-10T10:49:54.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "c57096be",
-      "title": "Brookfield India Real Estate Trust (BOM:543261) Q2 2027 Earnings Call Highlights: NOI Jumps 51% ... - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb3E3b0dYcnVLcXdIZEZtd09FNEZMbVpBX20zb29SdFY3ZnRKRGtLTWJ3WVJkRzk2UGJub1ZsY3BybnRrTjA0dWF1UDhxM29OYThYZ2ZzRHh5MlNDQTJGVnNHY1lENDEyVUVoOTVCX3hWb3kzUVlTckpmWkVMcWtDa3RMaGRYQ3pRZHVSVTd6SkpNSWZZa042NkFEX3U?oc=5",
-      "description": "Brookfield India Real Estate Trust (BOM:543261) Q2 2027 Earnings Call Highlights: NOI Jumps 51% ... &nbsp;&nbsp; Yahoo Finance",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-11-10T09:03:58.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [
-        "Brookfield India Real Estate Trust"
-      ],
       "stream": "reit"
     }
   ]
