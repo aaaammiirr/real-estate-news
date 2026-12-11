@@ -1,13 +1,135 @@
 {
-  "generatedAt": "2026-12-10T17:06:30.624Z",
+  "generatedAt": "2026-12-11T18:30:52.130Z",
   "timezone": "Asia/Kolkata",
   "provider": "Google News RSS public search feeds",
-  "itemCount": 235,
-  "todayCount": 19,
+  "itemCount": 236,
+  "todayCount": 11,
   "streamCount": 34,
-  "successfulStreams": 34,
+  "successfulStreams": 32,
   "note": "Public web news discovery, not a complete record of all online or offline information. Tone and priority are keyword triage labels, not verified conclusions. Review original sources.",
   "streams": [
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 6
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "failed",
+      "items": 0,
+      "error": "HTTP 429"
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "failed",
+      "items": 0,
+      "error": "HTTP 429"
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
     {
       "label": "undefined · undefined",
       "status": "ok",
@@ -16,126 +138,6 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 2
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 8
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
       "items": 3
     },
     {
@@ -161,7 +163,7 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 3
+      "items": 2
     },
     {
       "label": "undefined · undefined",
@@ -171,253 +173,53 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 2
+      "items": 0
     },
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 18
+      "items": 15
     }
   ],
   "todayItems": [
     {
-      "id": "c2b42419",
-      "title": "RBI finalises fourfold increase in housing loan ceiling for rural co-operative banks to Rs 3 crore - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQVd5ak9FSWhpUW4zYzdDMGxBekE3U1I1LV9TY3NiRzRLSC14THF5RnhPRWNMUkV3dWRSQ3NOZlZKWE1tNm4wVm1OUEVsMHhEVVBUUVdPSFAzZ0h6V014WUp0ZUZYNTQ0LVF1NF9qQTdhdVFxaTc2aE9OanZyal96YWtkRTlzeXZIc3BwX0hPOF9jektxcFE3b3JURTRXRk5PdFF6MktxTC1YNnRUVVRHa2xET09lVGFzc3V6Q2xGSHhUVXl1d3BKUXBiVDI2OTdKaEUtcldsTUtzd01hOVVFVkNCV0XSAesBQVVfeXFMUGVsdGNzSlU3aXhtenZoMDNFTFg5UGxRRUdxak1ZZWxuVHo0U1RqSE5nSnlMNW8yaFFxc2pEN21JVElDaUF3akpQQ01yTXFUNUhpbWtjVldidW9VYWYzOUp1RS10N0E2Y0lVcHRsVzlJclFnN1RGb04xdHpRVkpOdmMzNm02RkN0eG9vcHVUUlRaUGppcXZMelluUFdQLTJNM0dHeG9jMGtNbE1TMEREVWgwN3lrQVZMWE9WLU9qMnpFU0dpTEJJLTgwZHdzZzJlSzRvSnpvdkRKQmVlWVVhWk5Pdm01RlVaQWZGQQ?oc=5",
-      "description": "RBI finalises fourfold increase in housing loan ceiling for rural co-operative banks to Rs 3 crore &nbsp;&nbsp; ANI News",
-      "source": "ANI News",
-      "publishedAt": "2026-12-10T14:53:00.000Z",
-      "city": "India",
-      "category": "Capital & lending",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "lenders"
-    },
-    {
-      "id": "1a533ff0",
-      "title": "Embassy Office Parks REIT to host investor meet with Waterfield Advisors - scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNHJRVVR2WGoxbjhQUE1sbndMZ3J4MUNFMDhSTWhIT05BLVRpMGUxYnQteFVQcE5TUUlzZURLQ2M1T0IxdGFzUHVfRnduNm1SYVlYZkVCRVF3cjRQc3RRNHFQTmpBcnVlRHV3RjAyaEFfc25PYlVnM2FuM3JXZGYyRFRmV3VROG9fQ2hBRHdjek5jTkJVNTFfN2g5clpRV1ZMQ2JQLWI3WTZDOGxmT3AzZ1VOSUgyaU1NVkdDbzZ3?oc=5",
-      "description": "Embassy Office Parks REIT to host investor meet with Waterfield Advisors &nbsp;&nbsp; scanx.trade",
-      "source": "scanx.trade",
-      "publishedAt": "2026-12-10T09:30:17.000Z",
+      "id": "1e27982e",
+      "title": "Digital Realty stock price target cut to $195 by Mizuho on AI narrative headwinds - Investing.com India",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLUtDN3MtZ1JKYzRINTB3YUVzaElRNUJfLU9lUldxSlgxaEgzS3RNOW5DaXZ5d0FfRHRsOTFMQnd6Ml9zMTZMb004cFpuSkJ0X3M4VXhiNnBMN3VnMVpxVDZpNEk5QUpIalBZdVZmU3dMS1VSaVhCX056NFBZNGJOUWxuZkFoVk5JekZJbGttM1g5bzB6UTA5VlBiOFpFMFNyTjZfdzRvdi1SNlAyX21mVjdZZ3dmVG1zQkZGQ0NvVXZQa28tb2V5a044TUYtMWVOdFBiTDZ1by0?oc=5",
+      "description": "Digital Realty stock price target cut to $195 by Mizuho on AI narrative headwinds &nbsp;&nbsp; Investing.com India",
+      "source": "Investing.com India",
+      "publishedAt": "2026-12-11T16:18:05.000Z",
       "city": "India",
       "category": "Market & policy",
       "tone": "neutral",
       "priority": "normal",
-      "entities": [
-        "Embassy Developments"
-      ],
+      "entities": [],
       "stream": "reit"
     },
     {
-      "id": "f835c401",
-      "title": "Prescon gets RERA nod for Worli office project - Construction Week India",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeVQ4ZGVtWGVmbGk0QS15cXRKUkh5Vmg1U3doalBIZFdSNVlrS0pkT2dIeUp0c2xVb1NxcV96YWlheEtYYWl6cUpsek43ZGotRGJiSGdtRVBoekdsSjhQUG1JM3dJWXdDQllSRE5abzNHamhSaXRWT2NPRVRfc3UxYTNJQXZmRXF1UGltOFdLREZpY3N3eEJWZ0lGamY1RkNIanRR?oc=5",
-      "description": "Prescon gets RERA nod for Worli office project &nbsp;&nbsp; Construction Week India",
-      "source": "Construction Week India",
-      "publishedAt": "2026-12-10T09:17:14.000Z",
+      "id": "989afa77",
+      "title": "REIT Stocks in India 2026 - HDFC Sky",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwbHNhMXp1ODN5Yjg1eS1sNUhQTzdzV1pFMVdOT214T2RSRHkzS2xPN3kzVmJLOTRmdXB0WDVLc1JWSkdCVjdHR0JLaVppTTBKS2ZQR2VqbFMwZw?oc=5",
+      "description": "REIT Stocks in India 2026 &nbsp;&nbsp; HDFC Sky",
+      "source": "HDFC Sky",
+      "publishedAt": "2026-12-11T11:34:20.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "61ca56c4",
+      "title": "Puravankara launches Purva Parkhill, a resort-themed ultra-luxury residential project in Pali Hill, Mumbai, with a GDV of inr 2,700 crore - TheWire.in",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQUUVIQjJsaWNvUjlPY2RSYWtyYkJjUUFOVjNBNlpKTHZvSmhNU2RPSWE0Um1SczBlNEVnTVBIdFZNY25DMm1kUmV4ekJRa2sybi03aUlwUFNOdHVQaXRPWDlSalhrV0VzenBsSkVrX0FwbllkZlBBdC1fZzdCa3lzb1c0a0laUE5VMWl4S2tBSFoxLUNCVXdKZlRmQnlPakxuRFFIbzFUYUhsTGVRRlNDT2RsbDYyVFEybngyWkctcHBkTDB0SlBEQ3lERENwUTAyYWpvX3dZQWFVYUVvWVRjVW5lMHFSZU5MbjI1eWs4Z2xSZ0xHOEw5aF9JOXNlNGR4TVHSAYcCQVVfeXFMT2x2amZoUVM5VjcxNjFMT0pfNjZfcTVtT1lkWWNja2lwc0VGTEVUeVkzbjdPeVU2UUVITDN6Q1hVa3VjaGlhQk1xUlFqUjFjSVRIVTAtU21mb3B4TDZZRGNIVlI0bGJTQ0M0bFczd2tJZ0lSV0d5ZzgxT2tVQnR0N0JERW1LSmtBcERwSGJXX3ZSUDFieHBZOHZrWDVCQ0lEdVV6eVhPSzJrUEtNQzJaNVJDTWV0MW05UHVRaVZ2UjZ2MWNJemNzVDg4UkJRQmhfempHeFBMZWVpY0NwaU52aVRSSEdWVkQtZjhEYWlUbkJHWWNvS0pnaVcydGJDX0ZBQWljTVB4VEU?oc=5",
+      "description": "Puravankara launches Purva Parkhill, a resort-themed ultra-luxury residential project in Pali Hill, Mumbai, with a GDV of inr 2,700 crore &nbsp;&nbsp; TheWire.in",
+      "source": "TheWire.in",
+      "publishedAt": "2026-12-11T11:15:58.000Z",
       "city": "Mumbai",
       "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "3cd0d313",
-      "title": "Pune Property Due Diligence Guide 2026: What Buyers Must Check in 21 Localities - Pune Mirror",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWGtqTS11T1I0aGw3SFIzNkZtWHQ5WWJIUDEzcXRRc1FqYkdNZXhnZjdHX254Q0ExeDNkc2l3cUdrRmlfb1lfbm5oLTU3Q01icldDWDluckFYMVdSdGc3OFNTQi1zU0E0bG5MRFF2SWNzOHFncDVUYjBIcG8zQ2s0QzR6WTZvWXpBcS1OSlZjenFmcWdlOE5feFRvOHRMek9FX1NVdmJUbm92TjY0NlpHUW02X1RSYlRjcEdiY3l1dzVUZXk1MEJVSVRGLWFpVjVfVmZTUDVUMi1VT2l5ams5VQ?oc=5",
-      "description": "Pune Property Due Diligence Guide 2026: What Buyers Must Check in 21 Localities &nbsp;&nbsp; Pune Mirror",
-      "source": "Pune Mirror",
-      "publishedAt": "2026-12-10T06:13:00.000Z",
-      "city": "Pune",
-      "category": "Land & acquisitions",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "land"
-    },
-    {
-      "id": "3621cf81",
-      "title": "Realty+ Conclave & Excellence Awards 2026 decodes South India’s real estate growth story - Exchange4Media",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRDhzdkJ2TFQyMzdWaWFLMGdtZFp0aFhkamJsZm5zUjZvMWMyTnExUm1ZOFBkcGE5Q1JkamJ1UUhBd1BKeWZ0bnV3djlya0Q2UllkS0pVYWU4SkN2T3BfWjA3eDVlQ1Z5TEQ4bzdSdXhGa2UtSHdlVEtsMHRkWGdzemFiNE5tNlV6LVdmTGFiRFpyMmFoNzZLSUpwRFNad1BOZ083eVJITjZmQlpkbmFoc2FWSUF4YVQzQnNEMEtLb2ExVEdLdXRfVEgzWnRhTk4zeWhEMU5VN1d2QTFoUEd3?oc=5",
-      "description": "Realty+ Conclave & Excellence Awards 2026 decodes South India’s real estate growth story &nbsp;&nbsp; Exchange4Media",
-      "source": "Exchange4Media",
-      "publishedAt": "2026-12-10T04:44:37.000Z",
-      "city": "India",
-      "category": "Company & leadership",
       "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "companies"
-    },
-    {
-      "id": "d7bc8748",
-      "title": "Table Space gets Sebi's nod to launch IPO - ET Realty",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORTVLRElUOElFZGZRaW50dFNPcWxOWE92OEY2Z0ptSDQ4RDRDTWVGR1BrTTNnZGl4ZUROTVZrODc5bjVCMXdkbjlCUDI1TmZRMzNZMlVTUXVXcV9TNlNXWDFwWmJSdXJZaFR0eEx4RjdyUUhXRHJaV1hCc2ZaUEM0VGRPQ3VpSGRJaTlncm5VcGxrdXdaY3hfR0xBNXBLWFpZVUxKR3E2aEYwdFBnakxV0gG0AUFVX3lxTE95ckpuVklNSjNxSFRrZVUyMTlnY204MkNHNzd2Q1VfdWhXWW1mcVRNRTJNaXZqUDJWaU0yTEZfU19IU0JvbWpPRThJTmZBM3JkU0N0SkRyYlZEYnQ0bWtSQm00eFhCS3ZwSGVYcUJwbXl5cHVZcDJncHRMQ0VOZXlvQ3FZcngyZGYzSWhqdnNmVDdnZFN4eFdMMXBIQS0zWUFpakFBLVFZekVzWW1XTFB0UVo4eg?oc=5",
-      "description": "Table Space gets Sebi's nod to launch IPO &nbsp;&nbsp; ET Realty",
-      "source": "ET Realty",
-      "publishedAt": "2026-12-09T17:41:06.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "1f2b98ba",
-      "title": "Knowledge Realty Trust raises ₹1,850 crore in debt from European bank - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOS1BNM0ZrNDBTb1pjSkhWUTZ5YXRoV1lrRlg0Tl9sUzEyMnYyaWdFeXhGUUZuZzYtZzA2Z1VlQnQ5TWc2ZEliYkk4c3dWUVcxVnVUcVg0VFVWaW5JZkdWSFo5R3pMSjFqVDVZRm5WeTFGTTVZZlpzRlkwaVhVVjZCNXBvMVlRTmxJeEdfVktfbTdZRFk2VDVLdFJ4NEJHQ3c3cndpenIxTVVsMnNjQzl5M0lwblJHeW1tTFBndzhVdkE0c3V1MlNBWjgybUZQQV9r0gHWAUFVX3lxTE9VdnEwZW9SQkpielU2M3ExUV9DWHhzSDlMUFo0Zl9kTnFGTVI1V0ZZOGRJbnhaeEhuVk15OGU5V3F3Y0o4c3dKQTlLZ1U2QmJLUFhGSS1uQ25CbVRJUmxaeXVXVVBiODFPamN0MklrZHZOQk1DNFlDVms0X0ZaVUhFdlJXU2FBMEcxSklMUE5EbE0xWDB1OVA5NWE4S2loSkxBcEJjMFhKTjA0ZDhxVE5QN0R1blpNejRGQVA0cDhqb1hlLVlNUTY1UGRuVmU5Ri15UHRRb1E?oc=5",
-      "description": "Knowledge Realty Trust raises ₹1,850 crore in debt from European bank &nbsp;&nbsp; Business Standard",
-      "source": "Business Standard",
-      "publishedAt": "2026-12-09T15:18:34.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "1dec93f8",
-      "title": "Knowledge Realty Trust Secures Rs 1,850 Cr Debt At 7.53% - BW Businessworld",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY0U1T29fSWtBTUN5el9YNFZOV1liUGd3aUkta1A1b0FkdXlPMzFWOTN1UEI2c2RrcWhnOG5TSDIzZ211UXJDUmw2YlJOcWZzcnJIdXUxX21vczROaWpHS2htaElIS0xQQmZzLU5PMkhVZTVOVHJYMGVVSTY0bWRSNmVubnFrbFFoWkpGVzR6Z3RrS1VGOFdNLVNfcl9LcGVG?oc=5",
-      "description": "Knowledge Realty Trust Secures Rs 1,850 Cr Debt At 7.53% &nbsp;&nbsp; BW Businessworld",
-      "source": "BW Businessworld",
-      "publishedAt": "2026-12-09T14:57:27.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "c087b2dc",
-      "title": "Knowledge Realty Trust raises Rs 1,850 cr in debt to refinance borrowings - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNR1YwVTVwVzJtcTY2ZXBVaUk0REZuWXBCQnRUczBteExKaDg1aHNkYm04LUFCZXRITmUwNWlOaGQ0WllOVmlHcW5SdXYtUDlOOFc1RDc3ck1HbExZNlprcGhCaWZPWWh4emJ4b0ZvYmVDSUJXZmltVHlaVl9CbzVlRmlENFhtTU9wREJjdTlZRUZhQjlOSGZuMDZDRHFsZU1QNjFyMlduNjFzM3dvOTE2clVqVGtFNjZoUnlmb0YzWmkyVHZlc3NqaHp4V1VISnZBYTV0WThaMWFGVlZoN245RUFOQVdUOFBmQTJidF9xVdIB9AFBVV95cUxQdWR0elBqMEdXMDgyd0xKUGRFcHF5Z3o1NHd0b1VjY1N6am4teEg1MEpRUGtrZW1QVEo0TElIckUwY2xqYURtQTRYSXBJcVIzZjUwRnFxb2hzOF9hWE1sVWloOE5BWldrZGdtcjROM29jRk5MWEp1VnFkMmJFTGxHVkVyeUZvUW82M0tPMXdyOWxoSkZWa0VMS0l5R3hYSXI4X01OQ1h3NVlXaGxRTlRaRFVjVUIyQTU0Y2ZTdWNIMEVTalN4V2ZSbHVuZ1AxZVk4YWI5NkJEOExzT18wZ2V4Uk42WnZOaGVnN29RSnNKRUtEVDI2?oc=5",
-      "description": "Knowledge Realty Trust raises Rs 1,850 cr in debt to refinance borrowings &nbsp;&nbsp; The Times of India",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-09T14:47:00.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "122b4f41",
-      "title": "Arbour Investments Founder Chirag Mehta on Indian Real Estate & Investing - SugerMint",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xLUZUeTNIRmRhd2x4bUtNMzhkbHFmMUptZ0VaQmdJQmJxeGNKUUNfcFBXTWd6UU1falF1TURWNjZoOTZoSEVMWXZodFVCUEdVRkJTTnV4Y0pQU0s0OUdRd0xXaGVEUk9RZ05WUVpTTGtaZw?oc=5",
-      "description": "Arbour Investments Founder Chirag Mehta on Indian Real Estate & Investing &nbsp;&nbsp; SugerMint",
-      "source": "SugerMint",
-      "publishedAt": "2026-12-09T12:09:12.000Z",
-      "city": "India",
-      "category": "Capital & lending",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "funds"
-    },
-    {
-      "id": "251827d1",
-      "title": "Knowledge Realty Trust allots ₹1,400 crore NCDs via private placement - scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLTNGNUVVTkdnR2E5MnlzT2xzWjA4TW56U2RGQjdvNnM1VUhZblhIUkNERWdUbjRQXzJkQjhwbV91NER4RnMzRGFRcERmR3gwQTEzMlRRdVNhUG1ISUFfa3hwVk50V2F0YVA1ODE1UTZOWTB2Z3VsMmdaOUYtOGtDOW42aGxGZmV4bUpITm5IbWliVU13XzNDTmVNMDlNcUJIRGdLdmcwdHVYbEpUTEpvb1hzci1VdUN1NHNhNHpSd2VRemZvbzdn?oc=5",
-      "description": "Knowledge Realty Trust allots ₹1,400 crore NCDs via private placement &nbsp;&nbsp; scanx.trade",
-      "source": "scanx.trade",
-      "publishedAt": "2026-12-09T09:03:20.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "760ecb38",
-      "title": "Ambak Secures $15 Million Series A Funding to Expand Technology-Led Housing Finance Services in India - Issuewire",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdWhjV3pkOFU4Vm13eDA5MGV1WW5KdWtJUWVvWHdoTHFMTEJlTkhlZEN5dE5aVzBDUEtENElYZm5CMlkwR2JDUy1iWVd3bkZRMV9OR19Edk9SUndUeEpCekJpZk5MTXhIVkU2eUQwUHcxeE44VHZDQWVaanhWOTk0S25OX1RQeEpRQ2daYTM2N2tNaTl6NlI4ekRtX1RCSjFrM0MxeEhaV05IR2RPQ0QxZ3RvaVc1MzdnQzIyMGRsQXltMTNpX0tKTmNNUmVOX3NQX2RSQUktZnJNb2c?oc=5",
-      "description": "Ambak Secures $15 Million Series A Funding to Expand Technology-Led Housing Finance Services in India &nbsp;&nbsp; Issuewire",
-      "source": "Issuewire",
-      "publishedAt": "2026-12-09T09:02:58.000Z",
-      "city": "India",
-      "category": "Capital & lending",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "funds"
-    },
-    {
-      "id": "69006551",
-      "title": "Knowledge Realty Trust Secures ₹1,850 Cr Debt from European Bank - Rediff MoneyWiz",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPekVRMENfM2lhMWJhbXVfZXIwLWpudTZscjVvdUpBeklTX3NkeWFTRjBFSFowejFwdXJxSThrRnRiRHRMZ28zWk1qekhrRkhtRllKdnYtcGNvNTlDS01sZUN5NGFZbFdiZXppNERrVGNTdk0wRFYwOVExN0dZTFU0SWtZOVBuWWFuQ243Slh1N1lfS25oMzN0MmFiMkY1cl9veXFVQmp3MHRXM3VqV2lKRHJPN0pzdHJLZTc00gG7AUFVX3lxTE96RVEwQ18zaWExYmFtdV9lcjAtam51NmxyNW91SkF6SVNfc2R5YVNGMEVIWjB6MXB1cnFJOGtGdGJEdExnbzNaTWp6SGtGSG1GWUp2di1wY281OUNLTWxlQ3k0YVlsV2Jlemk0RGtUY1N2TTBEVjA5UTE3R1lMVTRJa1k5UG5ZYW5DbjdKWHU3WV9LbmgzM3QyYWIyRjVyX295cVVCancwdFczdWpXaUpEck83SnN0cktlNzQ?oc=5",
-      "description": "Knowledge Realty Trust Secures ₹1,850 Cr Debt from European Bank &nbsp;&nbsp; Rediff MoneyWiz",
-      "source": "Rediff MoneyWiz",
-      "publishedAt": "2026-12-09T08:39:58.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "24b07027",
-      "title": "Knowledge Realty Trust raises Rs 1,850 cr in fixed-rate debt from European bank - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNQlNPUFRBbHhPWGY1ZGRJcl9ZV2paWFZlV0l0NW9RQlRsOThVU1p6VlNzSjBpMUZrZ0ZwQVlEMjNpdFV4NGoySkFFVXVRT0RZZzZ6SU0ydFVSMnhkMjVnNEs5Q2VHZGFSSUQ2WjNSTXY1RXdzelZVZXBxSC1ZRWgxVFNocEJFdmJzRTBoOFZ3RjktbHZuNG9ITzdkMFdRRW1hS1dKaVJEOWJmYlVMdzFVcTR2ME5sNFR1SEhKR1BBR3VBc3ZQZy10bVhqdzkweGpla2s3RzMydnlFT2l1cXYxQXpieHMxUVFvZDZiTDE0WDhDU3hTLWJjbkRzTlRKTnBMVHfSAYcCQVVfeXFMUFNtdi1hYTZTSGRpTUxGVVpJQS02VG5OWjZQbzF0WnlnbUtrbnprajdVcU5EVTJpbTNFdjBzVmswcW1UYTIxSU1TMGtOdk9xYU9UZzNaNjRVckd4a1ZiZlgyVGpYM2VuaWE4MHZHcmxyX1NlVzF3YUcwNnRaQXlQNFZwdFpzMlYzTF9TQWN3S2dHTVdORzk5NW5FcUpYRWRJTmg4aUl4dGx1a1hUb3Z2YnZvUGFnMl9KRUxjb0kxeUxIa1QzWm1jNzFUQ3NLVEtHSUJpdng2ejJsakljckQ5SjloQ1RjZ1VhQzNSY015aUhPcTVPT2ZFZE01anU2d2ZTZ3NIbzNzN1E?oc=5",
-      "description": "Knowledge Realty Trust raises Rs 1,850 cr in fixed-rate debt from European bank &nbsp;&nbsp; The Economic Times",
-      "source": "The Economic Times",
-      "publishedAt": "2026-12-09T08:18:00.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "f3abbee0",
-      "title": "Bengaluru to Host 18th Realty+ Conclave & Excellence Awards 2026 on Dec. 9 - Realty Plus Magazine",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU0xOMEo1VkRoTm5xalBFV0p1NkFUMXVoYWFGaWUzTndhZWpQMDdESUZhdUxVMXdaSzdyaHF3aTVZa3huQW55RGJXbmpVTWVwclUzOXFLX3YwZWhxOTdqMFl0TzN2eWJoRHdwcXBTU3g3eWw1UWVYamcwMWlPMEdNUXFLay0wOGhObHhLTThmcmNwaHlTTkw1T21Mdm00Y1o0aE5rZUlVQU5MT1lWYnNCMWVYYTVWdHN5aTNfNUxDUQ?oc=5",
-      "description": "Bengaluru to Host 18th Realty+ Conclave & Excellence Awards 2026 on Dec. 9 &nbsp;&nbsp; Realty Plus Magazine",
-      "source": "Realty Plus Magazine",
-      "publishedAt": "2026-12-09T07:33:15.000Z",
-      "city": "Bengaluru",
-      "category": "Company & leadership",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "companies"
-    },
-    {
-      "id": "c86cc071",
-      "title": "Embassy Office Parks REIT Q2FY27 Results: Net profit rises 425% YoY to ₹831.0 crore - scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNlpUWXJSbnBqcWkxcENlQUNKeGpDTzZQRWR5Z0tqZ2o1NHV1TDFqTm00UjhROUw2VUVGblZPelY4bUowNi1tY2lRdFBxTy1rMXZQQktfYkhfbDE4bWVxLV9taXhRZ2NiZjB6Vl9KQ2RZMzR4WWlQNnhqNmg1NzVza1YxVW1VZVRTTWJ4TmlNSzNsU1ExbE1qcUdQLUNtLW9VdXNVQkM5cXdiaEtpVlFYRnd2YmxBTGJZcGZORkM2b0xMam14?oc=5",
-      "description": "Embassy Office Parks REIT Q2FY27 Results: Net profit rises 425% YoY to ₹831.0 crore &nbsp;&nbsp; scanx.trade",
-      "source": "scanx.trade",
-      "publishedAt": "2026-12-09T06:24:36.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [
-        "Embassy Developments"
-      ],
-      "stream": "reit"
-    },
-    {
-      "id": "3cd724f1",
-      "title": "Puravankara unveils Purva Parkhill in Mumbai - Construction Week India",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOWVsSG5kTGpaY2xlRGk4d0xKOFhVT01VdXlRTjU0bENmVm9SYWNOWE9kM2RVd3poYWttTnFjclJfeVZGRV80OWkxQ2ZmNzRLeExTeXBhMnFTVXlzSUpzcGM3blR6dEVqQm9LWVpyUTVRcTBZeXdoQWU3NHFVVDZpb21SdE9UOWZjUmtmanZvRm9rcnJTeXZLdkFXVTRoaFQ3?oc=5",
-      "description": "Puravankara unveils Purva Parkhill in Mumbai &nbsp;&nbsp; Construction Week India",
-      "source": "Construction Week India",
-      "publishedAt": "2026-12-09T04:30:00.000Z",
-      "city": "Bengaluru",
-      "category": "Projects & launches",
-      "tone": "neutral",
       "priority": "normal",
       "entities": [
         "Puravankara Limited"
@@ -425,39 +227,55 @@
       "stream": "projects"
     },
     {
-      "id": "f2043765",
-      "title": "VB Group to invest ₹500 crore in redevelopment project in Mumbai's Dadar - ET Realty",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNa0taUDRJUkpmbHZ4TlFWTFZLSFlzUEFGd3MwMUFFUElJczkxdUlQQmY4OEFTdUpSS1dxa1gwdXkzR3lQbEk5dGE0VTV0Z2NuOC1CdXdwVVgxMlRwWmljYVM4dHhYVUQ3dHdiNjJwd0gtRi12QTFTNE5zUVVFbElJemh1S1JRRjB0cHNkNE0xZVpBM1ctcndtb094UUh1Wjl6X0JjWkJsQmlWd0VjRkszSGRGdXVmeGtFUjZVVlFCS01OTnRiSlFld2dxNG5tOHo0Y3VnM1pTWkvSAd4BQVVfeXFMT0xVODhDOFRwYWMyZUU0R2ZPQ3RqTi11MGV0RHV4QU82NUN2SXBUVmM3VWlvZ3lPYlBwUGJOdTdUUGEzWmNiSktYMU1WU3M1cGh6Z2tBMTV1eThfRk1qa3lFSFktdW8tUkJsU3JNYk1ObmlxNzh1aERjRnphVTQtdUFIWEJmQVRUcHVUdWdEUzNZRDZweFdwMks5TmEzMlh4cXk0SWF2bUtoNHVFSVRsamtCdGZOWm94V1JoaDBjS0RrMURBR3hTSjFjOEtQRXBwYlljNTlXMmJyRVZnM0RR?oc=5",
-      "description": "VB Group to invest ₹500 crore in redevelopment project in Mumbai's Dadar &nbsp;&nbsp; ET Realty",
-      "source": "ET Realty",
-      "publishedAt": "2026-12-08T20:54:11.000Z",
-      "city": "Mumbai",
+      "id": "ccaadf13",
+      "title": "Puravankara launches Purva Parkhill, a resort-themed ultra-luxury residential project in Pali Hill, Mumbai, with a GDV of inr 2,700 crore - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPZlBjYkdIVFhiSk9QQjJ1YXdOSVdoV3lSUXZlcVlOS2I0b1JobENiaV9aR1NQSEoyUkRMTmdIbXp0X2Ntb1B4cU42VDlTeUdRWjYxUm5KNDUwcEU1WmY1bmV0clJveVBXcXlwdms0VFdiQ09WRWxGcEdVMHFndmlKZVJ1clZMcE16dHJPNHFHRU5SNmtVLVJhNmJqRkR2T19McGtBcUlaQ3RyOFpQYzRuVjhtQ2J6Tk50VmlVTlpXZTFhRF9Kb0Nua3VEQUlHZEJWSFJKTzRfcEEzRk91MzJJN1ZiTjZSdEJaQUhVVkdaTkFMY0ZmSzZNTkd6dXg2QmR5a01QZlloUDRnLXJGLXZzUTlQbE9XMVpUbHBPOXVSSGh6TldFNHlhLU5LbndvS09XY3NMbl9JQVVvb1VXajdWYdIBwAJBVV95cUxPZlBjYkdIVFhiSk9QQjJ1YXdOSVdoV3lSUXZlcVlOS2I0b1JobENiaV9aR1NQSEoyUkRMTmdIbXp0X2Ntb1B4cU42VDlTeUdRWjYxUm5KNDUwcEU1WmY1bmV0clJveVBXcXlwdms0VFdiQ09WRWxGcEdVMHFndmlKZVJ1clZMcE16dHJPNHFHRU5SNmtVLVJhNmJqRkR2T19McGtBcUlaQ3RyOFpQYzRuVjhtQ2J6Tk50VmlVTlpXZTFhRF9Kb0Nua3VEQUlHZEJWSFJKTzRfcEEzRk91MzJJN1ZiTjZSdEJaQUhVVkdaTkFMY0ZmSzZNTkd6dXg2QmR5a01QZlloUDRnLXJGLXZzUTlQbE9XMVpUbHBPOXVSSGh6TldFNHlhLU5LbndvS09XY3NMbl9JQVVvb1VXajdWYQ?oc=5",
+      "description": "Puravankara launches Purva Parkhill, a resort-themed ultra-luxury residential project in Pali Hill, Mumbai, with a GDV of inr 2,700 crore &nbsp;&nbsp; Business Standard",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-11T06:30:15.000Z",
+      "city": "Bengaluru",
       "category": "Projects & launches",
-      "tone": "neutral",
+      "tone": "positive",
       "priority": "normal",
-      "entities": [],
+      "entities": [
+        "Puravankara Limited"
+      ],
       "stream": "projects"
     },
     {
-      "id": "c95c3847",
-      "title": "Repo Rate Hike: How Will Changing Borrowing Costs Shape India's Real Estate Market in 2026 - India's News.Net",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOFhXNVg1NWIzYlIyUTRzbFZqN2dnanE2ajRRUHNGZTJtSWJzU1BRQl9jWFpOcTRPSDJ2UXdQdklfZzZ1cHVvN3ZranBqdlllRUVadW5ISjdmM2dYNVpGbUFIN3U1Z0pmLWNEdTBoZER6amNJOXlwSWpJT2dOWHUyMU4zdTVjSGxFdGc0anVLXzZ1QWs3RGRBNzFwRElpdjc5bDZ5cE01Tk1uRXZaSGRXNWZpUnRYS1JoeExDRzY2ZHE5VGxSNGt2Nw?oc=5",
-      "description": "Repo Rate Hike: How Will Changing Borrowing Costs Shape India's Real Estate Market in 2026 &nbsp;&nbsp; India's News.Net",
-      "source": "India's News.Net",
-      "publishedAt": "2026-12-08T18:26:00.000Z",
+      "id": "16a199d1",
+      "title": "Casagrand Parque launched in Hyderabad - Construction Week India",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOckxIM2VjWUxaeEpSVkhMTXVYWmFBQ2ZfVGc2dHdTR2ZCWUhyZ25MWUpfVjd0Mi01akJHbUMwNnAzdXZ1a0laOW0zNUI0WG5TeHpTZ0kzeng4ci1mdktQZVRETmtaUmNmOFVfeUQ1VXYwXzVNbVBJbUE0TWh5MjRHVTR4NTBpM1RKSnowT0UySTBfbXpUSlgtag?oc=5",
+      "description": "Casagrand Parque launched in Hyderabad &nbsp;&nbsp; Construction Week India",
+      "source": "Construction Week India",
+      "publishedAt": "2026-12-11T05:03:26.000Z",
+      "city": "Hyderabad",
+      "category": "Projects & launches",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [
+        "Casagrand"
+      ],
+      "stream": "projects"
+    },
+    {
+      "id": "1e9e5c46",
+      "title": "Repo Rate Hike Puts India’s Housing Market to the Test - Realty Plus Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR2k0VE1RNnNOOHRna1BDTVpNRFdKUFhWWnprVDUwMnlFZjVTSTdTRURPdUFoY2piVWpJbmNGV3ZXbnFwRDA0YWJLbHQya3ZfdVlENGxjNTMyNGNEWmNna09jOVg0Sm51SjBscXRuSGczRjAxcVJIRDNCM1ZSNVhsNi10VkZvTzZEZEFxWmx1LWs1V05sWXJaN0NHOHVjNFlsaU5Pejk4UDM?oc=5",
+      "description": "Repo Rate Hike Puts India’s Housing Market to the Test &nbsp;&nbsp; Realty Plus Magazine",
+      "source": "Realty Plus Magazine",
+      "publishedAt": "2026-12-11T03:48:30.000Z",
       "city": "India",
-      "category": "Market & policy",
+      "category": "Capital & lending",
       "tone": "neutral",
       "priority": "normal",
       "entities": [],
-      "stream": "reit"
-    }
-  ],
-  "items": [
+      "stream": "funds"
+    },
     {
-      "id": "c2b42419",
+      "id": "435268ec",
       "title": "RBI finalises fourfold increase in housing loan ceiling for rural co-operative banks to Rs 3 crore - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQVd5ak9FSWhpUW4zYzdDMGxBekE3U1I1LV9TY3NiRzRLSC14THF5RnhPRWNMUkV3dWRSQ3NOZlZKWE1tNm4wVm1OUEVsMHhEVVBUUVdPSFAzZ0h6V014WUp0ZUZYNTQ0LVF1NF9qQTdhdVFxaTc2aE9OanZyal96YWtkRTlzeXZIc3BwX0hPOF9jektxcFE3b3JURTRXRk5PdFF6MktxTC1YNnRUVVRHa2xET09lVGFzc3V6Q2xGSHhUVXl1d3BKUXBiVDI2OTdKaEUtcldsTUtzd01hOVVFVkNCV0XSAesBQVVfeXFMUGVsdGNzSlU3aXhtenZoMDNFTFg5UGxRRUdxak1ZZWxuVHo0U1RqSE5nSnlMNW8yaFFxc2pEN21JVElDaUF3akpQQ01yTXFUNUhpbWtjVldidW9VYWYzOUp1RS10N0E2Y0lVcHRsVzlJclFnN1RGb04xdHpRVkpOdmMzNm02RkN0eG9vcHVUUlRaUGppcXZMelluUFdQLTJNM0dHeG9jMGtNbE1TMEREVWgwN3lrQVZMWE9WLU9qMnpFU0dpTEJJLTgwZHdzZzJlSzRvSnpvdkRKQmVlWVVhWk5Pdm01RlVaQWZGQQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQVd5ak9FSWhpUW4zYzdDMGxBekE3U1I1LV9TY3NiRzRLSC14THF5RnhPRWNMUkV3dWRSQ3NOZlZKWE1tNm4wVm1OUEVsMHhEVVBUUVdPSFAzZ0h6V014WUp0ZUZYNTQ0LVF1NF9qQTdhdVFxaTc2aE9OanZyal96YWtkRTlzeXZIc3BwX0hPOF9jektxcFE3b3JURTRXRk5PdFF6MktxTC1YNnRUVVRHa2xET09lVGFzc3V6Q2xGSHhUVXl1d3BKUXBiVDI2OTdKaEUtcldsTUtzd01hOVVFVkNCV0U?oc=5",
       "description": "RBI finalises fourfold increase in housing loan ceiling for rural co-operative banks to Rs 3 crore &nbsp;&nbsp; ANI News",
       "source": "ANI News",
       "publishedAt": "2026-12-10T14:53:00.000Z",
@@ -499,6 +317,184 @@
       "stream": "projects"
     },
     {
+      "id": "15777618",
+      "title": "NAREDCO NextGen Leadership Conclave 2026 Identifies New Capital, Infrastructure and Wealth Management Pathways for India's Real Estate Sector - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNTDNyTnYzWV9Vd2xGZGg5S3JCLXJpMU01OXJQelhlanN2SkM0NG9HUHRsVmlnWWRQYUtFdXB2VF9qX3pQVzJiTGhTZXI1UDY3QzVsaGRtSnBDdlRHdzMzNUVwb3VrbWswbG9peW9ZUExBRWhpbkJhNmtBczFzYlhndFNCcUI2c0MwUXFIWndEV3lsSElCcVZ3LUU4UG4xVW1Gcm54dG9vWlZZOF82WV9SclRuVjlreHFDVEdGSThjWDh3QWtGSzY0RjZtTnpUTU1BLXRjbUM5S2Zid3F0R2diVHUxRlVXRVBPUGs5YVFmZkZXN1Rvc0pORnRmMWJYcWM0WF9ibVFWMVJWN09aTXpfNjNzYVN4Ynp5WjhFSVZqVHFaaG1MMWRGSDZkNFprYnotZldrTUhaZHc5WWg5bXQtTDl6UdIByAJBVV95cUxOclItbkFpeVlvZzJabUhmeE8wbHZlYnhSSXZRWEI4bzQydmVTdi1qRGE3Y3F3clJLU2lUWEFfcGEtNE1GY080MTM5b0F3Sl9oZjhtam1zeHFWSFlJMm55ZHFTNTNvOVExMjVJRU53c05BS3dpTjVEOC1JS1RzLTJUYzFKYW9ITlVSM1ZPWWtnU3FkNWJUcDhrMU52ZHZMWldnRHVBUVVfbEoyNTNYTXJYYmFkVnF0Rjl2cjNfRGh4U2NkeU1TUjRvRms0UTlTS0ZFYTJCajZmT1RpUlI3aVB6SGJ1SE5faUZiWUV2ajRuT0M4SkZWeWZLTG9DdDREejc2UnhBVXFHb3FLcHZhZnNMaTNmWjVkdmhLbWpMM19BSld0Y3RNdUpyTE96c01SWHZtY3d2c3kyX0YtY05mQ0l2MjVUWVZHV1J3?oc=5",
+      "description": "NAREDCO NextGen Leadership Conclave 2026 Identifies New Capital, Infrastructure and Wealth Management Pathways for India's Real Estate Sector &nbsp;&nbsp; Business Standard",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-10T08:10:06.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "3cd0d313",
+      "title": "Pune Property Due Diligence Guide 2026: What Buyers Must Check in 21 Localities - Pune Mirror",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWGtqTS11T1I0aGw3SFIzNkZtWHQ5WWJIUDEzcXRRc1FqYkdNZXhnZjdHX254Q0ExeDNkc2l3cUdrRmlfb1lfbm5oLTU3Q01icldDWDluckFYMVdSdGc3OFNTQi1zU0E0bG5MRFF2SWNzOHFncDVUYjBIcG8zQ2s0QzR6WTZvWXpBcS1OSlZjenFmcWdlOE5feFRvOHRMek9FX1NVdmJUbm92TjY0NlpHUW02X1RSYlRjcEdiY3l1dzVUZXk1MEJVSVRGLWFpVjVfVmZTUDVUMi1VT2l5ams5VQ?oc=5",
+      "description": "Pune Property Due Diligence Guide 2026: What Buyers Must Check in 21 Localities &nbsp;&nbsp; Pune Mirror",
+      "source": "Pune Mirror",
+      "publishedAt": "2026-12-10T06:13:00.000Z",
+      "city": "Pune",
+      "category": "Land & acquisitions",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "land"
+    }
+  ],
+  "items": [
+    {
+      "id": "1e27982e",
+      "title": "Digital Realty stock price target cut to $195 by Mizuho on AI narrative headwinds - Investing.com India",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLUtDN3MtZ1JKYzRINTB3YUVzaElRNUJfLU9lUldxSlgxaEgzS3RNOW5DaXZ5d0FfRHRsOTFMQnd6Ml9zMTZMb004cFpuSkJ0X3M4VXhiNnBMN3VnMVpxVDZpNEk5QUpIalBZdVZmU3dMS1VSaVhCX056NFBZNGJOUWxuZkFoVk5JekZJbGttM1g5bzB6UTA5VlBiOFpFMFNyTjZfdzRvdi1SNlAyX21mVjdZZ3dmVG1zQkZGQ0NvVXZQa28tb2V5a044TUYtMWVOdFBiTDZ1by0?oc=5",
+      "description": "Digital Realty stock price target cut to $195 by Mizuho on AI narrative headwinds &nbsp;&nbsp; Investing.com India",
+      "source": "Investing.com India",
+      "publishedAt": "2026-12-11T16:18:05.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "61ca56c4",
+      "title": "Puravankara launches Purva Parkhill, a resort-themed ultra-luxury residential project in Pali Hill, Mumbai, with a GDV of inr 2,700 crore - TheWire.in",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQUUVIQjJsaWNvUjlPY2RSYWtyYkJjUUFOVjNBNlpKTHZvSmhNU2RPSWE0Um1SczBlNEVnTVBIdFZNY25DMm1kUmV4ekJRa2sybi03aUlwUFNOdHVQaXRPWDlSalhrV0VzenBsSkVrX0FwbllkZlBBdC1fZzdCa3lzb1c0a0laUE5VMWl4S2tBSFoxLUNCVXdKZlRmQnlPakxuRFFIbzFUYUhsTGVRRlNDT2RsbDYyVFEybngyWkctcHBkTDB0SlBEQ3lERENwUTAyYWpvX3dZQWFVYUVvWVRjVW5lMHFSZU5MbjI1eWs4Z2xSZ0xHOEw5aF9JOXNlNGR4TVHSAYcCQVVfeXFMT2x2amZoUVM5VjcxNjFMT0pfNjZfcTVtT1lkWWNja2lwc0VGTEVUeVkzbjdPeVU2UUVITDN6Q1hVa3VjaGlhQk1xUlFqUjFjSVRIVTAtU21mb3B4TDZZRGNIVlI0bGJTQ0M0bFczd2tJZ0lSV0d5ZzgxT2tVQnR0N0JERW1LSmtBcERwSGJXX3ZSUDFieHBZOHZrWDVCQ0lEdVV6eVhPSzJrUEtNQzJaNVJDTWV0MW05UHVRaVZ2UjZ2MWNJemNzVDg4UkJRQmhfempHeFBMZWVpY0NwaU52aVRSSEdWVkQtZjhEYWlUbkJHWWNvS0pnaVcydGJDX0ZBQWljTVB4VEU?oc=5",
+      "description": "Puravankara launches Purva Parkhill, a resort-themed ultra-luxury residential project in Pali Hill, Mumbai, with a GDV of inr 2,700 crore &nbsp;&nbsp; TheWire.in",
+      "source": "TheWire.in",
+      "publishedAt": "2026-12-11T11:15:58.000Z",
+      "city": "Mumbai",
+      "category": "Projects & launches",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [
+        "Puravankara Limited"
+      ],
+      "stream": "projects"
+    },
+    {
+      "id": "ccaadf13",
+      "title": "Puravankara launches Purva Parkhill, a resort-themed ultra-luxury residential project in Pali Hill, Mumbai, with a GDV of inr 2,700 crore - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPZlBjYkdIVFhiSk9QQjJ1YXdOSVdoV3lSUXZlcVlOS2I0b1JobENiaV9aR1NQSEoyUkRMTmdIbXp0X2Ntb1B4cU42VDlTeUdRWjYxUm5KNDUwcEU1WmY1bmV0clJveVBXcXlwdms0VFdiQ09WRWxGcEdVMHFndmlKZVJ1clZMcE16dHJPNHFHRU5SNmtVLVJhNmJqRkR2T19McGtBcUlaQ3RyOFpQYzRuVjhtQ2J6Tk50VmlVTlpXZTFhRF9Kb0Nua3VEQUlHZEJWSFJKTzRfcEEzRk91MzJJN1ZiTjZSdEJaQUhVVkdaTkFMY0ZmSzZNTkd6dXg2QmR5a01QZlloUDRnLXJGLXZzUTlQbE9XMVpUbHBPOXVSSGh6TldFNHlhLU5LbndvS09XY3NMbl9JQVVvb1VXajdWYdIBwAJBVV95cUxPZlBjYkdIVFhiSk9QQjJ1YXdOSVdoV3lSUXZlcVlOS2I0b1JobENiaV9aR1NQSEoyUkRMTmdIbXp0X2Ntb1B4cU42VDlTeUdRWjYxUm5KNDUwcEU1WmY1bmV0clJveVBXcXlwdms0VFdiQ09WRWxGcEdVMHFndmlKZVJ1clZMcE16dHJPNHFHRU5SNmtVLVJhNmJqRkR2T19McGtBcUlaQ3RyOFpQYzRuVjhtQ2J6Tk50VmlVTlpXZTFhRF9Kb0Nua3VEQUlHZEJWSFJKTzRfcEEzRk91MzJJN1ZiTjZSdEJaQUhVVkdaTkFMY0ZmSzZNTkd6dXg2QmR5a01QZlloUDRnLXJGLXZzUTlQbE9XMVpUbHBPOXVSSGh6TldFNHlhLU5LbndvS09XY3NMbl9JQVVvb1VXajdWYQ?oc=5",
+      "description": "Puravankara launches Purva Parkhill, a resort-themed ultra-luxury residential project in Pali Hill, Mumbai, with a GDV of inr 2,700 crore &nbsp;&nbsp; Business Standard",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-11T06:30:15.000Z",
+      "city": "Bengaluru",
+      "category": "Projects & launches",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [
+        "Puravankara Limited"
+      ],
+      "stream": "projects"
+    },
+    {
+      "id": "16a199d1",
+      "title": "Casagrand Parque launched in Hyderabad - Construction Week India",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOckxIM2VjWUxaeEpSVkhMTXVYWmFBQ2ZfVGc2dHdTR2ZCWUhyZ25MWUpfVjd0Mi01akJHbUMwNnAzdXZ1a0laOW0zNUI0WG5TeHpTZ0kzeng4ci1mdktQZVRETmtaUmNmOFVfeUQ1VXYwXzVNbVBJbUE0TWh5MjRHVTR4NTBpM1RKSnowT0UySTBfbXpUSlgtag?oc=5",
+      "description": "Casagrand Parque launched in Hyderabad &nbsp;&nbsp; Construction Week India",
+      "source": "Construction Week India",
+      "publishedAt": "2026-12-11T05:03:26.000Z",
+      "city": "Hyderabad",
+      "category": "Projects & launches",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [
+        "Casagrand"
+      ],
+      "stream": "projects"
+    },
+    {
+      "id": "1e9e5c46",
+      "title": "Repo Rate Hike Puts India’s Housing Market to the Test - Realty Plus Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR2k0VE1RNnNOOHRna1BDTVpNRFdKUFhWWnprVDUwMnlFZjVTSTdTRURPdUFoY2piVWpJbmNGV3ZXbnFwRDA0YWJLbHQya3ZfdVlENGxjNTMyNGNEWmNna09jOVg0Sm51SjBscXRuSGczRjAxcVJIRDNCM1ZSNVhsNi10VkZvTzZEZEFxWmx1LWs1V05sWXJaN0NHOHVjNFlsaU5Pejk4UDM?oc=5",
+      "description": "Repo Rate Hike Puts India’s Housing Market to the Test &nbsp;&nbsp; Realty Plus Magazine",
+      "source": "Realty Plus Magazine",
+      "publishedAt": "2026-12-11T03:48:30.000Z",
+      "city": "India",
+      "category": "Capital & lending",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "funds"
+    },
+    {
+      "id": "c2b42419",
+      "title": "RBI finalises fourfold increase in housing loan ceiling for rural co-operative banks to Rs 3 crore - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQVd5ak9FSWhpUW4zYzdDMGxBekE3U1I1LV9TY3NiRzRLSC14THF5RnhPRWNMUkV3dWRSQ3NOZlZKWE1tNm4wVm1OUEVsMHhEVVBUUVdPSFAzZ0h6V014WUp0ZUZYNTQ0LVF1NF9qQTdhdVFxaTc2aE9OanZyal96YWtkRTlzeXZIc3BwX0hPOF9jektxcFE3b3JURTRXRk5PdFF6MktxTC1YNnRUVVRHa2xET09lVGFzc3V6Q2xGSHhUVXl1d3BKUXBiVDI2OTdKaEUtcldsTUtzd01hOVVFVkNCV0XSAesBQVVfeXFMUGVsdGNzSlU3aXhtenZoMDNFTFg5UGxRRUdxak1ZZWxuVHo0U1RqSE5nSnlMNW8yaFFxc2pEN21JVElDaUF3akpQQ01yTXFUNUhpbWtjVldidW9VYWYzOUp1RS10N0E2Y0lVcHRsVzlJclFnN1RGb04xdHpRVkpOdmMzNm02RkN0eG9vcHVUUlRaUGppcXZMelluUFdQLTJNM0dHeG9jMGtNbE1TMEREVWgwN3lrQVZMWE9WLU9qMnpFU0dpTEJJLTgwZHdzZzJlSzRvSnpvdkRKQmVlWVVhWk5Pdm01RlVaQWZGQQ?oc=5",
+      "description": "RBI finalises fourfold increase in housing loan ceiling for rural co-operative banks to Rs 3 crore &nbsp;&nbsp; ANI News",
+      "source": "ANI News",
+      "publishedAt": "2026-12-10T14:53:00.000Z",
+      "city": "India",
+      "category": "Capital & lending",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "lenders"
+    },
+    {
+      "id": "435268ec",
+      "title": "RBI finalises fourfold increase in housing loan ceiling for rural co-operative banks to Rs 3 crore - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQVd5ak9FSWhpUW4zYzdDMGxBekE3U1I1LV9TY3NiRzRLSC14THF5RnhPRWNMUkV3dWRSQ3NOZlZKWE1tNm4wVm1OUEVsMHhEVVBUUVdPSFAzZ0h6V014WUp0ZUZYNTQ0LVF1NF9qQTdhdVFxaTc2aE9OanZyal96YWtkRTlzeXZIc3BwX0hPOF9jektxcFE3b3JURTRXRk5PdFF6MktxTC1YNnRUVVRHa2xET09lVGFzc3V6Q2xGSHhUVXl1d3BKUXBiVDI2OTdKaEUtcldsTUtzd01hOVVFVkNCV0U?oc=5",
+      "description": "RBI finalises fourfold increase in housing loan ceiling for rural co-operative banks to Rs 3 crore &nbsp;&nbsp; ANI News",
+      "source": "ANI News",
+      "publishedAt": "2026-12-10T14:53:00.000Z",
+      "city": "India",
+      "category": "Capital & lending",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "lenders"
+    },
+    {
+      "id": "1a533ff0",
+      "title": "Embassy Office Parks REIT to host investor meet with Waterfield Advisors - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNHJRVVR2WGoxbjhQUE1sbndMZ3J4MUNFMDhSTWhIT05BLVRpMGUxYnQteFVQcE5TUUlzZURLQ2M1T0IxdGFzUHVfRnduNm1SYVlYZkVCRVF3cjRQc3RRNHFQTmpBcnVlRHV3RjAyaEFfc25PYlVnM2FuM3JXZGYyRFRmV3VROG9fQ2hBRHdjek5jTkJVNTFfN2g5clpRV1ZMQ2JQLWI3WTZDOGxmT3AzZ1VOSUgyaU1NVkdDbzZ3?oc=5",
+      "description": "Embassy Office Parks REIT to host investor meet with Waterfield Advisors &nbsp;&nbsp; scanx.trade",
+      "source": "scanx.trade",
+      "publishedAt": "2026-12-10T09:30:17.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Embassy Developments"
+      ],
+      "stream": "reit"
+    },
+    {
+      "id": "f835c401",
+      "title": "Prescon gets RERA nod for Worli office project - Construction Week India",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeVQ4ZGVtWGVmbGk0QS15cXRKUkh5Vmg1U3doalBIZFdSNVlrS0pkT2dIeUp0c2xVb1NxcV96YWlheEtYYWl6cUpsek43ZGotRGJiSGdtRVBoekdsSjhQUG1JM3dJWXdDQllSRE5abzNHamhSaXRWT2NPRVRfc3UxYTNJQXZmRXF1UGltOFdLREZpY3N3eEJWZ0lGamY1RkNIanRR?oc=5",
+      "description": "Prescon gets RERA nod for Worli office project &nbsp;&nbsp; Construction Week India",
+      "source": "Construction Week India",
+      "publishedAt": "2026-12-10T09:17:14.000Z",
+      "city": "Mumbai",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "projects"
+    },
+    {
+      "id": "15777618",
+      "title": "NAREDCO NextGen Leadership Conclave 2026 Identifies New Capital, Infrastructure and Wealth Management Pathways for India's Real Estate Sector - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNTDNyTnYzWV9Vd2xGZGg5S3JCLXJpMU01OXJQelhlanN2SkM0NG9HUHRsVmlnWWRQYUtFdXB2VF9qX3pQVzJiTGhTZXI1UDY3QzVsaGRtSnBDdlRHdzMzNUVwb3VrbWswbG9peW9ZUExBRWhpbkJhNmtBczFzYlhndFNCcUI2c0MwUXFIWndEV3lsSElCcVZ3LUU4UG4xVW1Gcm54dG9vWlZZOF82WV9SclRuVjlreHFDVEdGSThjWDh3QWtGSzY0RjZtTnpUTU1BLXRjbUM5S2Zid3F0R2diVHUxRlVXRVBPUGs5YVFmZkZXN1Rvc0pORnRmMWJYcWM0WF9ibVFWMVJWN09aTXpfNjNzYVN4Ynp5WjhFSVZqVHFaaG1MMWRGSDZkNFprYnotZldrTUhaZHc5WWg5bXQtTDl6UdIByAJBVV95cUxOclItbkFpeVlvZzJabUhmeE8wbHZlYnhSSXZRWEI4bzQydmVTdi1qRGE3Y3F3clJLU2lUWEFfcGEtNE1GY080MTM5b0F3Sl9oZjhtam1zeHFWSFlJMm55ZHFTNTNvOVExMjVJRU53c05BS3dpTjVEOC1JS1RzLTJUYzFKYW9ITlVSM1ZPWWtnU3FkNWJUcDhrMU52ZHZMWldnRHVBUVVfbEoyNTNYTXJYYmFkVnF0Rjl2cjNfRGh4U2NkeU1TUjRvRms0UTlTS0ZFYTJCajZmT1RpUlI3aVB6SGJ1SE5faUZiWUV2ajRuT0M4SkZWeWZLTG9DdDREejc2UnhBVXFHb3FLcHZhZnNMaTNmWjVkdmhLbWpMM19BSld0Y3RNdUpyTE96c01SWHZtY3d2c3kyX0YtY05mQ0l2MjVUWVZHV1J3?oc=5",
+      "description": "NAREDCO NextGen Leadership Conclave 2026 Identifies New Capital, Infrastructure and Wealth Management Pathways for India's Real Estate Sector &nbsp;&nbsp; Business Standard",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-10T08:10:06.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
       "id": "3cd0d313",
       "title": "Pune Property Due Diligence Guide 2026: What Buyers Must Check in 21 Localities - Pune Mirror",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWGtqTS11T1I0aGw3SFIzNkZtWHQ5WWJIUDEzcXRRc1FqYkdNZXhnZjdHX254Q0ExeDNkc2l3cUdrRmlfb1lfbm5oLTU3Q01icldDWDluckFYMVdSdGc3OFNTQi1zU0E0bG5MRFF2SWNzOHFncDVUYjBIcG8zQ2s0QzR6WTZvWXpBcS1OSlZjenFmcWdlOE5feFRvOHRMek9FX1NVdmJUbm92TjY0NlpHUW02X1RSYlRjcEdiY3l1dzVUZXk1MEJVSVRGLWFpVjVfVmZTUDVUMi1VT2l5ams5VQ?oc=5",
@@ -536,6 +532,20 @@
       "city": "India",
       "category": "Market & policy",
       "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "f405a793",
+      "title": "BMO names its top self storage REIT pick for 2027 By Investing.com - Investing.com India",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaHVMc1VrT2VwRWtRY0l5THM3dVJ5dTZjbDhjZ2RVci1ha3FjM0hrRkI0RUhoanQzX2VKODFBdkljQng1V2RNSUM1bDQ0cTZDZ3Nyb3JLMHI4ZVp3WUo5R3lDM0l3bnFrSXJ4aXVyaUgySXQ3WTJUN2ZidHloSG1WVjVyMVIzeUQ4czlLTjRQME9Rbm5YMnV5LUlpTktIOURjZHN2bGNHV3g?oc=5",
+      "description": "BMO names its top self storage REIT pick for 2027 By Investing.com &nbsp;&nbsp; Investing.com India",
+      "source": "Investing.com India",
+      "publishedAt": "2026-12-09T16:56:05.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
       "priority": "normal",
       "entities": [],
       "stream": "reit"
@@ -1145,6 +1155,22 @@
       "tone": "neutral",
       "priority": "normal",
       "entities": [],
+      "stream": "projects"
+    },
+    {
+      "id": "ac1755ef",
+      "title": "Puravankara eyes INR 650 crore GDV from new luxury residential project in North Bengaluru - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVDZxTE9YTHVwejctWmxfMlB3Y3E2UUZGMWZESllqamN6RWRNOUJoYUVMaHlaMF9EUXJ1NHFaMF9DLTRYQWVJWnNhTWd3cVozb1BYSFlleE5CdjB6UkVPS1M0NVZZUDhWdWl0SXpvZ1R0OFlzbFNRZlhBc0xVSDJlQVhiVW5xTmM1M0luTDRRMjJXZkRTblBEcVBFVkRpTHp5TFdLUlE3czJqVU83VEc2b0JTWldFc3UtUnVhTUozRTc2cUhQdzhfR0lLNEtRZGR3bXdPX1A1czk?oc=5",
+      "description": "Puravankara eyes INR 650 crore GDV from new luxury residential project in North Bengaluru &nbsp;&nbsp; ANI News",
+      "source": "ANI News",
+      "publishedAt": "2026-12-05T03:16:37.000Z",
+      "city": "Bengaluru",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Puravankara Limited"
+      ],
       "stream": "projects"
     },
     {
@@ -3786,118 +3812,6 @@
       "priority": "normal",
       "entities": [],
       "stream": "funds"
-    },
-    {
-      "id": "ead778e2",
-      "title": "Sunrise Realty Q3 2026 slides: merger expands Southern U.S. platform By Investing.com - Investing.com India",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY2FWYlFVQlhnOFl0UFZQc1pPQjJyWXhOVEVCdHoydVlVcTZueFV5ZExXeUNGRkNwQkl5SFdZYk92dlNlNW9BWll5NEplNkVGMjB0Y2ZvVXFpa0JneTJxaExGUWNFNjFnUGFfZFptTGhlaWN0bFk2dFhNLXhhNE5rZGxkZHBnZ1ZvdGRaYzNBX1U4YWxIUDk2SE5HVDV2NEZfc2R1bDI3cWFhcENyelo5UUhnY00zQUppTFV2Y19VaWVZZjdk?oc=5",
-      "description": "Sunrise Realty Q3 2026 slides: merger expands Southern U.S. platform By Investing.com &nbsp;&nbsp; Investing.com India",
-      "source": "Investing.com India",
-      "publishedAt": "2026-11-11T16:09:49.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "fb938414",
-      "title": "Earnings call transcript: BTB Real Estate Q3 2026 results show mixed trends By Investing.com - Investing.com India",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTXZ3QVpkUFd3MmFmZ2dTSzRQOHF1U0I4VGxaenpwT1dtQV9MblF4UDROVERiUlEyQTF3RzNZUlJpQkJpNm53ZF9heldYQ3BpRElHLTl2YU02di0zbmRqUnh2LS1KSDBzYXFSZUdlWlJxczRoU0laUDJEZEx2REo4V0VzMlhZUEdJNmwtR1hRZEtGQm56WEJSVlZkRGNVWmNFdTZBbkI4dG52VTdrR2NBaTl3M2htOFRRdWNhOG9lM21sWktuclMwbnNjNWd1cGdM?oc=5",
-      "description": "Earnings call transcript: BTB Real Estate Q3 2026 results show mixed trends By Investing.com &nbsp;&nbsp; Investing.com India",
-      "source": "Investing.com India",
-      "publishedAt": "2026-11-11T14:54:11.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "20abe05c",
-      "title": "BMC, SRA Dispute Over Redevelopment Approvals on Non-Slum Plots in Mumbai - The Realty Today",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRDVRZ0haVUVjVVV5YmliWHByY0lmTkx1Z0VCdWpuQXQtN3Bnblo4WXV1dE03R0tiQ2MtVjlGY2EzakdZMF9LRmlJNWxkSWhJclhrZzJmanZvV1hnSHZaZGs3ZWEtRXQxa0JldkRPUm9XeU5ycm9hVC13Zm9SWHJ1Vlp1SVMxbldXdmp3dGwxZkZvc2RKeGEybm9mNmtLTXlOSXI1V2ZmMTJuTkpuZmc?oc=5",
-      "description": "BMC, SRA Dispute Over Redevelopment Approvals on Non-Slum Plots in Mumbai &nbsp;&nbsp; The Realty Today",
-      "source": "The Realty Today",
-      "publishedAt": "2026-11-11T12:03:02.000Z",
-      "city": "Mumbai",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "79bd0aff",
-      "title": "Bengaluru remains third-largest land market as developers turn to JDAs - Deccan Herald",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd0tUQ2duX1JTZGdVak12azM2WjQyYTBlbGx5T2ZhaDEwZkJrQnNfZmQ5dWJnRXUwSHRoQm8tZnFENENOWlotZkdjY05UZzZOTmlVUURubTNSOURoQTZ2anFnRWZaajJRaHQwQmdMTlBfMF90VC1hdG84eGZBaDdyWWN5UldENVJOU0EwbDRtSmpXSGZYRTczUVp4ZTJfd0hiNU1SRkNrcGNOeEF1b3AxRGxubnA3Nmc?oc=5",
-      "description": "Bengaluru remains third-largest land market as developers turn to JDAs &nbsp;&nbsp; Deccan Herald",
-      "source": "Deccan Herald",
-      "publishedAt": "2026-11-11T11:22:18.000Z",
-      "city": "Bengaluru",
-      "category": "Land & acquisitions",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "land"
-    },
-    {
-      "id": "33715640",
-      "title": "Bengaluru remains third-largest land market as developers turn to JDAs - Deccan Herald",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNX0ZGeHlNelBteEFSTHNXU3FNNVFhSnhtSEhNajdVTUJVeWVyZWx3LTZlTEtnRXdnM25JLUZyclZfMXpaVjhhZko4bmxlekVTNXVxMmxQY0t3eFJjMGtUZ2JBN3hQaWVLQjBxLTBXWlVYaFZGSUxNMWdLa2hqM2FFZURuSGpKZ2lxTnBlQjNIVTJoVlZqY19FSlF2a3RpWG1kdEdCWmtEM3FORjRYRTAzR2k5WkxqcWEzWjRxQlNBSHQxME5n?oc=5",
-      "description": "Bengaluru remains third-largest land market as developers turn to JDAs &nbsp;&nbsp; Deccan Herald",
-      "source": "Deccan Herald",
-      "publishedAt": "2026-11-11T11:22:18.000Z",
-      "city": "Bengaluru",
-      "category": "Land & acquisitions",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "land"
-    },
-    {
-      "id": "4f9c62d4",
-      "title": "India’s rich pivot to real estate after stock returns falter - The Business Times",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTFlrZFZINjNPeTRYcVNOeXpOSnNoNmlVQW5WUlo3ODQ4bUFaaVp0Yl9IV1Z3ZHc0MWdZVUc2WHphdG40ZDBOSXdHTGpEMnFrQU55eUlsOE5pQ0ktWm41MzFPRk9XRkFzSllVRVNxbFhrczFqZXBNVU5SX0k1c1YwYnJfR182WUdMU0t6TXNmWGM1M2tVek5nTmdCbXM?oc=5",
-      "description": "India’s rich pivot to real estate after stock returns falter &nbsp;&nbsp; The Business Times",
-      "source": "The Business Times",
-      "publishedAt": "2026-11-11T07:14:00.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "da59dfb7",
-      "title": "Sumitomo Mitsui Trust Bank invests in PE Indian real estate fund - FinanceAsia",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa0I4QVBtQUtJREVqUzlJZmZYWlhkejRWaUdJZ3Y5emJFak9KUjlTdEEzV19maDRyWXFfVmdjak9GajFMeWVRNnk4eEgwQ1Atc2tldHlWZ19vUzZFaFdadU9FMGxmYjJ0TWFEdVBpZWZCQndEaEgzVnFiemRrX1E4XzJCWE80cWdtU3JKRFltLTdqeHgyOFVpXzZ0QmRDZ21vQ01tZzU4VlI4YzQ?oc=5",
-      "description": "Sumitomo Mitsui Trust Bank invests in PE Indian real estate fund &nbsp;&nbsp; FinanceAsia",
-      "source": "FinanceAsia",
-      "publishedAt": "2026-11-11T02:56:17.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "1b5830a",
-      "title": "India’s rich pivot to real estate after stock returns falter - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWmprNHhKc0NkYUJfcE1mTUp4bjNHUVpLV3ltRnhVbTZtd0VpT0tiUDZWV3ZjX2hsUmtOeUp2Q1BUZnBVc2I5VFRUdnhYa21rb2UxLUlFTGgwSkhGdWlscUxMMkg4QktVcVRKZjFVbHBxSXZLR21fWjdyTEhFN1k2VlN4eE9ZNnZxeE12cXJncUdBX3NvVXFQdXhub1dvMmVrOEtjajcyV29GUEVMdTJpRUgyWFpUaVlFQS1GMDllTTJKOFNFcEZwR21pX3VfdGVsQWVGV2lkRlJDVkFsWWNDVC1yc3k4cVN10gHuAUFVX3lxTE81Sm5WbktpSnZsYi1KdkU0VGJ6LUNERmxKTjludG1fdE56dE54ZGpNbktWX0RSUm00a3k0SGg1dy1yaTZlNFpLVXRQdUs3SFQzRzNjU0I0ZVR1bjczcmlkVlh1T1lGMzhrcTY1NEZodnBiR0NfWm8wRFpsbFRiMDlLeVZxWWZweGNDWlIxRG9mZDkyZ3hHVHFBY1ozQ3ROa215ZncwcERIQmU1eXJ0UW5jNGc2NWlFUHQwQnloNUZBQU9rS2RzYmp5ZmI1TXF3RER0VzBEc1NpQklpV0owSVdPR1F4ckJlMFJSbTBlSVE?oc=5",
-      "description": "India’s rich pivot to real estate after stock returns falter &nbsp;&nbsp; The Economic Times",
-      "source": "The Economic Times",
-      "publishedAt": "2026-11-11T02:34:49.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
     }
   ]
 }
