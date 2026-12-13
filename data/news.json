@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-12T17:09:34.360Z",
+  "generatedAt": "2026-12-13T16:25:07.293Z",
   "timezone": "Asia/Kolkata",
   "provider": "Google News RSS public search feeds",
-  "itemCount": 235,
-  "todayCount": 7,
+  "itemCount": 236,
+  "todayCount": 6,
   "streamCount": 34,
   "successfulStreams": 34,
   "note": "Public web news discovery, not a complete record of all online or offline information. Tone and priority are keyword triage labels, not verified conclusions. Review original sources.",
@@ -11,7 +11,7 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 6
+      "items": 7
     },
     {
       "label": "undefined · undefined",
@@ -37,6 +37,101 @@
       "label": "undefined · undefined",
       "status": "ok",
       "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 4
     },
     {
       "label": "undefined · undefined",
@@ -66,37 +161,7 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
+      "items": 2
     },
     {
       "label": "undefined · undefined",
@@ -111,75 +176,40 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 5
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 3
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 3
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 15
+      "items": 19
     }
   ],
   "todayItems": [
+    {
+      "id": "e14e5172",
+      "title": "India's real estate in 2027: the changing economics of growth - PropNewsTime",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMnNOTFllUFk5aFVRekxkbFFhRnJOOHVCS3hIVk1DbjdNOTNpYzd0QjFQU3J1aktRcm9EQ1dsakhOQzRUVWFIVGVGUGtHVzd4X3RuZ2pPTjJhQkVLMDAxaWpVMVUzZEMwWlR0X2thV3h1emhHRDRLanNlV2xzWnlyQWI5WTRqMWlsT0x1QWdJR0tyd0Ywc3NQMmhKMnJiaXhPYXk5SkwtSjAySGIwUC1BM01R?oc=5",
+      "description": "India's real estate in 2027: the changing economics of growth &nbsp;&nbsp; PropNewsTime",
+      "source": "PropNewsTime",
+      "publishedAt": "2026-12-13T01:45:57.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "c3e3aecf",
+      "title": "Primer: Bajaj Housing Finance (BAJAJHFL IN) - Dec 2026 - Smartkarma",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWDdEdktJZDdtLVUzT3Q5bGhuYjdtaVo2YkhVd0ZaZ29PUWdDZkQ2MlNtRGhCeDVTejVwdFdmMkNqdDlGdy1wQlRkeFZlODhtTVB2OG1RT1pyN1pyektoMUs5M2ZSOWdHLWlWYzA4YkdoQmFhQVEtLS14QXhVem5sQWVvLV9BdmdMMDFPdVBpclYzMVJmQ0VUWjYyUnhJVVVXRXBEa3RKczZjMnNnMjhKZXBzbmNOcTg?oc=5",
+      "description": "Primer: Bajaj Housing Finance (BAJAJHFL IN) - Dec 2026 &nbsp;&nbsp; Smartkarma",
+      "source": "Smartkarma",
+      "publishedAt": "2026-12-12T17:33:57.000Z",
+      "city": "India",
+      "category": "Capital & lending",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Bajaj Housing Finance"
+      ],
+      "stream": "lenders"
+    },
     {
       "id": "12f50f29",
       "title": "4 New REIT Index Funds from Navi, HDFC, Motilal Oswal, and Edelweiss in 2026: Get Exposure to Embassy REIT, DLF, Phoenix Mills and More - Trade Brains",
@@ -195,6 +225,20 @@
         "DLF Limited",
         "Phoenix Mills"
       ],
+      "stream": "reit"
+    },
+    {
+      "id": "71e7623",
+      "title": "CapitaLand India Trust Presents India Portfolio at Axis Capital REIT Forum - TipRanks",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaXlFZjdjVS1pX200V2FWVlVSNFU1X1BtVTVPTDFUelN6NGhnZnp6UWZ4ZFZKQXNVaE80Z28tOXNMRDdUSDJvaUZISzJ6elpydHl5NjQzWTg2RHQ5S1FjS2I0QkEzRWhYUzdaSmFvS3Bjb2lIckRWRjRYNHZHWUd6bXp5N3FaOXZWLW5kLXZzTFNKOVRVamMyRDNZRzctSXRmUW9tamxxMElmbzFpT2F0OU9TaGE0TUxmZHdUalFLb0pXNGJM?oc=5",
+      "description": "CapitaLand India Trust Presents India Portfolio at Axis Capital REIT Forum &nbsp;&nbsp; TipRanks",
+      "source": "TipRanks",
+      "publishedAt": "2026-12-12T13:39:22.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
       "stream": "reit"
     },
     {
@@ -224,69 +268,39 @@
       "priority": "normal",
       "entities": [],
       "stream": "projects"
-    },
+    }
+  ],
+  "items": [
     {
-      "id": "1e27982e",
-      "title": "Digital Realty stock price target cut to $195 by Mizuho on AI narrative headwinds - Investing.com India",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLUtDN3MtZ1JKYzRINTB3YUVzaElRNUJfLU9lUldxSlgxaEgzS3RNOW5DaXZ5d0FfRHRsOTFMQnd6Ml9zMTZMb004cFpuSkJ0X3M4VXhiNnBMN3VnMVpxVDZpNEk5QUpIalBZdVZmU3dMS1VSaVhCX056NFBZNGJOUWxuZkFoVk5JekZJbGttM1g5bzB6UTA5VlBiOFpFMFNyTjZfdzRvdi1SNlAyX21mVjdZZ3dmVG1zQkZGQ0NvVXZQa28tb2V5a044TUYtMWVOdFBiTDZ1by0?oc=5",
-      "description": "Digital Realty stock price target cut to $195 by Mizuho on AI narrative headwinds &nbsp;&nbsp; Investing.com India",
-      "source": "Investing.com India",
-      "publishedAt": "2026-12-11T16:18:05.000Z",
+      "id": "e14e5172",
+      "title": "India's real estate in 2027: the changing economics of growth - PropNewsTime",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMnNOTFllUFk5aFVRekxkbFFhRnJOOHVCS3hIVk1DbjdNOTNpYzd0QjFQU3J1aktRcm9EQ1dsakhOQzRUVWFIVGVGUGtHVzd4X3RuZ2pPTjJhQkVLMDAxaWpVMVUzZEMwWlR0X2thV3h1emhHRDRLanNlV2xzWnlyQWI5WTRqMWlsT0x1QWdJR0tyd0Ywc3NQMmhKMnJiaXhPYXk5SkwtSjAySGIwUC1BM01R?oc=5",
+      "description": "India's real estate in 2027: the changing economics of growth &nbsp;&nbsp; PropNewsTime",
+      "source": "PropNewsTime",
+      "publishedAt": "2026-12-13T01:45:57.000Z",
       "city": "India",
       "category": "Market & policy",
-      "tone": "neutral",
+      "tone": "positive",
       "priority": "normal",
       "entities": [],
       "stream": "reit"
     },
     {
-      "id": "61ca56c4",
-      "title": "Puravankara launches Purva Parkhill, a resort-themed ultra-luxury residential project in Pali Hill, Mumbai, with a GDV of inr 2,700 crore - TheWire.in",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQUUVIQjJsaWNvUjlPY2RSYWtyYkJjUUFOVjNBNlpKTHZvSmhNU2RPSWE0Um1SczBlNEVnTVBIdFZNY25DMm1kUmV4ekJRa2sybi03aUlwUFNOdHVQaXRPWDlSalhrV0VzenBsSkVrX0FwbllkZlBBdC1fZzdCa3lzb1c0a0laUE5VMWl4S2tBSFoxLUNCVXdKZlRmQnlPakxuRFFIbzFUYUhsTGVRRlNDT2RsbDYyVFEybngyWkctcHBkTDB0SlBEQ3lERENwUTAyYWpvX3dZQWFVYUVvWVRjVW5lMHFSZU5MbjI1eWs4Z2xSZ0xHOEw5aF9JOXNlNGR4TVHSAYcCQVVfeXFMT2x2amZoUVM5VjcxNjFMT0pfNjZfcTVtT1lkWWNja2lwc0VGTEVUeVkzbjdPeVU2UUVITDN6Q1hVa3VjaGlhQk1xUlFqUjFjSVRIVTAtU21mb3B4TDZZRGNIVlI0bGJTQ0M0bFczd2tJZ0lSV0d5ZzgxT2tVQnR0N0JERW1LSmtBcERwSGJXX3ZSUDFieHBZOHZrWDVCQ0lEdVV6eVhPSzJrUEtNQzJaNVJDTWV0MW05UHVRaVZ2UjZ2MWNJemNzVDg4UkJRQmhfempHeFBMZWVpY0NwaU52aVRSSEdWVkQtZjhEYWlUbkJHWWNvS0pnaVcydGJDX0ZBQWljTVB4VEU?oc=5",
-      "description": "Puravankara launches Purva Parkhill, a resort-themed ultra-luxury residential project in Pali Hill, Mumbai, with a GDV of inr 2,700 crore &nbsp;&nbsp; TheWire.in",
-      "source": "TheWire.in",
-      "publishedAt": "2026-12-11T11:15:58.000Z",
-      "city": "Mumbai",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [
-        "Puravankara Limited"
-      ],
-      "stream": "projects"
-    },
-    {
-      "id": "16a199d1",
-      "title": "Casagrand Parque launched in Hyderabad - Construction Week India",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOckxIM2VjWUxaeEpSVkhMTXVYWmFBQ2ZfVGc2dHdTR2ZCWUhyZ25MWUpfVjd0Mi01akJHbUMwNnAzdXZ1a0laOW0zNUI0WG5TeHpTZ0kzeng4ci1mdktQZVRETmtaUmNmOFVfeUQ1VXYwXzVNbVBJbUE0TWh5MjRHVTR4NTBpM1RKSnowT0UySTBfbXpUSlgtag?oc=5",
-      "description": "Casagrand Parque launched in Hyderabad &nbsp;&nbsp; Construction Week India",
-      "source": "Construction Week India",
-      "publishedAt": "2026-12-11T05:03:26.000Z",
-      "city": "Hyderabad",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [
-        "Casagrand"
-      ],
-      "stream": "projects"
-    },
-    {
-      "id": "1e9e5c46",
-      "title": "Repo Rate Hike Puts India’s Housing Market to the Test - Realty Plus Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR2k0VE1RNnNOOHRna1BDTVpNRFdKUFhWWnprVDUwMnlFZjVTSTdTRURPdUFoY2piVWpJbmNGV3ZXbnFwRDA0YWJLbHQya3ZfdVlENGxjNTMyNGNEWmNna09jOVg0Sm51SjBscXRuSGczRjAxcVJIRDNCM1ZSNVhsNi10VkZvTzZEZEFxWmx1LWs1V05sWXJaN0NHOHVjNFlsaU5Pejk4UDM?oc=5",
-      "description": "Repo Rate Hike Puts India’s Housing Market to the Test &nbsp;&nbsp; Realty Plus Magazine",
-      "source": "Realty Plus Magazine",
-      "publishedAt": "2026-12-11T03:48:30.000Z",
+      "id": "c3e3aecf",
+      "title": "Primer: Bajaj Housing Finance (BAJAJHFL IN) - Dec 2026 - Smartkarma",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWDdEdktJZDdtLVUzT3Q5bGhuYjdtaVo2YkhVd0ZaZ29PUWdDZkQ2MlNtRGhCeDVTejVwdFdmMkNqdDlGdy1wQlRkeFZlODhtTVB2OG1RT1pyN1pyektoMUs5M2ZSOWdHLWlWYzA4YkdoQmFhQVEtLS14QXhVem5sQWVvLV9BdmdMMDFPdVBpclYzMVJmQ0VUWjYyUnhJVVVXRXBEa3RKczZjMnNnMjhKZXBzbmNOcTg?oc=5",
+      "description": "Primer: Bajaj Housing Finance (BAJAJHFL IN) - Dec 2026 &nbsp;&nbsp; Smartkarma",
+      "source": "Smartkarma",
+      "publishedAt": "2026-12-12T17:33:57.000Z",
       "city": "India",
       "category": "Capital & lending",
       "tone": "neutral",
       "priority": "normal",
-      "entities": [],
-      "stream": "funds"
-    }
-  ],
-  "items": [
+      "entities": [
+        "Bajaj Housing Finance"
+      ],
+      "stream": "lenders"
+    },
     {
       "id": "12f50f29",
       "title": "4 New REIT Index Funds from Navi, HDFC, Motilal Oswal, and Edelweiss in 2026: Get Exposure to Embassy REIT, DLF, Phoenix Mills and More - Trade Brains",
@@ -302,6 +316,20 @@
         "DLF Limited",
         "Phoenix Mills"
       ],
+      "stream": "reit"
+    },
+    {
+      "id": "71e7623",
+      "title": "CapitaLand India Trust Presents India Portfolio at Axis Capital REIT Forum - TipRanks",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaXlFZjdjVS1pX200V2FWVlVSNFU1X1BtVTVPTDFUelN6NGhnZnp6UWZ4ZFZKQXNVaE80Z28tOXNMRDdUSDJvaUZISzJ6elpydHl5NjQzWTg2RHQ5S1FjS2I0QkEzRWhYUzdaSmFvS3Bjb2lIckRWRjRYNHZHWUd6bXp5N3FaOXZWLW5kLXZzTFNKOVRVamMyRDNZRzctSXRmUW9tamxxMElmbzFpT2F0OU9TaGE0TUxmZHdUalFLb0pXNGJM?oc=5",
+      "description": "CapitaLand India Trust Presents India Portfolio at Axis Capital REIT Forum &nbsp;&nbsp; TipRanks",
+      "source": "TipRanks",
+      "publishedAt": "2026-12-12T13:39:22.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
       "stream": "reit"
     },
     {
@@ -347,6 +375,22 @@
         "Puravankara Limited"
       ],
       "stream": "projects"
+    },
+    {
+      "id": "b22225a6",
+      "title": "EMBASSY OFFICE PARKS REIT Share Price - Upstox",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iSm5XV0hQaE1jNWhaTDRabnliZzZCclZuQTNaRFBsT2pUd0FVY05vNnJHWlFXS09vV3R4VDEwNnRzcVQ0R3hyQlUwOHY1VG1JQlYtSkpvbm5qU0xDYV8wTU04eHBkTlVOOEZVSnluZUlTQQ?oc=5",
+      "description": "EMBASSY OFFICE PARKS REIT Share Price &nbsp;&nbsp; Upstox",
+      "source": "Upstox",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Embassy Developments"
+      ],
+      "stream": "reit"
     },
     {
       "id": "ccaadf13",
@@ -3695,48 +3739,6 @@
       "city": "Bengaluru",
       "category": "Projects & launches",
       "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "a34efcd2",
-      "title": "Choice Properties Q3 2026 slides: solid growth, strong occupancy By Investing.com - Investing.com India",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ255ZzhBWUh4NUtGeXFqNWRWU05NNS0xZTdkNWItM2VJSURqd09vM0x1cHdTa0o4UkxnSWgwTWdkNDZVeGlidTNsdGlxR1NBSld4YnFIcERKT1FLakZ1ZklYSW5HMWJobDNtNmtNNjQyYXpFZHgwYUh3NkJ1Y1EyWHZPUFI5UHA0UXd1c2VUOXdOemtuc3ozdkJYa2Q1c0xUVW9uNFlBVlFqTllhOEN6RFBtUWNpYXp3cS1SQmdmZWw?oc=5",
-      "description": "Choice Properties Q3 2026 slides: solid growth, strong occupancy By Investing.com &nbsp;&nbsp; Investing.com India",
-      "source": "Investing.com India",
-      "publishedAt": "2026-11-13T16:04:36.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "5c40141b",
-      "title": "Earnings call transcript: Choice Properties posts solid Q3 2026 growth By Investing.com - Investing.com India",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRTg0ZTBXbXdnTkJ3NVBYbDhZYVlrWVhCY0poX3h0R0hYMTdiLS1EX25VZ21zR01BNnNQTnNvZWszMnFELXJLYWlObjRINDRQdVE2RThteHRDZno4QndzWXRmb3VocGpXOEdOT0lZOW1EUmZIb3FRZHZYcGpmVFZ4OTl5U2kzb1pFR0lIVnBOQ1hLWHVhQWw3c3FGeFFfNC16eUxZRzdnUFQ1UjhMS0NndDdicEtXYjRnWlRWX2ZscDN1Vi1XVmpuTWln?oc=5",
-      "description": "Earnings call transcript: Choice Properties posts solid Q3 2026 growth By Investing.com &nbsp;&nbsp; Investing.com India",
-      "source": "Investing.com India",
-      "publishedAt": "2026-11-13T15:54:36.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "a03bffd8",
-      "title": "Tamil Nadu CM approves ₹1,401 crore housing project to build 6,157 tenements in Chennai - ET Realty",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMU5aVFJybElzRzJXbjNpYVFWcDlKZmk5ZmRFUkduSmZCYU0zbUZNQUtzUTNudU5FTjY5V2pMUVpjaDFyV01wdHlDM3hyQTlvRGdhQW1yUGxaS2VGbDJLbVdMQjJkOEtBQTFqYjJFT3pQdG5sQ19UYl85aUl2dVNyZDBtci1OVUZHMFdyNDNQMWVZNmMzMHdncDBhdXQtbC05VXpuVDY1bDhiV0laQllDSkt4TkJpUnZJRzhPZW0wQlJKM1AtdnVZTmt4ZlgwRU1NSlFOaVlwTUpSR2d0TzZxOXlXOURPWWJ6dDVCN2EyeHLSAfABQVVfeXFMTjFOWlRScmxJc0cyV24zaWFRVnA5SmZpOWZkRVJHbkpmQmFNM21GTUFLc1EzbnVORU42OVdqTFFaY2gxcldNcHR5QzN4ckE5b0RnYUFtclBsWktlRmwyS21XTEIyZDhLQUExamIyRU96UHRubENfVGJfOWlJdnVTcmQwbXItTlVGRzBXcjQzUDFlWTZjMzB3Z3AwYXV0LWwtOVV6blQ2NWw4YldJWkJZQ0pLeE5CaVJ2SUc4T2VtMEJSSjNQLXZ1WU5reGZYMEVNTUpRTmlZcE1KUkdndE82cTl5VzlET1lienQ1QjdhMnhy?oc=5",
-      "description": "Tamil Nadu CM approves ₹1,401 crore housing project to build 6,157 tenements in Chennai &nbsp;&nbsp; ET Realty",
-      "source": "ET Realty",
-      "publishedAt": "2026-11-13T03:24:17.000Z",
-      "city": "Chennai",
-      "category": "Projects & launches",
-      "tone": "positive",
       "priority": "normal",
       "entities": [],
       "stream": "projects"
