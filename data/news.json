@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-14T17:50:17.547Z",
+  "generatedAt": "2026-12-15T21:58:01.830Z",
   "timezone": "Asia/Kolkata",
   "provider": "Google News RSS public search feeds",
-  "itemCount": 245,
-  "todayCount": 8,
+  "itemCount": 258,
+  "todayCount": 17,
   "streamCount": 34,
   "successfulStreams": 34,
   "note": "Public web news discovery, not a complete record of all online or offline information. Tone and priority are keyword triage labels, not verified conclusions. Review original sources.",
@@ -11,7 +11,7 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 9
+      "items": 7
     },
     {
       "label": "undefined · undefined",
@@ -41,7 +41,7 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 2
+      "items": 1
     },
     {
       "label": "undefined · undefined",
@@ -71,7 +71,7 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 2
+      "items": 1
     },
     {
       "label": "undefined · undefined",
@@ -131,7 +131,7 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 6
+      "items": 7
     },
     {
       "label": "undefined · undefined",
@@ -156,11 +156,6 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
       "items": 2
     },
     {
@@ -176,10 +171,173 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 15
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 17
     }
   ],
   "todayItems": [
+    {
+      "id": "2e5a0128",
+      "title": "Mumbai Homes Above ₹5 Crore Record Strong Sales in H1 FY27 - The Realty Today",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNHJyNmZHaDFZeUw5VnFxZHlRakNmeEJvelludmgxd3hUc0NSb2JKbHZEcl9JUzNqTGZJTWFvazVMTlppU1VkNlRVck9YLWVZeUY5cmF2NGZSazRzS1pYLUVRMXg3NTNpbEtEQzM1Zjlud1RPRXFfRUphX2ZoQnlUNTZnLXFZVXJoTF9MSnhMblptN1JYWDJ1aVBfMURxOW1HSGN5MXZR?oc=5",
+      "description": "Mumbai Homes Above ₹5 Crore Record Strong Sales in H1 FY27 &nbsp;&nbsp; The Realty Today",
+      "source": "The Realty Today",
+      "publishedAt": "2026-12-15T18:20:06.000Z",
+      "city": "Mumbai",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "projects"
+    },
+    {
+      "id": "7f0cf776",
+      "title": "Embassy REIT Signs Hilton Deal for Waldorf Astoria Bengaluru - Kalkine India",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS1Q4TzBzemRXWEpTNkRNR05zeFVaekl4NnNkUDJWVlB3bWtxWWRiM3pUSzdUTDJYTFFNZ1B1STF5c1lGZmJwT3JRcXJaemlkVnhGVmZWNWFRUjdsSjFCU1N4dmU5QVhiNEM4ZENRZXJPMkhuS0dyUVlNX2VFNFJKVGNCMU5BNFlfQklSTGpLX1pUUEVhQTg0OFhmNTFxS0ZsUXFkYnhrSXY1NnFaRkxqdk1IQ1EyV2kt?oc=5",
+      "description": "Embassy REIT Signs Hilton Deal for Waldorf Astoria Bengaluru &nbsp;&nbsp; Kalkine India",
+      "source": "Kalkine India",
+      "publishedAt": "2026-12-15T12:24:00.000Z",
+      "city": "Bengaluru",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "948c88e9",
+      "title": "Maharashtra pays ₹2,135 crore advance for MTNL land in Borivali affordable housing project - ET Realty",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNLTBSQnAtT0ZqTzVIdEI0UExrN1Qxa2MwUk8wMjYweHdXMGtOSkQ0cXpRYWNOQ2RSWXhRN1lnaWdUWG04WlBUUFFFVGNxemtmUHFwWWJfOE1DcV9BbzJveE5wTVhjd2J1TVRYOUZuaDhpWjR0MTczTmtVMFk5aTY4aXpyRWRUUWVYRXo3bDBkakNaaTFQc09SRGNEUHdLdE9iWXZFVC1XLVFRUVdWM0JQb3VvVEw0dmFKUGgyRUhkNTdhQ1dSc0tyRUFCaUNyODFteXlod1A2ckh3WHVQcVdlVk9TOGo1d3ZCSUxCY2ltVkLSAfYBQVVfeXFMT0JtNDBORURTQjIxeTlsRXZxQ2Z0NXRJWkE2LXk2ZC1LbV9hdlN6LTJZMlVlbGJxVmdzc1ZuVmtyLWh4Q2JZZk1TbGRjOVRJUXpRcnVkdnZGcExSWWtDUW5UU0RWR2RTRmpzeUlXOWRnZXdSb3ktdVlnQUJRelpvMkhrMXdsQkJ6Wl9mVmd2aFdxZ3pPRTg3NUpCMjl2dkRiVlV3RlZ1emxOOWVyWnZtODMtZ3dMXzkwQXdieUlod0pPMi1Ca1NWQmowQnAzeHRwLXYyOUUwTUR1MHBWU0lyRjQybXctZDY5YUVidEUxaWtpM1F3X25R?oc=5",
+      "description": "Maharashtra pays ₹2,135 crore advance for MTNL land in Borivali affordable housing project &nbsp;&nbsp; ET Realty",
+      "source": "ET Realty",
+      "publishedAt": "2026-12-15T12:18:04.000Z",
+      "city": "Mumbai",
+      "category": "Land & acquisitions",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "land"
+    },
+    {
+      "id": "c3364b79",
+      "title": "Puravankara launches Purva Parkhill in Mumbai's Pali Hill, INR 2,700 crore luxury redevelopment project - PropNewsTime",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSG9qTVF5SjFyOEdwb1FQdENVdEdGTzdxZGZGZVJPc204UGJSSjJCb1UwLTVxcHRYNVNKX1d1QXYzMGpsX18yejZHMUpSbmF4QzFxSGEtSTJtZ0M4VkhMSmw5cVBlOEV0cDNpX0lJNV9GY1V3S01ZUXZjcGtQeGsxaGZkZzdfY00yVjlMWmQzakxERGgwRzc2Sm10QUY3YzhINEstMENFVGxveWVoSWJPVXNKMExSNGpES1RXcmRBOGFnbEUxakVuXzFXN056ZHpNbVdsODZpV0pBNXJMLU5zTF9BUXFSTE0tM3c?oc=5",
+      "description": "Puravankara launches Purva Parkhill in Mumbai's Pali Hill, INR 2,700 crore luxury redevelopment project &nbsp;&nbsp; PropNewsTime",
+      "source": "PropNewsTime",
+      "publishedAt": "2026-12-15T11:20:02.000Z",
+      "city": "Bengaluru",
+      "category": "Projects & launches",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [
+        "Puravankara Limited"
+      ],
+      "stream": "projects"
+    },
+    {
+      "id": "9c3d1515",
+      "title": "Ashar Group clocks ₹1,300 cr in bookings across Thane projects - Construction Week India",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV1NILVZUdzNfRW9uQXhEbWUzZ0wzamNPS0Fodi04dEk2UFptUWZycXZRTlVFZkcxWHFKbEs3OWhJSDhLaGo4c0RROWNOS20xdkVtbWVpanZMSjlYZURlcHlkRE14M0hMS2Q4VVdZWGtmcGNkOU5ZdG5jV0tJRnBzWjNXVWNIUmNiNzhZRHUwWVA0ejVVLVpMbExLZWFyWXh1LVgza3lSSG0wVEtOR0lEUHhBclpJWEJ0czROQUx3TFUwZw?oc=5",
+      "description": "Ashar Group clocks ₹1,300 cr in bookings across Thane projects &nbsp;&nbsp; Construction Week India",
+      "source": "Construction Week India",
+      "publishedAt": "2026-12-15T07:41:24.000Z",
+      "city": "Mumbai",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "projects"
+    },
+    {
+      "id": "6b46572d",
+      "title": "Ashar Group Records Rs 13 Billion in Bookings Across Thane Projects - Construction World",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTTQyRE9ON0ZVTVhkMzVLX3M3LU9qemY5NVRkQzFyMUc1cTBJdjZIcUFmUDAxalZHWEp4eG03Sm9TRzlITk1TaEFBM2d1ajJFMkNhV0hjUU9NUG5RUDJyMkNOSVZ6bWNPSHJPS2lhVlpMVkd3U3VEdEp1ZDJtVDFfS0JZZjQ1WG9ULUNlOXFVU0tnMEc5UUlmZHB1RzVwdEpjeUJYNDNickhFamZORnZkVDNXOUFoU3J2MXlwS1g2Rk1pcWo2b01OVDc2SmNoanFQcUFDUmh3ZTQ2VHF1NnItYV9fbw?oc=5",
+      "description": "Ashar Group Records Rs 13 Billion in Bookings Across Thane Projects &nbsp;&nbsp; Construction World",
+      "source": "Construction World",
+      "publishedAt": "2026-12-15T06:40:33.000Z",
+      "city": "Mumbai",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "projects"
+    },
+    {
+      "id": "572bfe18",
+      "title": "Embassy REIT Finalizes Hilton Deal for India's First Waldorf Astoria - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSUNBb2gtV2V6TkxMRFhUTFlmNjV2YlJSTVNVSndnM3h2N0hCZFpYcEpMZVVQdEZBUkdLcjBlTU80SjBlZWhCS3dnNmZVaXF5b1NXaTFodmlKZ1JkMHFSa2xmOS02THpwTlZ2STlXOVZOVEd4SWRyT1BLVWhyMXN2MU5rZGZ1a1BmYm5RakNDbV8wUU1mNUdiVTFBQ01YNUtRcmNlTjI3UUdvYTNGcjhfNWFHU2kySGpzbDBnc3JzcGx2QjRtVFE?oc=5",
+      "description": "Embassy REIT Finalizes Hilton Deal for India's First Waldorf Astoria &nbsp;&nbsp; scanx.trade",
+      "source": "scanx.trade",
+      "publishedAt": "2026-12-15T06:37:04.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "57148c5b",
+      "title": "Embassy REIT, Hilton to bring India's first Waldorf Astoria hotel to Bengaluru in 2027 | Real Estate News - Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaVRBN1pZSnhPLUFkaER5ck13Qm5JME91RnAxX255QVhFOUhnMnRNUUY0MF84UzZCRDlIMzFHWndVTElQWjUzTlNTeHFiaEN1NWR6d3NLX1ZzeW1NQzZ5d3haSkVhVjhtdU5iN1Zwc0FQdjRsT1ZhVDFKVDBiV0xNQzhXUndST3dwS3FaN2NNOVcwWWFoVEdRU1V3UHhRYmIxM1N5bGptaTVxT3pvbVFZTEJZcV9uRmpiSUZ6bmVTbGRIZ1hqblZUM24yOHFkS1NOMDRvZW05Z1hYdF9kb0Y1VlRn0gHnAUFVX3lxTE1pRTRsXzN3YWswZUlsZUlJNU9lV3VGTHYxc0dMX09wQzY4anVWN3JqT1pJcFpISGFTTGh3bHRyYmRHOXVkeGRrR1pEVEZqcV9jVFpoYVcwaEJZY1pjRzVranVablFKbktiMFNwS3B6dW0ta3VLUGYxS01HYk5VWHdHeElaZm45c2R1bG9SNWRjTUVmWkVJVVhMT0gwTkNvYVRsRmRJLXlBV2xqVmV4eDloNlRfcjVzZTluRlh6UjQtblRUb1cxNk5JN0dJV1pqNE9Fbjh4Zi1FRFpiVFloTUNWYnFsb1JHWQ?oc=5",
+      "description": "Embassy REIT, Hilton to bring India's first Waldorf Astoria hotel to Bengaluru in 2027 | Real Estate News &nbsp;&nbsp; Hindustan Times",
+      "source": "Hindustan Times",
+      "publishedAt": "2026-12-15T05:13:39.000Z",
+      "city": "Bengaluru",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "a00c0f0a",
+      "title": "Embassy REIT Partners With Hilton for India's First Waldorf Astoria Hotel; Units Trade Flat - HDFC Sky",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3OEQ2Rncxcm05Z3FEMDVoQWV2VzV5MDRTNlJBZ3NXelJkYUl1Z3hfSWVVZktjSlpaVXg4cHVRcHJvR2otVkRtNXhfUVcyWjJwblhRSFBacVk0Zmt0MXRwUmJfSkk4LTFJVGJvQ2dBZVNkR3N5LVNBWFZB?oc=5",
+      "description": "Embassy REIT Partners With Hilton for India's First Waldorf Astoria Hotel; Units Trade Flat &nbsp;&nbsp; HDFC Sky",
+      "source": "HDFC Sky",
+      "publishedAt": "2026-12-15T04:44:20.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "224a0e69",
+      "title": "SEBI REIT Regulations: Rules, Structure & 2026 Changes - HDFC Sky",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wd3pzWFczOTJjRzYyQmVzNmxfRTVla3FGMXdmUGx0R3ZFSFlZenpIQ29VT1B2emFVQ2htU2FxbzRzRHVOQThpSWRiRXlxTi1ZWUNZWVBUWFN3MkhFTVoxR1Vwb1FPWGRpcmFXdVFjVzNEMVV6VU5B?oc=5",
+      "description": "SEBI REIT Regulations: Rules, Structure & 2026 Changes &nbsp;&nbsp; HDFC Sky",
+      "source": "HDFC Sky",
+      "publishedAt": "2026-12-15T04:32:44.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "f6e1792f",
+      "title": "Embassy Office Parks REIT Signs Hilton Waldorf Astoria Agreement - Multibagg AI",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa0dJdFBsM0llZXVlMDhyM2cxelVFaFJLLWMwak1DdEp5ZXUxUHJtNXluTDB0UHZHbVg2bXByNVZzN1ZxX3BYV1JrMEt1VTdtSEQ3VWpBWEZYd0oxLUplMHpmd0hnYXlyV2JsOHI5OHR1WVc5djRPOERIRGNESDRsTEhRVm1BNmdhWHkwVWZ3?oc=5",
+      "description": "Embassy Office Parks REIT Signs Hilton Waldorf Astoria Agreement &nbsp;&nbsp; Multibagg AI",
+      "source": "Multibagg AI",
+      "publishedAt": "2026-12-15T03:48:27.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Embassy Developments"
+      ],
+      "stream": "reit"
+    },
     {
       "id": "989afa77",
       "title": "REIT Stocks in India 2026 - HDFC Sky",
@@ -195,18 +353,18 @@
       "stream": "reit"
     },
     {
-      "id": "945ec6e0",
-      "title": "Location, Lifestyle and Developer Credibility Drive Mumbai’s INR 30 Crore+ Housing Preferences: CRE Matrix Report - The Tribune",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdTZuVGdGNjN4Q01wYUVZQU16c05MdEY0bVRBY1BZOU5LeDhuSlpCNkYwRDVUdjJYQ2Fpd2NRLVVjSDZaOV95NFNTN281anN3bG92Q0dWVGJKS1REY29aQVNDc2ZIQ1duYllraVktVUk3eWNDa3huNHU5eWc1V3p5Nkg2c0pqd3JDMDZUT0ZIQjRFWVdtbzVEWUliYTVNcThPcTNrVHlBV3pySjYxVHpSNHlzQ3VSdjJSeENZTHhHNTQxUDk0SGtSQXd1dEVQWHJXSkphSWhScTl0dUlnZVNCSExzcjB4YTZaX1ZSU9IB7AFBVV95cUxOdTZuVGdGNjN4Q01wYUVZQU16c05MdEY0bVRBY1BZOU5LeDhuSlpCNkYwRDVUdjJYQ2Fpd2NRLVVjSDZaOV95NFNTN281anN3bG92Q0dWVGJKS1REY29aQVNDc2ZIQ1duYllraVktVUk3eWNDa3huNHU5eWc1V3p5Nkg2c0pqd3JDMDZUT0ZIQjRFWVdtbzVEWUliYTVNcThPcTNrVHlBV3pySjYxVHpSNHlzQ3VSdjJSeENZTHhHNTQxUDk0SGtSQXd1dEVQWHJXSkphSWhScTl0dUlnZVNCSExzcjB4YTZaX1ZSUw?oc=5",
-      "description": "Location, Lifestyle and Developer Credibility Drive Mumbai’s INR 30 Crore+ Housing Preferences: CRE Matrix Report &nbsp;&nbsp; The Tribune",
-      "source": "The Tribune",
-      "publishedAt": "2026-12-14T08:47:37.000Z",
+      "id": "c4f1a16d",
+      "title": "MHADA unveils master plan for 3,410-home Abhyudaya Nagar redevelopment in Mumbai - The Realty Today",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbTVyVXFrT1g0NV9vREFldWpZenNpb01JU0M4a2JVSENLdGFuQmdXMjlrbWpRVlpGR3RadEZyS05CVUU3UFNZY04ycUJRZndEaDBYLUVnelVrRk5XMkQ2Y3N2bHEwOHVlRjUzSFIxZGh4RElHU2VaZDZDWkNtdmVucW5oaHJnQ2tENVBmZ0ZlWEVuOUpWZk9XdktMNUpHM2M2TWVGQUtwZXRhemZKaHlBWWYxOTlyTkJfUkdkUk1yOU4?oc=5",
+      "description": "MHADA unveils master plan for 3,410-home Abhyudaya Nagar redevelopment in Mumbai &nbsp;&nbsp; The Realty Today",
+      "source": "The Realty Today",
+      "publishedAt": "2026-12-14T13:10:49.000Z",
       "city": "Mumbai",
-      "category": "Projects & launches",
+      "category": "Approvals & regulation",
       "tone": "neutral",
       "priority": "normal",
       "entities": [],
-      "stream": "projects"
+      "stream": "policy"
     },
     {
       "id": "d769000b",
@@ -251,54 +409,194 @@
       "stream": "land"
     },
     {
-      "id": "10e7d5b2",
-      "title": "How Bajaj Housing Finance Became an IPO Sensation - HDFC Sky",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcUhZM3NHRzllVlhtR0dRQm0yUmVpbXpJVk5DV1NzRE9ZSTF2bVFaNUdYejEyY1lZZG1QajFTZnNYUTk4dkxQOUtUTVgxSXBXUWFPSHFSSERFWU51YjBhak5QWHVldzRoM3RnMy1lZDdDb1NaZ0ZYTUtlTzB5VDU1akd6OV9Ic1NBSjRrb0RhZUNCNEhUSUdMODR4ZmZ1UQ?oc=5",
-      "description": "How Bajaj Housing Finance Became an IPO Sensation &nbsp;&nbsp; HDFC Sky",
-      "source": "HDFC Sky",
-      "publishedAt": "2026-12-13T05:56:27.000Z",
-      "city": "India",
-      "category": "Capital & lending",
+      "id": "ab338436",
+      "title": "MHADA to redevelop 3,410 tenements in Mumbai's Abhyudaya Nagar - ET Realty",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdlIzaFR1dVM1WHBSNGxYd3FyWlFWQm5Tbk16WnJ0Y21WMUdNLXh1ak90Tjl6RkltVVhwcmZIU2p4dXVOUWkzbmVJcHNYYmVDM1JORWRwemdNUFVLc1RKcHBBSFAyQ0l6ZVpQQjJsY3JtX1lQRnNaN3BBUDJka0lqRlNRd2RLLUJIMTNxRl9ENkxCZWdldEdEWnVpblZINGIzcHFfZ2NFWkVSUGpobEJTeW1OSy02M082TlRGSW1URlp5a2tFM2ZYeHZza9IB0AFBVV95cUxOM0pnTVBsY1dLWEhWLXlueUFJbEVQdkd5dXZuRjl2WERNQmpHOS1VXzBZUjYzeHpQZU1HcjZoTXVyZFE0cFZDVGF1RUVUUUVPV0puTUpGanEtWDZDTDE2SGU3NkZkc1BIemd2TExEZnRUZmRNY293cDY1ZWh1d1A3cFh3LW9ZMUpLSWl5Y2N4cHA2Rnp4bWt0OEQ3cmQxMkxYdk9TNXF1ZnhVZFRvWHJiYzNXRS0tX1ktd0owTElBSVZORVZYOEVERWo2TXFYZklQ?oc=5",
+      "description": "MHADA to redevelop 3,410 tenements in Mumbai's Abhyudaya Nagar &nbsp;&nbsp; ET Realty",
+      "source": "ET Realty",
+      "publishedAt": "2026-12-14T05:05:22.000Z",
+      "city": "Mumbai",
+      "category": "Approvals & regulation",
       "tone": "neutral",
-      "priority": "normal",
-      "entities": [
-        "Bajaj Housing Finance"
-      ],
-      "stream": "lenders"
-    },
-    {
-      "id": "413d018d",
-      "title": "Embassy Developments plans 18-acre premium housing project in Bengaluru - PropNewsTime",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZEQ1UUFLa3NyTjBVanFUXzFqdmc0bzFaT09uODliekNqQUJjUnk4bFJxbHY1bERhYmw4M2JSTVB4UlVlTVliUjlTVi1JSFppY1VWVFNmM19Eb1ZvSjhnRVVQaHphR3M1eUVvcjZRRG9hMVUwM2x4bW54N2d1R1p3dGwtTl9ydU43MEFFMmVhcnhFZW9MU2JXVVk2b2diQU83WjIzT2RudkZNT2dDRjhoYzFtR1UtYWxYNE5lYkVFZ18?oc=5",
-      "description": "Embassy Developments plans 18-acre premium housing project in Bengaluru &nbsp;&nbsp; PropNewsTime",
-      "source": "PropNewsTime",
-      "publishedAt": "2026-12-13T05:47:32.000Z",
-      "city": "Bengaluru",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [
-        "Embassy Developments"
-      ],
-      "stream": "projects"
-    },
-    {
-      "id": "e14e5172",
-      "title": "India's real estate in 2027: the changing economics of growth - PropNewsTime",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMnNOTFllUFk5aFVRekxkbFFhRnJOOHVCS3hIVk1DbjdNOTNpYzd0QjFQU3J1aktRcm9EQ1dsakhOQzRUVWFIVGVGUGtHVzd4X3RuZ2pPTjJhQkVLMDAxaWpVMVUzZEMwWlR0X2thV3h1emhHRDRLanNlV2xzWnlyQWI5WTRqMWlsT0x1QWdJR0tyd0Ywc3NQMmhKMnJiaXhPYXk5SkwtSjAySGIwUC1BM01R?oc=5",
-      "description": "India's real estate in 2027: the changing economics of growth &nbsp;&nbsp; PropNewsTime",
-      "source": "PropNewsTime",
-      "publishedAt": "2026-12-13T01:45:57.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "positive",
       "priority": "normal",
       "entities": [],
-      "stream": "reit"
+      "stream": "policy"
     }
   ],
   "items": [
     {
+      "id": "2e5a0128",
+      "title": "Mumbai Homes Above ₹5 Crore Record Strong Sales in H1 FY27 - The Realty Today",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNHJyNmZHaDFZeUw5VnFxZHlRakNmeEJvelludmgxd3hUc0NSb2JKbHZEcl9JUzNqTGZJTWFvazVMTlppU1VkNlRVck9YLWVZeUY5cmF2NGZSazRzS1pYLUVRMXg3NTNpbEtEQzM1Zjlud1RPRXFfRUphX2ZoQnlUNTZnLXFZVXJoTF9MSnhMblptN1JYWDJ1aVBfMURxOW1HSGN5MXZR?oc=5",
+      "description": "Mumbai Homes Above ₹5 Crore Record Strong Sales in H1 FY27 &nbsp;&nbsp; The Realty Today",
+      "source": "The Realty Today",
+      "publishedAt": "2026-12-15T18:20:06.000Z",
+      "city": "Mumbai",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "projects"
+    },
+    {
+      "id": "7f0cf776",
+      "title": "Embassy REIT Signs Hilton Deal for Waldorf Astoria Bengaluru - Kalkine India",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS1Q4TzBzemRXWEpTNkRNR05zeFVaekl4NnNkUDJWVlB3bWtxWWRiM3pUSzdUTDJYTFFNZ1B1STF5c1lGZmJwT3JRcXJaemlkVnhGVmZWNWFRUjdsSjFCU1N4dmU5QVhiNEM4ZENRZXJPMkhuS0dyUVlNX2VFNFJKVGNCMU5BNFlfQklSTGpLX1pUUEVhQTg0OFhmNTFxS0ZsUXFkYnhrSXY1NnFaRkxqdk1IQ1EyV2kt?oc=5",
+      "description": "Embassy REIT Signs Hilton Deal for Waldorf Astoria Bengaluru &nbsp;&nbsp; Kalkine India",
+      "source": "Kalkine India",
+      "publishedAt": "2026-12-15T12:24:00.000Z",
+      "city": "Bengaluru",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "948c88e9",
+      "title": "Maharashtra pays ₹2,135 crore advance for MTNL land in Borivali affordable housing project - ET Realty",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNLTBSQnAtT0ZqTzVIdEI0UExrN1Qxa2MwUk8wMjYweHdXMGtOSkQ0cXpRYWNOQ2RSWXhRN1lnaWdUWG04WlBUUFFFVGNxemtmUHFwWWJfOE1DcV9BbzJveE5wTVhjd2J1TVRYOUZuaDhpWjR0MTczTmtVMFk5aTY4aXpyRWRUUWVYRXo3bDBkakNaaTFQc09SRGNEUHdLdE9iWXZFVC1XLVFRUVdWM0JQb3VvVEw0dmFKUGgyRUhkNTdhQ1dSc0tyRUFCaUNyODFteXlod1A2ckh3WHVQcVdlVk9TOGo1d3ZCSUxCY2ltVkLSAfYBQVVfeXFMT0JtNDBORURTQjIxeTlsRXZxQ2Z0NXRJWkE2LXk2ZC1LbV9hdlN6LTJZMlVlbGJxVmdzc1ZuVmtyLWh4Q2JZZk1TbGRjOVRJUXpRcnVkdnZGcExSWWtDUW5UU0RWR2RTRmpzeUlXOWRnZXdSb3ktdVlnQUJRelpvMkhrMXdsQkJ6Wl9mVmd2aFdxZ3pPRTg3NUpCMjl2dkRiVlV3RlZ1emxOOWVyWnZtODMtZ3dMXzkwQXdieUlod0pPMi1Ca1NWQmowQnAzeHRwLXYyOUUwTUR1MHBWU0lyRjQybXctZDY5YUVidEUxaWtpM1F3X25R?oc=5",
+      "description": "Maharashtra pays ₹2,135 crore advance for MTNL land in Borivali affordable housing project &nbsp;&nbsp; ET Realty",
+      "source": "ET Realty",
+      "publishedAt": "2026-12-15T12:18:04.000Z",
+      "city": "Mumbai",
+      "category": "Land & acquisitions",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "land"
+    },
+    {
+      "id": "c3364b79",
+      "title": "Puravankara launches Purva Parkhill in Mumbai's Pali Hill, INR 2,700 crore luxury redevelopment project - PropNewsTime",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSG9qTVF5SjFyOEdwb1FQdENVdEdGTzdxZGZGZVJPc204UGJSSjJCb1UwLTVxcHRYNVNKX1d1QXYzMGpsX18yejZHMUpSbmF4QzFxSGEtSTJtZ0M4VkhMSmw5cVBlOEV0cDNpX0lJNV9GY1V3S01ZUXZjcGtQeGsxaGZkZzdfY00yVjlMWmQzakxERGgwRzc2Sm10QUY3YzhINEstMENFVGxveWVoSWJPVXNKMExSNGpES1RXcmRBOGFnbEUxakVuXzFXN056ZHpNbVdsODZpV0pBNXJMLU5zTF9BUXFSTE0tM3c?oc=5",
+      "description": "Puravankara launches Purva Parkhill in Mumbai's Pali Hill, INR 2,700 crore luxury redevelopment project &nbsp;&nbsp; PropNewsTime",
+      "source": "PropNewsTime",
+      "publishedAt": "2026-12-15T11:20:02.000Z",
+      "city": "Bengaluru",
+      "category": "Projects & launches",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [
+        "Puravankara Limited"
+      ],
+      "stream": "projects"
+    },
+    {
+      "id": "9c3d1515",
+      "title": "Ashar Group clocks ₹1,300 cr in bookings across Thane projects - Construction Week India",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV1NILVZUdzNfRW9uQXhEbWUzZ0wzamNPS0Fodi04dEk2UFptUWZycXZRTlVFZkcxWHFKbEs3OWhJSDhLaGo4c0RROWNOS20xdkVtbWVpanZMSjlYZURlcHlkRE14M0hMS2Q4VVdZWGtmcGNkOU5ZdG5jV0tJRnBzWjNXVWNIUmNiNzhZRHUwWVA0ejVVLVpMbExLZWFyWXh1LVgza3lSSG0wVEtOR0lEUHhBclpJWEJ0czROQUx3TFUwZw?oc=5",
+      "description": "Ashar Group clocks ₹1,300 cr in bookings across Thane projects &nbsp;&nbsp; Construction Week India",
+      "source": "Construction Week India",
+      "publishedAt": "2026-12-15T07:41:24.000Z",
+      "city": "Mumbai",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "projects"
+    },
+    {
+      "id": "6b46572d",
+      "title": "Ashar Group Records Rs 13 Billion in Bookings Across Thane Projects - Construction World",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTTQyRE9ON0ZVTVhkMzVLX3M3LU9qemY5NVRkQzFyMUc1cTBJdjZIcUFmUDAxalZHWEp4eG03Sm9TRzlITk1TaEFBM2d1ajJFMkNhV0hjUU9NUG5RUDJyMkNOSVZ6bWNPSHJPS2lhVlpMVkd3U3VEdEp1ZDJtVDFfS0JZZjQ1WG9ULUNlOXFVU0tnMEc5UUlmZHB1RzVwdEpjeUJYNDNickhFamZORnZkVDNXOUFoU3J2MXlwS1g2Rk1pcWo2b01OVDc2SmNoanFQcUFDUmh3ZTQ2VHF1NnItYV9fbw?oc=5",
+      "description": "Ashar Group Records Rs 13 Billion in Bookings Across Thane Projects &nbsp;&nbsp; Construction World",
+      "source": "Construction World",
+      "publishedAt": "2026-12-15T06:40:33.000Z",
+      "city": "Mumbai",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "projects"
+    },
+    {
+      "id": "572bfe18",
+      "title": "Embassy REIT Finalizes Hilton Deal for India's First Waldorf Astoria - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSUNBb2gtV2V6TkxMRFhUTFlmNjV2YlJSTVNVSndnM3h2N0hCZFpYcEpMZVVQdEZBUkdLcjBlTU80SjBlZWhCS3dnNmZVaXF5b1NXaTFodmlKZ1JkMHFSa2xmOS02THpwTlZ2STlXOVZOVEd4SWRyT1BLVWhyMXN2MU5rZGZ1a1BmYm5RakNDbV8wUU1mNUdiVTFBQ01YNUtRcmNlTjI3UUdvYTNGcjhfNWFHU2kySGpzbDBnc3JzcGx2QjRtVFE?oc=5",
+      "description": "Embassy REIT Finalizes Hilton Deal for India's First Waldorf Astoria &nbsp;&nbsp; scanx.trade",
+      "source": "scanx.trade",
+      "publishedAt": "2026-12-15T06:37:04.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "57148c5b",
+      "title": "Embassy REIT, Hilton to bring India's first Waldorf Astoria hotel to Bengaluru in 2027 | Real Estate News - Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaVRBN1pZSnhPLUFkaER5ck13Qm5JME91RnAxX255QVhFOUhnMnRNUUY0MF84UzZCRDlIMzFHWndVTElQWjUzTlNTeHFiaEN1NWR6d3NLX1ZzeW1NQzZ5d3haSkVhVjhtdU5iN1Zwc0FQdjRsT1ZhVDFKVDBiV0xNQzhXUndST3dwS3FaN2NNOVcwWWFoVEdRU1V3UHhRYmIxM1N5bGptaTVxT3pvbVFZTEJZcV9uRmpiSUZ6bmVTbGRIZ1hqblZUM24yOHFkS1NOMDRvZW05Z1hYdF9kb0Y1VlRn0gHnAUFVX3lxTE1pRTRsXzN3YWswZUlsZUlJNU9lV3VGTHYxc0dMX09wQzY4anVWN3JqT1pJcFpISGFTTGh3bHRyYmRHOXVkeGRrR1pEVEZqcV9jVFpoYVcwaEJZY1pjRzVranVablFKbktiMFNwS3B6dW0ta3VLUGYxS01HYk5VWHdHeElaZm45c2R1bG9SNWRjTUVmWkVJVVhMT0gwTkNvYVRsRmRJLXlBV2xqVmV4eDloNlRfcjVzZTluRlh6UjQtblRUb1cxNk5JN0dJV1pqNE9Fbjh4Zi1FRFpiVFloTUNWYnFsb1JHWQ?oc=5",
+      "description": "Embassy REIT, Hilton to bring India's first Waldorf Astoria hotel to Bengaluru in 2027 | Real Estate News &nbsp;&nbsp; Hindustan Times",
+      "source": "Hindustan Times",
+      "publishedAt": "2026-12-15T05:13:39.000Z",
+      "city": "Bengaluru",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "a00c0f0a",
+      "title": "Embassy REIT Partners With Hilton for India's First Waldorf Astoria Hotel; Units Trade Flat - HDFC Sky",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3OEQ2Rncxcm05Z3FEMDVoQWV2VzV5MDRTNlJBZ3NXelJkYUl1Z3hfSWVVZktjSlpaVXg4cHVRcHJvR2otVkRtNXhfUVcyWjJwblhRSFBacVk0Zmt0MXRwUmJfSkk4LTFJVGJvQ2dBZVNkR3N5LVNBWFZB?oc=5",
+      "description": "Embassy REIT Partners With Hilton for India's First Waldorf Astoria Hotel; Units Trade Flat &nbsp;&nbsp; HDFC Sky",
+      "source": "HDFC Sky",
+      "publishedAt": "2026-12-15T04:44:20.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "224a0e69",
+      "title": "SEBI REIT Regulations: Rules, Structure & 2026 Changes - HDFC Sky",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wd3pzWFczOTJjRzYyQmVzNmxfRTVla3FGMXdmUGx0R3ZFSFlZenpIQ29VT1B2emFVQ2htU2FxbzRzRHVOQThpSWRiRXlxTi1ZWUNZWVBUWFN3MkhFTVoxR1Vwb1FPWGRpcmFXdVFjVzNEMVV6VU5B?oc=5",
+      "description": "SEBI REIT Regulations: Rules, Structure & 2026 Changes &nbsp;&nbsp; HDFC Sky",
+      "source": "HDFC Sky",
+      "publishedAt": "2026-12-15T04:32:44.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "f6e1792f",
+      "title": "Embassy Office Parks REIT Signs Hilton Waldorf Astoria Agreement - Multibagg AI",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa0dJdFBsM0llZXVlMDhyM2cxelVFaFJLLWMwak1DdEp5ZXUxUHJtNXluTDB0UHZHbVg2bXByNVZzN1ZxX3BYV1JrMEt1VTdtSEQ3VWpBWEZYd0oxLUplMHpmd0hnYXlyV2JsOHI5OHR1WVc5djRPOERIRGNESDRsTEhRVm1BNmdhWHkwVWZ3?oc=5",
+      "description": "Embassy Office Parks REIT Signs Hilton Waldorf Astoria Agreement &nbsp;&nbsp; Multibagg AI",
+      "source": "Multibagg AI",
+      "publishedAt": "2026-12-15T03:48:27.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Embassy Developments"
+      ],
+      "stream": "reit"
+    },
+    {
+      "id": "c4f1a16d",
+      "title": "MHADA unveils master plan for 3,410-home Abhyudaya Nagar redevelopment in Mumbai - The Realty Today",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbTVyVXFrT1g0NV9vREFldWpZenNpb01JU0M4a2JVSENLdGFuQmdXMjlrbWpRVlpGR3RadEZyS05CVUU3UFNZY04ycUJRZndEaDBYLUVnelVrRk5XMkQ2Y3N2bHEwOHVlRjUzSFIxZGh4RElHU2VaZDZDWkNtdmVucW5oaHJnQ2tENVBmZ0ZlWEVuOUpWZk9XdktMNUpHM2M2TWVGQUtwZXRhemZKaHlBWWYxOTlyTkJfUkdkUk1yOU4?oc=5",
+      "description": "MHADA unveils master plan for 3,410-home Abhyudaya Nagar redevelopment in Mumbai &nbsp;&nbsp; The Realty Today",
+      "source": "The Realty Today",
+      "publishedAt": "2026-12-14T13:10:49.000Z",
+      "city": "Mumbai",
+      "category": "Approvals & regulation",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "policy"
+    },
+    {
       "id": "945ec6e0",
       "title": "Location, Lifestyle and Developer Credibility Drive Mumbai’s INR 30 Crore+ Housing Preferences: CRE Matrix Report - The Tribune",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdTZuVGdGNjN4Q01wYUVZQU16c05MdEY0bVRBY1BZOU5LeDhuSlpCNkYwRDVUdjJYQ2Fpd2NRLVVjSDZaOV95NFNTN281anN3bG92Q0dWVGJKS1REY29aQVNDc2ZIQ1duYllraVktVUk3eWNDa3huNHU5eWc1V3p5Nkg2c0pqd3JDMDZUT0ZIQjRFWVdtbzVEWUliYTVNcThPcTNrVHlBV3pySjYxVHpSNHlzQ3VSdjJSeENZTHhHNTQxUDk0SGtSQXd1dEVQWHJXSkphSWhScTl0dUlnZVNCSExzcjB4YTZaX1ZSU9IB7AFBVV95cUxOdTZuVGdGNjN4Q01wYUVZQU16c05MdEY0bVRBY1BZOU5LeDhuSlpCNkYwRDVUdjJYQ2Fpd2NRLVVjSDZaOV95NFNTN281anN3bG92Q0dWVGJKS1REY29aQVNDc2ZIQ1duYllraVktVUk3eWNDa3huNHU5eWc1V3p5Nkg2c0pqd3JDMDZUT0ZIQjRFWVdtbzVEWUliYTVNcThPcTNrVHlBV3pySjYxVHpSNHlzQ3VSdjJSeENZTHhHNTQxUDk0SGtSQXd1dEVQWHJXSkphSWhScTl0dUlnZVNCSExzcjB4YTZaX1ZSUw?oc=5",
@@ -355,6 +653,20 @@
       "stream": "land"
     },
     {
+      "id": "ab338436",
+      "title": "MHADA to redevelop 3,410 tenements in Mumbai's Abhyudaya Nagar - ET Realty",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdlIzaFR1dVM1WHBSNGxYd3FyWlFWQm5Tbk16WnJ0Y21WMUdNLXh1ak90Tjl6RkltVVhwcmZIU2p4dXVOUWkzbmVJcHNYYmVDM1JORWRwemdNUFVLc1RKcHBBSFAyQ0l6ZVpQQjJsY3JtX1lQRnNaN3BBUDJka0lqRlNRd2RLLUJIMTNxRl9ENkxCZWdldEdEWnVpblZINGIzcHFfZ2NFWkVSUGpobEJTeW1OSy02M082TlRGSW1URlp5a2tFM2ZYeHZza9IB0AFBVV95cUxOM0pnTVBsY1dLWEhWLXlueUFJbEVQdkd5dXZuRjl2WERNQmpHOS1VXzBZUjYzeHpQZU1HcjZoTXVyZFE0cFZDVGF1RUVUUUVPV0puTUpGanEtWDZDTDE2SGU3NkZkc1BIemd2TExEZnRUZmRNY293cDY1ZWh1d1A3cFh3LW9ZMUpLSWl5Y2N4cHA2Rnp4bWt0OEQ3cmQxMkxYdk9TNXF1ZnhVZFRvWHJiYzNXRS0tX1ktd0owTElBSVZORVZYOEVERWo2TXFYZklQ?oc=5",
+      "description": "MHADA to redevelop 3,410 tenements in Mumbai's Abhyudaya Nagar &nbsp;&nbsp; ET Realty",
+      "source": "ET Realty",
+      "publishedAt": "2026-12-14T05:05:22.000Z",
+      "city": "Mumbai",
+      "category": "Approvals & regulation",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "policy"
+    },
+    {
       "id": "10e7d5b2",
       "title": "How Bajaj Housing Finance Became an IPO Sensation - HDFC Sky",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcUhZM3NHRzllVlhtR0dRQm0yUmVpbXpJVk5DV1NzRE9ZSTF2bVFaNUdYejEyY1lZZG1QajFTZnNYUTk4dkxQOUtUTVgxSXBXUWFPSHFSSERFWU51YjBhak5QWHVldzRoM3RnMy1lZDdDb1NaZ0ZYTUtlTzB5VDU1akd6OV9Ic1NBSjRrb0RhZUNCNEhUSUdMODR4ZmZ1UQ?oc=5",
@@ -399,6 +711,20 @@
       "priority": "normal",
       "entities": [],
       "stream": "reit"
+    },
+    {
+      "id": "b2d13074",
+      "title": "German bank commits €200M loan for metro project, World Bank talks on - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQc0RFQXRGQWN0eHFUb2FTUXVNLWpZS2F3M01nRnRXdWdYb19kZlI0R3p1S3RVMGRTV2I5NGpQM2lncW9ENWtRclVPd05tUVE5cVFkRmRGdnNhSUZURHdzLWFjQkYtR1VjRVVhT2N2X1pjV0ZqbjFJMUNtZGNDTkZ4cndMWmU4cDVtV3FlTEI0Z2ZjRFZZWmxHTE1BMC1ja2pFNHRHWmVsWUhRaV9ZcV9WUXBObmpkWkJuSFVDRUg1WmxUdjc2aERQblF6U0VuQ1gxQXZSNS1rZTAzQdIB3wFBVV95cUxNcWZqNXBXMXZrcnliX2tiSllBZ0gwSWdfS3NCM2FjTHlaTGEyalp6ZVZ5X1h2SzU0b0dGcWMyVFFjSjRQN2xQY1pWVFg3SGc1cFJ5NEZBLU9BN2NQd1plOEotbzdEa3A2azZIY21PenlodzlIMWpoSm94c1NLT2UyX3JWYklBQjNBN0FhdVZIaWNqRTVrR0l1cTdVUzkyVHl5ZXp0Y2tyU3pjTi0yTmlWSXZGVzVIT2p2cHhiR1hYckpCWHp3UjQ5cFVwUWJQSFhLaGdtcXVEOXREZkE3VHlN?oc=5",
+      "description": "German bank commits €200M loan for metro project, World Bank talks on &nbsp;&nbsp; The Times of India",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-13T00:28:00.000Z",
+      "city": "India",
+      "category": "Capital & lending",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "funds"
     },
     {
       "id": "c3e3aecf",
@@ -721,6 +1047,22 @@
       "tone": "positive",
       "priority": "normal",
       "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "aacfd87c",
+      "title": "Kusumgar promoters' family trust buys luxury apartment in Oberoi Realty project in Mumbai's Worli for ₹201.56 crore | Real Estate News - Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRllocEExQ2ppSnVPbW4tam5LX3JPSlBPb0YyWFhoX0FEWkgybUl3S2FxRDNSSnZIYUV3LTh4OWg5UUZGLXllX2tsbXVLejNwRVFiWXkyLVNvZ2FaM0VfdG9xa2xHT1laNUFCZkxqVUxGTHhJbkRlUEdUeEZfT3ZhUVZENnRNSVh1Q0VmdGxYS1B6SFF0ZERBMW9GUUtXNER2VTNaS2U1WUJNcUFTcEJsY1JHUHhQTDdtQlVjRVZGQ2lJU2JPWi1ieU84WVQ3TlZXWktHS3daaUFCUdIB3wFBVV95cUxNRXRhRU9Ta3BJT3dhOW5SaXRjZml3WE0zTzJlNi1tM1Ytdl9ZRjVNTXoxbVJvTE1Zb2dYa0xtZHh1WmdYLXl2eWpUcU11c2ZZZm9PYnJpRXBmbHpmYUdNdWotOWJOOTVCcnFRNVpZclBiQ0R2cGlQeGNReXBnSk9Rems3U3FweXNpc3Ywd004S1Z5akJfa3hRQmVyUG1YZkJMSXVSdjdRS0F3cjRvakczbElCZ0xWeU5pNTA2aEpoQ0treHVzN1F2VWItdkhtUjEtdmlFZDNWZ0E3T0JiZ2Jn?oc=5",
+      "description": "Kusumgar promoters' family trust buys luxury apartment in Oberoi Realty project in Mumbai's Worli for ₹201.56 crore | Real Estate News &nbsp;&nbsp; Hindustan Times",
+      "source": "Hindustan Times",
+      "publishedAt": "2026-12-09T14:41:26.000Z",
+      "city": "Mumbai",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Oberoi Realty"
+      ],
       "stream": "reit"
     },
     {
@@ -3875,34 +4217,6 @@
         "Blackstone Real Estate"
       ],
       "stream": "reit"
-    },
-    {
-      "id": "ba9d245",
-      "title": "PMC Fast-Tracks Holkarwadi Town Planning Process for Pune Ring Road Land Acquisition - The Realty Today",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWVN5cER4TE02ZkphMTFOMmZab0Jrc1ZNNHU5QTB2WWJOU2ozcTNEX2U0ZklTZjlwRDNhWkFqSmV0NHhhVFBnNFhtc0pxdEFEMHlubTAxbmExTHp6b1BYWnJiYmVKYkItVW1qVmlzaXIxWFUwM2M4bXJQRnIzaG50TFNua0Njckt4dmRJakdheVVCZEhvcTZjQWFwM2JXSkpfcDVLODJDVFlpblNXbmk3VGxaTF9kYlpVdGIxN0tTSDRoMjQ?oc=5",
-      "description": "PMC Fast-Tracks Holkarwadi Town Planning Process for Pune Ring Road Land Acquisition &nbsp;&nbsp; The Realty Today",
-      "source": "The Realty Today",
-      "publishedAt": "2026-11-15T20:46:41.000Z",
-      "city": "Pune",
-      "category": "Land & acquisitions",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "land"
-    },
-    {
-      "id": "69d9de2d",
-      "title": "ASBL named top residential real estate developer in Hyderabad at Times Business Awards 2026 - Prop News Time",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNREh0WmdNZTE2YmFRb1FZaHA5RU1xNi14MnRiNEo3VmNTYnAzV0xvdFJ3YkI5TnZHTWd2NXR3ZWdDa21NeERZN0lHV0VJRENWeEVrTkZkOHUyeklWbWJPREdsLUFfY1BLWGRfWlBmYjFaQjNoNFdsNW1fY0FYZXU0ZU0wd0VfcllkSjJ3b2I2cWRwcG1lWElyRjdhWUh2dm5UR3p5b0RMTjdfaVdseTdsc3J1eE5uNDZnS2ozUGZEbTBNMXRvV1g2MEd3bjFRZVZJYUNKNkhobGJFUms?oc=5",
-      "description": "ASBL named top residential real estate developer in Hyderabad at Times Business Awards 2026 &nbsp;&nbsp; Prop News Time",
-      "source": "Prop News Time",
-      "publishedAt": "2026-11-15T10:00:11.000Z",
-      "city": "Hyderabad",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
     }
   ]
 }
