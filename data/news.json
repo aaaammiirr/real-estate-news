@@ -1,133 +1,13 @@
 {
-  "generatedAt": "2026-12-16T13:38:49.622Z",
+  "generatedAt": "2026-12-17T08:42:26.087Z",
   "timezone": "Asia/Kolkata",
   "provider": "Google News RSS public search feeds",
-  "itemCount": 264,
-  "todayCount": 16,
+  "itemCount": 269,
+  "todayCount": 17,
   "streamCount": 34,
   "successfulStreams": 34,
   "note": "Public web news discovery, not a complete record of all online or offline information. Tone and priority are keyword triage labels, not verified conclusions. Review original sources.",
   "streams": [
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 5
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 2
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 2
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
     {
       "label": "undefined · undefined",
       "status": "ok",
@@ -136,7 +16,127 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
+      "items": 2
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
       "items": 1
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 7
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 3
     },
     {
       "label": "undefined · undefined",
@@ -166,7 +166,7 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 2
+      "items": 1
     },
     {
       "label": "undefined · undefined",
@@ -176,25 +176,159 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 21
+      "items": 16
     }
   ],
   "todayItems": [
     {
-      "id": "3ec0c242",
-      "title": "Nexus Select Trust raises Rs 1,080 crore in SBI REIT loan - Urban Acres",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrMHFJMWZYRGRWbnkwZWFCV2VfZ21RaXRVTVJkNl9xT0RsN3VDa2M3N3U3MEozS3ZQWXJ4M0YwRDVXMXE5cDlycVNVclhDZ2h3YnNpUU5TcWZCbVkxWDljdnpQTWdySnNKcTdYTmxpRHp3Q0NNdm1ERkJ3?oc=5",
-      "description": "Nexus Select Trust raises Rs 1,080 crore in SBI REIT loan &nbsp;&nbsp; Urban Acres",
-      "source": "Urban Acres",
-      "publishedAt": "2026-12-16T13:32:46.000Z",
+      "id": "d038cf7e",
+      "title": "Prestige Estates launches Thane housing project with INR 2,500 crore revenue potential - PropNewsTime",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSXdsZkZDUzE5a0Y0NkM3LWtlOV9CYWVSemhUdDhRalQwTlgzb0RtU3hrdHV6UjM3QmlSLTN6NE9SVlZyMWMtYjdHOTNzR2Z4am55SVpaR1hfR1V5azVQU1dlTXVMZkgzX0pXeDRQTnRBZy1fdGdaUzRqQWdJUDRQVHZNZjFIUUtTYWlRalpCN3g3OFd4ZDQ5aFdRUW9qXzRydjVpZkQ3RW5pOW43ODJEWk5lYTJ0a0dqeHRVTmhJcTE1NmlIdS1VNzh3MmxyZ1lLMDN5bQ?oc=5",
+      "description": "Prestige Estates launches Thane housing project with INR 2,500 crore revenue potential &nbsp;&nbsp; PropNewsTime",
+      "source": "PropNewsTime",
+      "publishedAt": "2026-12-17T07:15:00.000Z",
+      "city": "Bengaluru",
+      "category": "Projects & launches",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [
+        "Prestige Estates Projects"
+      ],
+      "stream": "projects"
+    },
+    {
+      "id": "9d135880",
+      "title": "Mahindra's Chennai industrial park leases another 41.32 acres to Princeton Digital Group - The Realty Today",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNjBXNHhUVGtIb2pyVHp2Vkg2WTA0RjloR2RIYW9vSHhLYTZ3c1BEZmtvbWlNRm5zVHhhN1pNUVVCUEI5YXQxUlZmczUzS19MSURFWjlKLWxFMnFfb2JzV3BLVnZOZzJaYjdtNkF0dFZzRzAxeGFhZWZzbWJXQUd5TEUtQ2Z2RzRSZWczbHZWR0FQYXVvR3VVajdvS2o0S05FN05Ra25EWWlxVVpnMFBKZ3RQclpfMzZNR3JtM1dQUmdhZ0N5WnJFRA?oc=5",
+      "description": "Mahindra's Chennai industrial park leases another 41.32 acres to Princeton Digital Group &nbsp;&nbsp; The Realty Today",
+      "source": "The Realty Today",
+      "publishedAt": "2026-12-17T05:20:35.000Z",
+      "city": "Chennai",
+      "category": "Projects & launches",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "projects"
+    },
+    {
+      "id": "e45f223",
+      "title": "Krisala Developers enters Central Wakad in Pune with hospitality-led luxury housing project worth about INR 1,010 crore - PropNewsTime",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQalE4XzZZQ3BjMnVVUElvOUduQ2tHS21NVlJNT000ZzctOEhJcXg3UXpaNHV5ZWdSRkh5cUhHR3d6dDAwZ1hUWHFYLUNnZU9MVTJISHFMR2VjN2pmOVFGZDRfU1VsMjhHbzctanV0TmlObU9HbFRaNGY2VVBXR0xOSmp5SXRjYk4zbW1xRWJOaW8tUjloOGttbm9DUWtDdlJlTnRXQzR5UVdaRWtmX0RTblNBUm1TOUhnV1hGSm92QnJKaHRHUU9zdU02NjlnQmZxLXowWjdDVWxPZGM1U0hBdVdUdDg5TFpEYVVvOEZCeTJVblRQMFpVcEJjMk8taFdE?oc=5",
+      "description": "Krisala Developers enters Central Wakad in Pune with hospitality-led luxury housing project worth about INR 1,010 crore &nbsp;&nbsp; PropNewsTime",
+      "source": "PropNewsTime",
+      "publishedAt": "2026-12-17T05:15:00.000Z",
+      "city": "Pune",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "projects"
+    },
+    {
+      "id": "3c58491d",
+      "title": "REIT Nexus Select secures Rs.1,080-Cr loan - Venture Intelligence News",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVFRtZ19TUV9UOWx2VmJFVUF0ZF91RkUwZlA1QlhIZ090Mm5Ca1haMmJQOTdlNnd1Zm40U2FtRVVrM05RcUwweFlZYms0X3dZZ2xWN3JvU1kyOU5iNWNTVlllT05PYXd3NmtWS0lPQUJOQThlOUU5VFU3dUxQQ1dCc1J3dV9WcDJwdnEtdA?oc=5",
+      "description": "REIT Nexus Select secures Rs.1,080-Cr loan &nbsp;&nbsp; Venture Intelligence News",
+      "source": "Venture Intelligence News",
+      "publishedAt": "2026-12-17T04:30:31.000Z",
+      "city": "India",
+      "category": "Capital & lending",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Nexus Select Trust"
+      ],
+      "stream": "funds"
+    },
+    {
+      "id": "3d1e4661",
+      "title": "Arkade Developers launches ₹1,000 crore Grade A office project in Mumbai - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZkp6VXBEME5yNUVoZEhwbDJ2SkFwa2V3eGt3MTJBdHJfVjF2M2RRWGRqdWNhUHFwUG41OEV0V1R0empvb3pYM25IeVVidlU0ZFRteDF6aGZtY1pBSWhJOFo0dFc3YTgyU1RwV1E5czBFQnFRcW1JX2hDbkF1LVdLZzJUejZ4dkdaWEptamdhZEFzQllNbENnMG5RT0dIRHVmODBJTkFSdVBHS0YwQW95OV9lN2EyVWxQbFFoR3NEYW8ycEU?oc=5",
+      "description": "Arkade Developers launches ₹1,000 crore Grade A office project in Mumbai &nbsp;&nbsp; scanx.trade",
+      "source": "scanx.trade",
+      "publishedAt": "2026-12-17T03:40:45.000Z",
+      "city": "Mumbai",
+      "category": "Land & acquisitions",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "land"
+    },
+    {
+      "id": "133e8ce1",
+      "title": "Arkade Developers Plans 1,000 Crore Office Project in Andheri East - www.siliconindiahomes.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdlN3ZExaXzB0anlqSmM0VTRhdGFhaEpqMHpSQ0tPcmhBT2VsYkxEYklZWTQydW90ZDBURWhpZ0FUV3I0cXBiTDlRM0xmbS1RY0M2Tk9pcEw1T1VreFdETTJnVTVqekRCQ0JVeHN0SGNld084cE1rOE52bE1aRGZyeDQ1azUyWU9MRlRpYkFhV1VjZmxXbHhRU3pXUzBKQnZuWUtUSERtaXdMTE0yTW82NFRMa3E5X295NHRr?oc=5",
+      "description": "Arkade Developers Plans 1,000 Crore Office Project in Andheri East &nbsp;&nbsp; www.siliconindiahomes.com",
+      "source": "www.siliconindiahomes.com",
+      "publishedAt": "2026-12-17T00:33:08.000Z",
+      "city": "Mumbai",
+      "category": "Land & acquisitions",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "land"
+    },
+    {
+      "id": "989afa77",
+      "title": "REIT Stocks in India 2026 - HDFC Sky",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwbHNhMXp1ODN5Yjg1eS1sNUhQTzdzV1pFMVdOT214T2RSRHkzS2xPN3kzVmJLOTRmdXB0WDVLc1JWSkdCVjdHR0JLaVppTTBKS2ZQR2VqbFMwZw?oc=5",
+      "description": "REIT Stocks in India 2026 &nbsp;&nbsp; HDFC Sky",
+      "source": "HDFC Sky",
+      "publishedAt": "2026-12-16T16:52:41.000Z",
       "city": "India",
       "category": "Market & policy",
-      "tone": "positive",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "5bc66b5f",
+      "title": "Nexus Select Trust secures ₹1,080 crore bank loan to refinance existing debt - ET Realty",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWmRXOGJTbHlFQjJmdm4xcVBRZE1zUnpFd3A2YnMxNFVBczJTcHppSllCSGlReWZWb1FNUzNucFN1QV96YjVvTkxCTnY1OGN5Y2dtRFozTHZobmE4MWJ5azN5Q1p4VlkxWnVYcmJ1RWpJTVVEVWVTekp5WVFudmVkYzhBRXcwZExTQy1aUUg1VVhqeVBPWktONFp2N1dMVkdCV3Y5RnhHMjNQc2VTM1I0SFN0czFDR09SbWhuV1lxdUxha1drYy10aGhpQXdkck5oWGRpR0tic9IB3AFBVV95cUxPYk0xbUVycHFidUpEVDBJQWUzTFhLOFZvSHlYS1dYY0lqRXFyTzlfdDkwNTNZbVRhRmpiWjFXOEdkX25CeW9mMFlNNENGRjN3VHFXMUZicnVYMGpXVkd3X1BUbk0wbE9iYlpxT284WUtxd1pwWFZhNkxnUlZKN0tQbHVqREdkZGFLcklDOTN0T0xvQVFhbGJ6d1VMZ2cyRXhtWWdLWTdjTjZ4QmdsVXBmREw5WXR0YWgyTkhBQkNvVEJ4bnZQX202bzNLYl9mcWVhTUJfOFNBQWpWTVZj?oc=5",
+      "description": "Nexus Select Trust secures ₹1,080 crore bank loan to refinance existing debt &nbsp;&nbsp; ET Realty",
+      "source": "ET Realty",
+      "publishedAt": "2026-12-16T16:09:35.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
       "priority": "normal",
       "entities": [
         "Nexus Select Trust"
       ],
       "stream": "reit"
+    },
+    {
+      "id": "95547da4",
+      "title": "Nexus Select Trust Secures ₹1,080 Crore Bank Loan Under RBI’s New REIT Lending Framework for 15 Years - Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZlBYUnBKZ0h0OU9nWURFeTZob24yYzJWX1lXb2N1U3E2UXRKSGRBSHBSXzVfU1VoSFNydjJuZ25sSEFuRkVSNkxjZDdJV09iWDhGVHJEUnZWZmpJVC1JMkQxenUyaDIydUpYczloTFl5V2N4ZHVrT3h1WWI4UzJWRi1uUmR6YWtqUjIxdWduSDRxMlIxUUZKTVRKUmhlRjc3TmdZYmNlZUNuTDRLeDlYTU1hbnctMVRldWtKMnowOTBTZjFYLTZESHZVZ0dtZXNrOXFTbkNB?oc=5",
+      "description": "Nexus Select Trust Secures ₹1,080 Crore Bank Loan Under RBI’s New REIT Lending Framework for 15 Years &nbsp;&nbsp; Kotak Neo",
+      "source": "Kotak Neo",
+      "publishedAt": "2026-12-16T14:37:42.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Nexus Select Trust"
+      ],
+      "stream": "reit"
+    },
+    {
+      "id": "562e7bc1",
+      "title": "Nexus Select Trust gets ₹1,080 crore bank loan, the first Indian REIT to tap new RBI route - IndiaIPO",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS1o2Xy04N25aTkNBTDhiTnR0TVlkcVNwcWIwR0d6T2Jod3JhdGNaTGJNbTU2X01IWTVaMVpRdlVydXF5bm1BMjJnVXpvRnNCbE9rUFBLbW40YWFJNnlJdWttaTh3ZUJmalFJa0ptTFVDSWQ0MmlrTG1qb2FHcDFxRUxEOXBzcE5LeDcxN3U1QnZDZEdNSm50Z2g3cW5QbGthcmdlV2Y0cmQ2bDJjSUh1al95bVBpYmFTVERzR0tuemI?oc=5",
+      "description": "Nexus Select Trust gets ₹1,080 crore bank loan, the first Indian REIT to tap new RBI route &nbsp;&nbsp; IndiaIPO",
+      "source": "IndiaIPO",
+      "publishedAt": "2026-12-16T14:35:12.000Z",
+      "city": "India",
+      "category": "Capital & lending",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Nexus Select Trust"
+      ],
+      "stream": "funds"
     },
     {
       "id": "934a1987",
@@ -213,6 +347,22 @@
       "stream": "reit"
     },
     {
+      "id": "fb8a7731",
+      "title": "Brookfield India REIT presents Q2FY27 updates at Axis Capital forum - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQkg0UExXQkJNdTdfb0tpc1RURU9LWDVHc2ZFMG5jRktRSXdaZWZCX0pyWmhqT1hISF9qcDB0QnFvMzEwcUFaNUhWSklReTE0bU5OSEJhU2pzM0w1eDFUYUhKYTRRZi1NYXp3OEpTM1dwSFdGOXdxT1ZFRGY5VWFOYkdQRW9kYUgwY3YyWGtFeHlFMndLeDhZWXZPclhFYUhxR1BKODc5TEdkQ0tFR0xIYXhCM1BmQVdLTk4zTFB3?oc=5",
+      "description": "Brookfield India REIT presents Q2FY27 updates at Axis Capital forum &nbsp;&nbsp; scanx.trade",
+      "source": "scanx.trade",
+      "publishedAt": "2026-12-16T12:30:22.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Brookfield India Real Estate Trust"
+      ],
+      "stream": "reit"
+    },
+    {
       "id": "f55d0bc6",
       "title": "Transline’s Rs 67.87 crore borrowings use property security - Multibagg AI",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRURoeHotQ3h2Sk01dWJKLVRjckZjZk5oLXVfbEdMcFVtTmd6a2Vucm82TWNzZlZ2Y2hzd2VoQ09LZS1DVWNDYS03Wi03UzNxSFY4aVdyQi1wcGRESWFNLVMxZnFaMHFmeWNSdXM1SDVsTHRwY2o3RHpyaElIOF9nSmVQV19JeEpidU5qWW1xQ3NoNDY1czBwVDFBTkc?oc=5",
@@ -224,23 +374,7 @@
       "tone": "neutral",
       "priority": "normal",
       "entities": [],
-      "stream": "funds"
-    },
-    {
-      "id": "fb8a7731",
-      "title": "Brookfield India REIT presents Q2FY27 updates at Axis Capital forum - scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQkg0UExXQkJNdTdfb0tpc1RURU9LWDVHc2ZFMG5jRktRSXdaZWZCX0pyWmhqT1hISF9qcDB0QnFvMzEwcUFaNUhWSklReTE0bU5OSEJhU2pzM0w1eDFUYUhKYTRRZi1NYXp3OEpTM1dwSFdGOXdxT1ZFRGY5VWFOYkdQRW9kYUgwY3YyWGtFeHlFMndLeDhZWXZPclhFYUhxR1BKODc5TEdkQ0tFR0xIYXhCM1BmQVdLTk4zTFB3?oc=5",
-      "description": "Brookfield India REIT presents Q2FY27 updates at Axis Capital forum &nbsp;&nbsp; scanx.trade",
-      "source": "scanx.trade",
-      "publishedAt": "2026-12-16T12:28:59.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [
-        "Brookfield India Real Estate Trust"
-      ],
-      "stream": "reit"
+      "stream": "lenders"
     },
     {
       "id": "2e5a0128",
@@ -299,123 +433,145 @@
         "Puravankara Limited"
       ],
       "stream": "projects"
-    },
+    }
+  ],
+  "items": [
     {
-      "id": "9c3d1515",
-      "title": "Ashar Group clocks ₹1,300 cr in bookings across Thane projects - Construction Week India",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV1NILVZUdzNfRW9uQXhEbWUzZ0wzamNPS0Fodi04dEk2UFptUWZycXZRTlVFZkcxWHFKbEs3OWhJSDhLaGo4c0RROWNOS20xdkVtbWVpanZMSjlYZURlcHlkRE14M0hMS2Q4VVdZWGtmcGNkOU5ZdG5jV0tJRnBzWjNXVWNIUmNiNzhZRHUwWVA0ejVVLVpMbExLZWFyWXh1LVgza3lSSG0wVEtOR0lEUHhBclpJWEJ0czROQUx3TFUwZw?oc=5",
-      "description": "Ashar Group clocks ₹1,300 cr in bookings across Thane projects &nbsp;&nbsp; Construction Week India",
-      "source": "Construction Week India",
-      "publishedAt": "2026-12-15T07:41:24.000Z",
-      "city": "Mumbai",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "6b46572d",
-      "title": "Ashar Group Records Rs 13 Billion in Bookings Across Thane Projects - Construction World",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTTQyRE9ON0ZVTVhkMzVLX3M3LU9qemY5NVRkQzFyMUc1cTBJdjZIcUFmUDAxalZHWEp4eG03Sm9TRzlITk1TaEFBM2d1ajJFMkNhV0hjUU9NUG5RUDJyMkNOSVZ6bWNPSHJPS2lhVlpMVkd3U3VEdEp1ZDJtVDFfS0JZZjQ1WG9ULUNlOXFVU0tnMEc5UUlmZHB1RzVwdEpjeUJYNDNickhFamZORnZkVDNXOUFoU3J2MXlwS1g2Rk1pcWo2b01OVDc2SmNoanFQcUFDUmh3ZTQ2VHF1NnItYV9fbw?oc=5",
-      "description": "Ashar Group Records Rs 13 Billion in Bookings Across Thane Projects &nbsp;&nbsp; Construction World",
-      "source": "Construction World",
-      "publishedAt": "2026-12-15T06:40:33.000Z",
-      "city": "Mumbai",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "572bfe18",
-      "title": "Embassy REIT Finalizes Hilton Deal for India's First Waldorf Astoria - scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSUNBb2gtV2V6TkxMRFhUTFlmNjV2YlJSTVNVSndnM3h2N0hCZFpYcEpMZVVQdEZBUkdLcjBlTU80SjBlZWhCS3dnNmZVaXF5b1NXaTFodmlKZ1JkMHFSa2xmOS02THpwTlZ2STlXOVZOVEd4SWRyT1BLVWhyMXN2MU5rZGZ1a1BmYm5RakNDbV8wUU1mNUdiVTFBQ01YNUtRcmNlTjI3UUdvYTNGcjhfNWFHU2kySGpzbDBnc3JzcGx2QjRtVFE?oc=5",
-      "description": "Embassy REIT Finalizes Hilton Deal for India's First Waldorf Astoria &nbsp;&nbsp; scanx.trade",
-      "source": "scanx.trade",
-      "publishedAt": "2026-12-15T06:37:04.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "923308a6",
-      "title": "Embassy REIT, Hilton to bring India's first Waldorf Astoria hotel to Bengaluru in 2027 - Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaVRBN1pZSnhPLUFkaER5ck13Qm5JME91RnAxX255QVhFOUhnMnRNUUY0MF84UzZCRDlIMzFHWndVTElQWjUzTlNTeHFiaEN1NWR6d3NLX1ZzeW1NQzZ5d3haSkVhVjhtdU5iN1Zwc0FQdjRsT1ZhVDFKVDBiV0xNQzhXUndST3dwS3FaN2NNOVcwWWFoVEdRU1V3UHhRYmIxM1N5bGptaTVxT3pvbVFZTEJZcV9uRmpiSUZ6bmVTbGRIZ1hqblZUM24yOHFkS1NOMDRvZW05Z1hYdF9kb0Y1VlRn?oc=5",
-      "description": "Embassy REIT, Hilton to bring India's first Waldorf Astoria hotel to Bengaluru in 2027 &nbsp;&nbsp; Hindustan Times",
-      "source": "Hindustan Times",
-      "publishedAt": "2026-12-15T05:13:39.000Z",
+      "id": "d038cf7e",
+      "title": "Prestige Estates launches Thane housing project with INR 2,500 crore revenue potential - PropNewsTime",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSXdsZkZDUzE5a0Y0NkM3LWtlOV9CYWVSemhUdDhRalQwTlgzb0RtU3hrdHV6UjM3QmlSLTN6NE9SVlZyMWMtYjdHOTNzR2Z4am55SVpaR1hfR1V5azVQU1dlTXVMZkgzX0pXeDRQTnRBZy1fdGdaUzRqQWdJUDRQVHZNZjFIUUtTYWlRalpCN3g3OFd4ZDQ5aFdRUW9qXzRydjVpZkQ3RW5pOW43ODJEWk5lYTJ0a0dqeHRVTmhJcTE1NmlIdS1VNzh3MmxyZ1lLMDN5bQ?oc=5",
+      "description": "Prestige Estates launches Thane housing project with INR 2,500 crore revenue potential &nbsp;&nbsp; PropNewsTime",
+      "source": "PropNewsTime",
+      "publishedAt": "2026-12-17T07:15:00.000Z",
       "city": "Bengaluru",
-      "category": "Market & policy",
+      "category": "Projects & launches",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [
+        "Prestige Estates Projects"
+      ],
+      "stream": "projects"
+    },
+    {
+      "id": "9d135880",
+      "title": "Mahindra's Chennai industrial park leases another 41.32 acres to Princeton Digital Group - The Realty Today",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNjBXNHhUVGtIb2pyVHp2Vkg2WTA0RjloR2RIYW9vSHhLYTZ3c1BEZmtvbWlNRm5zVHhhN1pNUVVCUEI5YXQxUlZmczUzS19MSURFWjlKLWxFMnFfb2JzV3BLVnZOZzJaYjdtNkF0dFZzRzAxeGFhZWZzbWJXQUd5TEUtQ2Z2RzRSZWczbHZWR0FQYXVvR3VVajdvS2o0S05FN05Ra25EWWlxVVpnMFBKZ3RQclpfMzZNR3JtM1dQUmdhZ0N5WnJFRA?oc=5",
+      "description": "Mahindra's Chennai industrial park leases another 41.32 acres to Princeton Digital Group &nbsp;&nbsp; The Realty Today",
+      "source": "The Realty Today",
+      "publishedAt": "2026-12-17T05:20:35.000Z",
+      "city": "Chennai",
+      "category": "Projects & launches",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "projects"
+    },
+    {
+      "id": "e45f223",
+      "title": "Krisala Developers enters Central Wakad in Pune with hospitality-led luxury housing project worth about INR 1,010 crore - PropNewsTime",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQalE4XzZZQ3BjMnVVUElvOUduQ2tHS21NVlJNT000ZzctOEhJcXg3UXpaNHV5ZWdSRkh5cUhHR3d6dDAwZ1hUWHFYLUNnZU9MVTJISHFMR2VjN2pmOVFGZDRfU1VsMjhHbzctanV0TmlObU9HbFRaNGY2VVBXR0xOSmp5SXRjYk4zbW1xRWJOaW8tUjloOGttbm9DUWtDdlJlTnRXQzR5UVdaRWtmX0RTblNBUm1TOUhnV1hGSm92QnJKaHRHUU9zdU02NjlnQmZxLXowWjdDVWxPZGM1U0hBdVdUdDg5TFpEYVVvOEZCeTJVblRQMFpVcEJjMk8taFdE?oc=5",
+      "description": "Krisala Developers enters Central Wakad in Pune with hospitality-led luxury housing project worth about INR 1,010 crore &nbsp;&nbsp; PropNewsTime",
+      "source": "PropNewsTime",
+      "publishedAt": "2026-12-17T05:15:00.000Z",
+      "city": "Pune",
+      "category": "Projects & launches",
       "tone": "neutral",
       "priority": "normal",
       "entities": [],
-      "stream": "reit"
+      "stream": "projects"
     },
     {
-      "id": "a00c0f0a",
-      "title": "Embassy REIT Partners With Hilton for India's First Waldorf Astoria Hotel; Units Trade Flat - HDFC Sky",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3OEQ2Rncxcm05Z3FEMDVoQWV2VzV5MDRTNlJBZ3NXelJkYUl1Z3hfSWVVZktjSlpaVXg4cHVRcHJvR2otVkRtNXhfUVcyWjJwblhRSFBacVk0Zmt0MXRwUmJfSkk4LTFJVGJvQ2dBZVNkR3N5LVNBWFZB?oc=5",
-      "description": "Embassy REIT Partners With Hilton for India's First Waldorf Astoria Hotel; Units Trade Flat &nbsp;&nbsp; HDFC Sky",
-      "source": "HDFC Sky",
-      "publishedAt": "2026-12-15T04:44:20.000Z",
+      "id": "3c58491d",
+      "title": "REIT Nexus Select secures Rs.1,080-Cr loan - Venture Intelligence News",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVFRtZ19TUV9UOWx2VmJFVUF0ZF91RkUwZlA1QlhIZ090Mm5Ca1haMmJQOTdlNnd1Zm40U2FtRVVrM05RcUwweFlZYms0X3dZZ2xWN3JvU1kyOU5iNWNTVlllT05PYXd3NmtWS0lPQUJOQThlOUU5VFU3dUxQQ1dCc1J3dV9WcDJwdnEtdA?oc=5",
+      "description": "REIT Nexus Select secures Rs.1,080-Cr loan &nbsp;&nbsp; Venture Intelligence News",
+      "source": "Venture Intelligence News",
+      "publishedAt": "2026-12-17T04:30:31.000Z",
       "city": "India",
-      "category": "Market & policy",
+      "category": "Capital & lending",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Nexus Select Trust"
+      ],
+      "stream": "funds"
+    },
+    {
+      "id": "3d1e4661",
+      "title": "Arkade Developers launches ₹1,000 crore Grade A office project in Mumbai - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZkp6VXBEME5yNUVoZEhwbDJ2SkFwa2V3eGt3MTJBdHJfVjF2M2RRWGRqdWNhUHFwUG41OEV0V1R0empvb3pYM25IeVVidlU0ZFRteDF6aGZtY1pBSWhJOFo0dFc3YTgyU1RwV1E5czBFQnFRcW1JX2hDbkF1LVdLZzJUejZ4dkdaWEptamdhZEFzQllNbENnMG5RT0dIRHVmODBJTkFSdVBHS0YwQW95OV9lN2EyVWxQbFFoR3NEYW8ycEU?oc=5",
+      "description": "Arkade Developers launches ₹1,000 crore Grade A office project in Mumbai &nbsp;&nbsp; scanx.trade",
+      "source": "scanx.trade",
+      "publishedAt": "2026-12-17T03:40:45.000Z",
+      "city": "Mumbai",
+      "category": "Land & acquisitions",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "land"
+    },
+    {
+      "id": "133e8ce1",
+      "title": "Arkade Developers Plans 1,000 Crore Office Project in Andheri East - www.siliconindiahomes.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdlN3ZExaXzB0anlqSmM0VTRhdGFhaEpqMHpSQ0tPcmhBT2VsYkxEYklZWTQydW90ZDBURWhpZ0FUV3I0cXBiTDlRM0xmbS1RY0M2Tk9pcEw1T1VreFdETTJnVTVqekRCQ0JVeHN0SGNld084cE1rOE52bE1aRGZyeDQ1azUyWU9MRlRpYkFhV1VjZmxXbHhRU3pXUzBKQnZuWUtUSERtaXdMTE0yTW82NFRMa3E5X295NHRr?oc=5",
+      "description": "Arkade Developers Plans 1,000 Crore Office Project in Andheri East &nbsp;&nbsp; www.siliconindiahomes.com",
+      "source": "www.siliconindiahomes.com",
+      "publishedAt": "2026-12-17T00:33:08.000Z",
+      "city": "Mumbai",
+      "category": "Land & acquisitions",
       "tone": "neutral",
       "priority": "normal",
       "entities": [],
-      "stream": "reit"
+      "stream": "land"
     },
     {
-      "id": "224a0e69",
-      "title": "SEBI REIT Regulations: Rules, Structure & 2026 Changes - HDFC Sky",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wd3pzWFczOTJjRzYyQmVzNmxfRTVla3FGMXdmUGx0R3ZFSFlZenpIQ29VT1B2emFVQ2htU2FxbzRzRHVOQThpSWRiRXlxTi1ZWUNZWVBUWFN3MkhFTVoxR1Vwb1FPWGRpcmFXdVFjVzNEMVV6VU5B?oc=5",
-      "description": "SEBI REIT Regulations: Rules, Structure & 2026 Changes &nbsp;&nbsp; HDFC Sky",
-      "source": "HDFC Sky",
-      "publishedAt": "2026-12-15T04:32:44.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "f6e1792f",
-      "title": "Embassy Office Parks REIT Signs Hilton Waldorf Astoria Agreement - Multibagg AI",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa0dJdFBsM0llZXVlMDhyM2cxelVFaFJLLWMwak1DdEp5ZXUxUHJtNXluTDB0UHZHbVg2bXByNVZzN1ZxX3BYV1JrMEt1VTdtSEQ3VWpBWEZYd0oxLUplMHpmd0hnYXlyV2JsOHI5OHR1WVc5djRPOERIRGNESDRsTEhRVm1BNmdhWHkwVWZ3?oc=5",
-      "description": "Embassy Office Parks REIT Signs Hilton Waldorf Astoria Agreement &nbsp;&nbsp; Multibagg AI",
-      "source": "Multibagg AI",
-      "publishedAt": "2026-12-15T03:48:27.000Z",
+      "id": "5bc66b5f",
+      "title": "Nexus Select Trust secures ₹1,080 crore bank loan to refinance existing debt - ET Realty",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWmRXOGJTbHlFQjJmdm4xcVBRZE1zUnpFd3A2YnMxNFVBczJTcHppSllCSGlReWZWb1FNUzNucFN1QV96YjVvTkxCTnY1OGN5Y2dtRFozTHZobmE4MWJ5azN5Q1p4VlkxWnVYcmJ1RWpJTVVEVWVTekp5WVFudmVkYzhBRXcwZExTQy1aUUg1VVhqeVBPWktONFp2N1dMVkdCV3Y5RnhHMjNQc2VTM1I0SFN0czFDR09SbWhuV1lxdUxha1drYy10aGhpQXdkck5oWGRpR0tic9IB3AFBVV95cUxPYk0xbUVycHFidUpEVDBJQWUzTFhLOFZvSHlYS1dYY0lqRXFyTzlfdDkwNTNZbVRhRmpiWjFXOEdkX25CeW9mMFlNNENGRjN3VHFXMUZicnVYMGpXVkd3X1BUbk0wbE9iYlpxT284WUtxd1pwWFZhNkxnUlZKN0tQbHVqREdkZGFLcklDOTN0T0xvQVFhbGJ6d1VMZ2cyRXhtWWdLWTdjTjZ4QmdsVXBmREw5WXR0YWgyTkhBQkNvVEJ4bnZQX202bzNLYl9mcWVhTUJfOFNBQWpWTVZj?oc=5",
+      "description": "Nexus Select Trust secures ₹1,080 crore bank loan to refinance existing debt &nbsp;&nbsp; ET Realty",
+      "source": "ET Realty",
+      "publishedAt": "2026-12-16T16:09:35.000Z",
       "city": "India",
       "category": "Market & policy",
       "tone": "neutral",
       "priority": "normal",
       "entities": [
-        "Embassy Developments"
+        "Nexus Select Trust"
       ],
       "stream": "reit"
     },
     {
-      "id": "989afa77",
-      "title": "REIT Stocks in India 2026 - HDFC Sky",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwbHNhMXp1ODN5Yjg1eS1sNUhQTzdzV1pFMVdOT214T2RSRHkzS2xPN3kzVmJLOTRmdXB0WDVLc1JWSkdCVjdHR0JLaVppTTBKS2ZQR2VqbFMwZw?oc=5",
-      "description": "REIT Stocks in India 2026 &nbsp;&nbsp; HDFC Sky",
-      "source": "HDFC Sky",
-      "publishedAt": "2026-12-14T17:10:56.000Z",
+      "id": "95547da4",
+      "title": "Nexus Select Trust Secures ₹1,080 Crore Bank Loan Under RBI’s New REIT Lending Framework for 15 Years - Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZlBYUnBKZ0h0OU9nWURFeTZob24yYzJWX1lXb2N1U3E2UXRKSGRBSHBSXzVfU1VoSFNydjJuZ25sSEFuRkVSNkxjZDdJV09iWDhGVHJEUnZWZmpJVC1JMkQxenUyaDIydUpYczloTFl5V2N4ZHVrT3h1WWI4UzJWRi1uUmR6YWtqUjIxdWduSDRxMlIxUUZKTVRKUmhlRjc3TmdZYmNlZUNuTDRLeDlYTU1hbnctMVRldWtKMnowOTBTZjFYLTZESHZVZ0dtZXNrOXFTbkNB?oc=5",
+      "description": "Nexus Select Trust Secures ₹1,080 Crore Bank Loan Under RBI’s New REIT Lending Framework for 15 Years &nbsp;&nbsp; Kotak Neo",
+      "source": "Kotak Neo",
+      "publishedAt": "2026-12-16T14:37:42.000Z",
       "city": "India",
       "category": "Market & policy",
       "tone": "neutral",
       "priority": "normal",
-      "entities": [],
+      "entities": [
+        "Nexus Select Trust"
+      ],
       "stream": "reit"
-    }
-  ],
-  "items": [
+    },
+    {
+      "id": "562e7bc1",
+      "title": "Nexus Select Trust gets ₹1,080 crore bank loan, the first Indian REIT to tap new RBI route - IndiaIPO",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS1o2Xy04N25aTkNBTDhiTnR0TVlkcVNwcWIwR0d6T2Jod3JhdGNaTGJNbTU2X01IWTVaMVpRdlVydXF5bm1BMjJnVXpvRnNCbE9rUFBLbW40YWFJNnlJdWttaTh3ZUJmalFJa0ptTFVDSWQ0MmlrTG1qb2FHcDFxRUxEOXBzcE5LeDcxN3U1QnZDZEdNSm50Z2g3cW5QbGthcmdlV2Y0cmQ2bDJjSUh1al95bVBpYmFTVERzR0tuemI?oc=5",
+      "description": "Nexus Select Trust gets ₹1,080 crore bank loan, the first Indian REIT to tap new RBI route &nbsp;&nbsp; IndiaIPO",
+      "source": "IndiaIPO",
+      "publishedAt": "2026-12-16T14:35:12.000Z",
+      "city": "India",
+      "category": "Capital & lending",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Nexus Select Trust"
+      ],
+      "stream": "funds"
+    },
     {
       "id": "3ec0c242",
       "title": "Nexus Select Trust raises Rs 1,080 crore in SBI REIT loan - Urban Acres",
@@ -928,6 +1084,22 @@
         "Embassy Developments"
       ],
       "stream": "reit"
+    },
+    {
+      "id": "fddc880c",
+      "title": "Puravankara launches Purva Parkhill, a resort-themed ultra-luxury residential project in Pali Hill, Mumbai, with a GDV of inr 2,700 crore. - HT Syndication",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNMUlIUG5aM1BYcnc0RlJaOThQcUZ5aENPTkZ1RThJMmVUTDZwc2o1ckdidHgxTS1tQWtQeHN2WHlyampJQnI5d2xnanFHNmFQQ0dLU1hRSXhVZlB2azRvZlBPaUN0TjlvYzdCS0FFY2NqRVBkSjVWaTIwVW5TV293Zk5oZmFWalh5YlBxMHRLcEExZFlfVlBXdlMzdjZrdGtjOWhxQjI1ck92TkdKalh4TklZTmpwR285dHVuN2ZtZkFVY0FzTUgyZkFPYktFeUJHYnozWVY2OFhTSmtZVDI2VjFzLUt3cndpR2RZVmVVeDY5Q3JnTGF1d1c1eTRuOEdZWVI0X1dWMnQ0MXRJdW1XbUo1ZnlUU215dVBJTi1xTHV1cnZlN211MWQta0M?oc=5",
+      "description": "Puravankara launches Purva Parkhill, a resort-themed ultra-luxury residential project in Pali Hill, Mumbai, with a GDV of inr 2,700 crore. &nbsp;&nbsp; HT Syndication",
+      "source": "HT Syndication",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "city": "Bengaluru",
+      "category": "Projects & launches",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [
+        "Puravankara Limited"
+      ],
+      "stream": "projects"
     },
     {
       "id": "ccaadf13",
@@ -4224,78 +4396,6 @@
       "entities": [
         "K Raheja Corp"
       ],
-      "stream": "land"
-    },
-    {
-      "id": "f6f40ad2",
-      "title": "Prestige Estates plans ₹45,000 crore project launches across six markets over the next two years | Real Estate News - Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPN1BQNE1CNGZSd3R6UEl6YUxDcU9YclVzWUtuOV92VV9lcDYzOEt2QzJNUXdLaVVnNWM0YkgxaDFiTGNUcExPRXBjXzRwLTVxY0E1NDJ0dGxicWlvNkhfcDlUZTcxM2tMZmxHemR5d2FuNUUxQng2OWQ5N21YdWY2NUQ1M1NySmhBOS1xVHNUVGU4dmNyUXYtMmRmcWhUUk0ybUh4SUVUQ2ZzTG41TlQ0ckc3bEpESmhmZFQwSGtDTnFqWktIRk14Q3pEWS12eUZ1dHhKQTlCV0NvQmFKQ2cyS3pjWWtyRGxyc0E2a1lOR1NMUkNpSnfSAfYBQVVfeXFMTzdQUDRNQjRmUnd0elBJemFMQ3FPWHJVc1lLbjlfdlVfZXA2MzhLdkMyTVF3S2lVZzVjNGJIMWgxYkxjVHBMT0VwY180cC01cWNBNTQydHRsYnFpbzZIX3A5VGU3MTNrTGZsR3pkeXdhbjVFMUJ4NjlkOTdtWHVmNjVENTNTckpoQTktcVRzVFRlOHZjclF2LTJkZnFoVFJNMm1IeElFVENmc0xuNU5UNHJHN2xKREpoZmRUMEhrQ05xalpLSEZNeEN6RFktdnlGdXR4SkE5QldDb0JhSkNnMkt6Y1lrckRscnNBNmtZTkdTTFJDaUp3?oc=5",
-      "description": "Prestige Estates plans ₹45,000 crore project launches across six markets over the next two years | Real Estate News &nbsp;&nbsp; Hindustan Times",
-      "source": "Hindustan Times",
-      "publishedAt": "2026-11-17T04:35:26.000Z",
-      "city": "Bengaluru",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [
-        "Prestige Estates Projects"
-      ],
-      "stream": "projects"
-    },
-    {
-      "id": "2a59e563",
-      "title": "Beyond bricks and mortar: Is India's real estate investment mindset changing? | Real Estate News - Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRThDR0pwdDNTZWtWbWVIOEl2SHdjRFRFSW9ibnZNYlVFVzBveU9rZGtjQjRlNURESjZQSHA4Y1hvUVZxNnVBVTBZX0EtRXZIcGNMM2huWXlzXzZYbzNDcGZtaHU0TUlVNjFNRUxXTFJhSjJmenR2bUNCekxhX1pNUnhSU2FnalZsRzlIWUJsUWRud0l5YWFMWnZneEtsaFNkZkgtdlJBQ1o1RzgxcVNJejczWUlGMEdhNnRQQVVDTzJ5T0h2LW80VUdLWU8zUlVYZEE0STFXN0FaUdIB2gFBVV95cUxQRThDR0pwdDNTZWtWbWVIOEl2SHdjRFRFSW9ibnZNYlVFVzBveU9rZGtjQjRlNURESjZQSHA4Y1hvUVZxNnVBVTBZX0EtRXZIcGNMM2huWXlzXzZYbzNDcGZtaHU0TUlVNjFNRUxXTFJhSjJmenR2bUNCekxhX1pNUnhSU2FnalZsRzlIWUJsUWRud0l5YWFMWnZneEtsaFNkZkgtdlJBQ1o1RzgxcVNJejczWUlGMEdhNnRQQVVDTzJ5T0h2LW80VUdLWU8zUlVYZEE0STFXN0FaUQ?oc=5",
-      "description": "Beyond bricks and mortar: Is India's real estate investment mindset changing? | Real Estate News &nbsp;&nbsp; Hindustan Times",
-      "source": "Hindustan Times",
-      "publishedAt": "2026-11-17T03:12:11.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "ae98502e",
-      "title": "Beyond bricks and mortar: Is India's real estate investment mindset changing? | Real Estate News - Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX3h5ZVlYZjFGS0dLQ1RaS2Q3QURvalNDYUZmaS1oN3BiN3pvMUFxMElXZzZyb3hpb0w4aERZaXZNaGhQdzk2RXlCTndPVnpTeW1TSnFYajZaLTBTeldLLV9XbU5kRDZOeGJpelNmRDNUZEotMTc0T0ltMEZIU1BwNHlCQ3JRSWlXVFoyTHVuMXFVM3RPOVMwdGZJXzZHTHpPSmRsV1R1bGdKR2R3SU84aU1IU1dodGNmSHNXX2pueHo0VE9KREVBMVQ4a3ZkclFPUE9WT9IB2gFBVV95cUxQRThDR0pwdDNTZWtWbWVIOEl2SHdjRFRFSW9ibnZNYlVFVzBveU9rZGtjQjRlNURESjZQSHA4Y1hvUVZxNnVBVTBZX0EtRXZIcGNMM2huWXlzXzZYbzNDcGZtaHU0TUlVNjFNRUxXTFJhSjJmenR2bUNCekxhX1pNUnhSU2FnalZsRzlIWUJsUWRud0l5YWFMWnZneEtsaFNkZkgtdlJBQ1o1RzgxcVNJejczWUlGMEdhNnRQQVVDTzJ5T0h2LW80VUdLWU8zUlVYZEE0STFXN0FaUQ?oc=5",
-      "description": "Beyond bricks and mortar: Is India's real estate investment mindset changing? | Real Estate News &nbsp;&nbsp; Hindustan Times",
-      "source": "Hindustan Times",
-      "publishedAt": "2026-11-17T03:12:11.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "281ce22a",
-      "title": "Earnings call transcript: H&R REIT Q3 2026 results hit by valuation cuts By Investing.com - Investing.com India",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWnRua1dMUHRXWmhNTHFRLUNQMEZsODQ3OXBiZER1MGxycXU3S1hZUldvZWt3MzI4b2o0aXRrMGU5eW5RUG4zUzRHSmZneGVHRW5LZlduVDlWWVZsdDRDdVNaUDc1U0lEQnJESjd1UDNOeXNYclVIODduX3lmYVFZNmNVT1VjRWw4aVdLN0RsSS1DVHdsVkM3bU9GbHFiUzBTRnlFOXdkaWkyd3lQZUd5S29zUXlST1ZGUlVWQ2MxNXdpZElaUGNxNmoxZw?oc=5",
-      "description": "Earnings call transcript: H&R REIT Q3 2026 results hit by valuation cuts By Investing.com &nbsp;&nbsp; Investing.com India",
-      "source": "Investing.com India",
-      "publishedAt": "2026-11-16T23:58:58.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "e6817efa",
-      "title": "Bengaluru Villa Plots: Rs 83.8 Crore Deal Explained - Urban Acres",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV3U1WDN4d2Joc0V1RDZFRVUtSmRMNGZIMUs4d3dtTWJXcGdVN2d1cWJHd3U4YkE3SWg1UFE4N0R1UmxLajV1cm9OekZycjR2b2FkZFhMZkJqV2IxVldZMGo3WldLeElQTElrVkxkR1NMeUJ2d3dMT05lczNUdlRNR0ljclcweXdqajdnSzd1V0dWQkVPQTdlVURB?oc=5",
-      "description": "Bengaluru Villa Plots: Rs 83.8 Crore Deal Explained &nbsp;&nbsp; Urban Acres",
-      "source": "Urban Acres",
-      "publishedAt": "2026-11-16T15:40:39.000Z",
-      "city": "Bengaluru",
-      "category": "Land & acquisitions",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
       "stream": "land"
     }
   ]
