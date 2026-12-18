@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T08:42:26.087Z",
+  "generatedAt": "2026-12-18T08:36:52.935Z",
   "timezone": "Asia/Kolkata",
   "provider": "Google News RSS public search feeds",
-  "itemCount": 269,
+  "itemCount": 265,
   "todayCount": 17,
   "streamCount": 34,
   "successfulStreams": 34,
@@ -11,12 +11,42 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 6
+      "items": 5
     },
     {
       "label": "undefined · undefined",
       "status": "ok",
       "items": 2
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
     },
     {
       "label": "undefined · undefined",
@@ -66,107 +96,77 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 2
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 2
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 7
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 3
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 2
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 3
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
       "items": 1
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 4
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 2
     },
     {
       "label": "undefined · undefined",
@@ -181,20 +181,76 @@
   ],
   "todayItems": [
     {
-      "id": "d038cf7e",
-      "title": "Prestige Estates launches Thane housing project with INR 2,500 crore revenue potential - PropNewsTime",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSXdsZkZDUzE5a0Y0NkM3LWtlOV9CYWVSemhUdDhRalQwTlgzb0RtU3hrdHV6UjM3QmlSLTN6NE9SVlZyMWMtYjdHOTNzR2Z4am55SVpaR1hfR1V5azVQU1dlTXVMZkgzX0pXeDRQTnRBZy1fdGdaUzRqQWdJUDRQVHZNZjFIUUtTYWlRalpCN3g3OFd4ZDQ5aFdRUW9qXzRydjVpZkQ3RW5pOW43ODJEWk5lYTJ0a0dqeHRVTmhJcTE1NmlIdS1VNzh3MmxyZ1lLMDN5bQ?oc=5",
-      "description": "Prestige Estates launches Thane housing project with INR 2,500 crore revenue potential &nbsp;&nbsp; PropNewsTime",
-      "source": "PropNewsTime",
-      "publishedAt": "2026-12-17T07:15:00.000Z",
+      "id": "e4fa46",
+      "title": "REIT Distributions: Tax Rules in India - HDFC Sky",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMmdCa3hVbkpWUFRCQldqajlkUWcwYmxoVXcxSDJQMmY3Vi0wUFZVazlSUGZVejdWSl81bGt4blBhZkExYmhOVEF3ODRTR1Z5eDJKQkZlNVFmLUtROUtnNlFOeWdZOWFpaUNQcUFmY2JZWm11UGJXb1VMOHlxQ3NaWA?oc=5",
+      "description": "REIT Distributions: Tax Rules in India &nbsp;&nbsp; HDFC Sky",
+      "source": "HDFC Sky",
+      "publishedAt": "2026-12-18T04:54:20.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "1327893d",
+      "title": "Bengaluru: GBA to use drones to check building plan violations as Nambike Nakshe 2.0 launched - ET Realty",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUVF3a1FfbUNEUDRWYjRCZEhtdmNIT0tTcm5MMkpjZGt0Tk45bGtTYkNPTms5Y19oUkJCWmhfUVpwMDN1QW5XNEtiR0YtXzcyX3ZHY014S0pkTXRaZ3dyREplN3Zqb0tLVEZYVkM4bDRtLVJNbHBfOHZVanRSeDlWN255bmI4d2JPSDJhLWttTU1yeHRvWTh6aHVmbzlUX2lhSTRUMG5jU2ROOE9QU29vQ0RjSVJ3T1RVQWQzWVhNWTM2LVBySzhabEtFME1USWdSbnJtYzJFc0VZU1lMTmlnN00xdnhGY2RycGFUbFBqRk9QdGNs0gH6AUFVX3lxTE5ibjB6UXdZc1NNLWkzWE5sUjlfTlZQVnV2cnNfbjJyY0dCbmFLZ25SZVZtNGsxSzduQzBvNGZfSmpONzZ0UVJWWkNIYU9oV0hnNnJJYmNSazZHVGpqM29wdlQ1VlM4UWQ5eEZ2UDZuU1F0VHhaQUVrZVE0OWk5V2o0dUpnNlM1YTdyS3JucHFSM3FaekVkZmNEZVFCeEpZYVk0dWF1X2x1dURWX2loWkpqYkJXSGxmOVlzamw0dU44Ty1XaHBTYmVHMllSbU1raGlrVmNwZkpMUmh5ZXRnb00yaEVNaU56RFJTemlfaW1DaTZhbHB2RGxhTGc?oc=5",
+      "description": "Bengaluru: GBA to use drones to check building plan violations as Nambike Nakshe 2.0 launched &nbsp;&nbsp; ET Realty",
+      "source": "ET Realty",
+      "publishedAt": "2026-12-18T03:38:29.000Z",
       "city": "Bengaluru",
       "category": "Projects & launches",
-      "tone": "positive",
+      "tone": "negative",
+      "priority": "high",
+      "entities": [],
+      "stream": "projects"
+    },
+    {
+      "id": "850d6ede",
+      "title": "Blackstone-Sponsored India REIT Buying Mall for $106M and More APAC Real Estate Headlines - Mingtiandi",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNclMyODAwb0lVeW9qMm9WelpnVFhTR21EWDBGMEQ3U0hfaU53U0p6U0J3c256NUFYMFlRTnJHdUl0eXhzSXVFSVdsT0xJcUJtcE81cGlvWVpjMzdIR2F2bkpIWEFTdjBTSzE5MkJaQkt5SEJDZEtIUWNQbDBnZFFVVmYtY0hsQ01PcWZIUjA2Sjg3di1sUzJzOEwxWGM5cXJNY0o1dzNqa05CTzQ?oc=5",
+      "description": "Blackstone-Sponsored India REIT Buying Mall for $106M and More APAC Real Estate Headlines &nbsp;&nbsp; Mingtiandi",
+      "source": "Mingtiandi",
+      "publishedAt": "2026-12-17T13:57:46.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
       "priority": "normal",
       "entities": [
-        "Prestige Estates Projects"
+        "Blackstone Real Estate"
       ],
+      "stream": "reit"
+    },
+    {
+      "id": "10cfae06",
+      "title": "Kokapet to Patancheru: How Hyderabad’s Residential Corridors Are Evolving - Lokmat Times",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQanR1N0c4VFlteDdDOTRkeDYtdVRVam1OSTFMWDVhY1FmYWVkYmR3VnkxUnVoZ1lZY2pHVmprd0pjV1FONm95MmExZEVTWFFNUGdrbUpHekJCaXdXTVd0eHB5c1h0cUZZVWF6RndqUUpkN2hGU2pKV0EtTWdjSVoyTmZEOFplWDNOWWtQUkI5LTJTakRHUUdfLXZoZ2dvMmo1eUNiUTBuaTRocllQSWRHTmREWjXSAboBQVVfeXFMTVp0aDVmeVk3bUNwcTlKUUhpWjRVSTh4Q2Y1Sk1aRXZFdWJXU3o5Q2ZiQWgxVkZmMkxoZG9oUlN0ZXNBN0dWQ1hfN1Y3NHU4NjY1ZEIzWU9lMENqMmNoenNZNGhMdkdhLXAyV29FdXNuS1UwenpITkMyU1hhM0lYMVpzSlhOLWxEbTM3TVNyYlBWZktGaVE4WUJoWEZ2enJDeWJQX2tDdTc1bW5YWmk2eXRyTVBTU1NZai1R?oc=5",
+      "description": "Kokapet to Patancheru: How Hyderabad’s Residential Corridors Are Evolving &nbsp;&nbsp; Lokmat Times",
+      "source": "Lokmat Times",
+      "publishedAt": "2026-12-17T13:23:53.000Z",
+      "city": "Hyderabad",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
       "stream": "projects"
+    },
+    {
+      "id": "66e48383",
+      "title": "India Real Estate Outlook 2027: AI-ready offices, premium housing and office demand seen driving growth - Zee Business",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNamFkd3JWbV9heGJCeFFhd25fQUZFSUVERXdKZE1KTFMtOWJnNm4wWlY4VTBFRVZhTGI3RjVldE9jTWY0VXhHQS1wR2lqelhCRl8tbl9DYzRsWU1taC0ybVJLSHNwVTVmYXBvUWtaWmRjTlR2ODhvd3JobXJYSUo2aGQ4OFh3SnotRU5vR1lrMU12ZExZM0xsYlE1eU54a0kzMUVVUE4yZEVoWXVLbG5zY0VXNDR0M2tXbkJtRjl2WFpXWXg2b3djVTN1MHRSNGlvTjh2eEZ3TExmTml4aklhQkdUVWUyX1ZicHJDUkg2Y3JpdkZtcnp3ci1WQ0p0N1FaVDFYc2E1ZFc0cWpi?oc=5",
+      "description": "India Real Estate Outlook 2027: AI-ready offices, premium housing and office demand seen driving growth &nbsp;&nbsp; Zee Business",
+      "source": "Zee Business",
+      "publishedAt": "2026-12-17T11:31:11.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
     },
     {
       "id": "9d135880",
@@ -202,24 +258,10 @@
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNjBXNHhUVGtIb2pyVHp2Vkg2WTA0RjloR2RIYW9vSHhLYTZ3c1BEZmtvbWlNRm5zVHhhN1pNUVVCUEI5YXQxUlZmczUzS19MSURFWjlKLWxFMnFfb2JzV3BLVnZOZzJaYjdtNkF0dFZzRzAxeGFhZWZzbWJXQUd5TEUtQ2Z2RzRSZWczbHZWR0FQYXVvR3VVajdvS2o0S05FN05Ra25EWWlxVVpnMFBKZ3RQclpfMzZNR3JtM1dQUmdhZ0N5WnJFRA?oc=5",
       "description": "Mahindra's Chennai industrial park leases another 41.32 acres to Princeton Digital Group &nbsp;&nbsp; The Realty Today",
       "source": "The Realty Today",
-      "publishedAt": "2026-12-17T05:20:35.000Z",
+      "publishedAt": "2026-12-17T05:30:22.000Z",
       "city": "Chennai",
       "category": "Projects & launches",
       "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "e45f223",
-      "title": "Krisala Developers enters Central Wakad in Pune with hospitality-led luxury housing project worth about INR 1,010 crore - PropNewsTime",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQalE4XzZZQ3BjMnVVUElvOUduQ2tHS21NVlJNT000ZzctOEhJcXg3UXpaNHV5ZWdSRkh5cUhHR3d6dDAwZ1hUWHFYLUNnZU9MVTJISHFMR2VjN2pmOVFGZDRfU1VsMjhHbzctanV0TmlObU9HbFRaNGY2VVBXR0xOSmp5SXRjYk4zbW1xRWJOaW8tUjloOGttbm9DUWtDdlJlTnRXQzR5UVdaRWtmX0RTblNBUm1TOUhnV1hGSm92QnJKaHRHUU9zdU02NjlnQmZxLXowWjdDVWxPZGM1U0hBdVdUdDg5TFpEYVVvOEZCeTJVblRQMFpVcEJjMk8taFdE?oc=5",
-      "description": "Krisala Developers enters Central Wakad in Pune with hospitality-led luxury housing project worth about INR 1,010 crore &nbsp;&nbsp; PropNewsTime",
-      "source": "PropNewsTime",
-      "publishedAt": "2026-12-17T05:15:00.000Z",
-      "city": "Pune",
-      "category": "Projects & launches",
-      "tone": "neutral",
       "priority": "normal",
       "entities": [],
       "stream": "projects"
@@ -269,18 +311,34 @@
       "stream": "land"
     },
     {
-      "id": "989afa77",
-      "title": "REIT Stocks in India 2026 - HDFC Sky",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwbHNhMXp1ODN5Yjg1eS1sNUhQTzdzV1pFMVdOT214T2RSRHkzS2xPN3kzVmJLOTRmdXB0WDVLc1JWSkdCVjdHR0JLaVppTTBKS2ZQR2VqbFMwZw?oc=5",
-      "description": "REIT Stocks in India 2026 &nbsp;&nbsp; HDFC Sky",
-      "source": "HDFC Sky",
-      "publishedAt": "2026-12-16T16:52:41.000Z",
-      "city": "India",
-      "category": "Market & policy",
+      "id": "d038cf7e",
+      "title": "Prestige Estates launches Thane housing project with INR 2,500 crore revenue potential - PropNewsTime",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSXdsZkZDUzE5a0Y0NkM3LWtlOV9CYWVSemhUdDhRalQwTlgzb0RtU3hrdHV6UjM3QmlSLTN6NE9SVlZyMWMtYjdHOTNzR2Z4am55SVpaR1hfR1V5azVQU1dlTXVMZkgzX0pXeDRQTnRBZy1fdGdaUzRqQWdJUDRQVHZNZjFIUUtTYWlRalpCN3g3OFd4ZDQ5aFdRUW9qXzRydjVpZkQ3RW5pOW43ODJEWk5lYTJ0a0dqeHRVTmhJcTE1NmlIdS1VNzh3MmxyZ1lLMDN5bQ?oc=5",
+      "description": "Prestige Estates launches Thane housing project with INR 2,500 crore revenue potential &nbsp;&nbsp; PropNewsTime",
+      "source": "PropNewsTime",
+      "publishedAt": "2026-12-16T18:30:00.000Z",
+      "city": "Bengaluru",
+      "category": "Projects & launches",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [
+        "Prestige Estates Projects"
+      ],
+      "stream": "projects"
+    },
+    {
+      "id": "e45f223",
+      "title": "Krisala Developers enters Central Wakad in Pune with hospitality-led luxury housing project worth about INR 1,010 crore - PropNewsTime",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQalE4XzZZQ3BjMnVVUElvOUduQ2tHS21NVlJNT000ZzctOEhJcXg3UXpaNHV5ZWdSRkh5cUhHR3d6dDAwZ1hUWHFYLUNnZU9MVTJISHFMR2VjN2pmOVFGZDRfU1VsMjhHbzctanV0TmlObU9HbFRaNGY2VVBXR0xOSmp5SXRjYk4zbW1xRWJOaW8tUjloOGttbm9DUWtDdlJlTnRXQzR5UVdaRWtmX0RTblNBUm1TOUhnV1hGSm92QnJKaHRHUU9zdU02NjlnQmZxLXowWjdDVWxPZGM1U0hBdVdUdDg5TFpEYVVvOEZCeTJVblRQMFpVcEJjMk8taFdE?oc=5",
+      "description": "Krisala Developers enters Central Wakad in Pune with hospitality-led luxury housing project worth about INR 1,010 crore &nbsp;&nbsp; PropNewsTime",
+      "source": "PropNewsTime",
+      "publishedAt": "2026-12-16T18:30:00.000Z",
+      "city": "Pune",
+      "category": "Projects & launches",
       "tone": "neutral",
       "priority": "normal",
       "entities": [],
-      "stream": "reit"
+      "stream": "projects"
     },
     {
       "id": "5bc66b5f",
@@ -375,29 +433,17 @@
       "priority": "normal",
       "entities": [],
       "stream": "lenders"
-    },
+    }
+  ],
+  "items": [
     {
-      "id": "2e5a0128",
-      "title": "Mumbai Homes Above ₹5 Crore Record Strong Sales in H1 FY27 - The Realty Today",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNHJyNmZHaDFZeUw5VnFxZHlRakNmeEJvelludmgxd3hUc0NSb2JKbHZEcl9JUzNqTGZJTWFvazVMTlppU1VkNlRVck9YLWVZeUY5cmF2NGZSazRzS1pYLUVRMXg3NTNpbEtEQzM1Zjlud1RPRXFfRUphX2ZoQnlUNTZnLXFZVXJoTF9MSnhMblptN1JYWDJ1aVBfMURxOW1HSGN5MXZR?oc=5",
-      "description": "Mumbai Homes Above ₹5 Crore Record Strong Sales in H1 FY27 &nbsp;&nbsp; The Realty Today",
-      "source": "The Realty Today",
-      "publishedAt": "2026-12-15T18:19:55.000Z",
-      "city": "Mumbai",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "7f0cf776",
-      "title": "Embassy REIT Signs Hilton Deal for Waldorf Astoria Bengaluru - Kalkine India",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS1Q4TzBzemRXWEpTNkRNR05zeFVaekl4NnNkUDJWVlB3bWtxWWRiM3pUSzdUTDJYTFFNZ1B1STF5c1lGZmJwT3JRcXJaemlkVnhGVmZWNWFRUjdsSjFCU1N4dmU5QVhiNEM4ZENRZXJPMkhuS0dyUVlNX2VFNFJKVGNCMU5BNFlfQklSTGpLX1pUUEVhQTg0OFhmNTFxS0ZsUXFkYnhrSXY1NnFaRkxqdk1IQ1EyV2kt?oc=5",
-      "description": "Embassy REIT Signs Hilton Deal for Waldorf Astoria Bengaluru &nbsp;&nbsp; Kalkine India",
-      "source": "Kalkine India",
-      "publishedAt": "2026-12-15T12:24:00.000Z",
-      "city": "Bengaluru",
+      "id": "e4fa46",
+      "title": "REIT Distributions: Tax Rules in India - HDFC Sky",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMmdCa3hVbkpWUFRCQldqajlkUWcwYmxoVXcxSDJQMmY3Vi0wUFZVazlSUGZVejdWSl81bGt4blBhZkExYmhOVEF3ODRTR1Z5eDJKQkZlNVFmLUtROUtnNlFOeWdZOWFpaUNQcUFmY2JZWm11UGJXb1VMOHlxQ3NaWA?oc=5",
+      "description": "REIT Distributions: Tax Rules in India &nbsp;&nbsp; HDFC Sky",
+      "source": "HDFC Sky",
+      "publishedAt": "2026-12-18T04:54:20.000Z",
+      "city": "India",
       "category": "Market & policy",
       "tone": "neutral",
       "priority": "normal",
@@ -405,37 +451,63 @@
       "stream": "reit"
     },
     {
-      "id": "948c88e9",
-      "title": "Maharashtra pays ₹2,135 crore advance for MTNL land in Borivali affordable housing project - ET Realty",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNLTBSQnAtT0ZqTzVIdEI0UExrN1Qxa2MwUk8wMjYweHdXMGtOSkQ0cXpRYWNOQ2RSWXhRN1lnaWdUWG04WlBUUFFFVGNxemtmUHFwWWJfOE1DcV9BbzJveE5wTVhjd2J1TVRYOUZuaDhpWjR0MTczTmtVMFk5aTY4aXpyRWRUUWVYRXo3bDBkakNaaTFQc09SRGNEUHdLdE9iWXZFVC1XLVFRUVdWM0JQb3VvVEw0dmFKUGgyRUhkNTdhQ1dSc0tyRUFCaUNyODFteXlod1A2ckh3WHVQcVdlVk9TOGo1d3ZCSUxCY2ltVkLSAfYBQVVfeXFMT0JtNDBORURTQjIxeTlsRXZxQ2Z0NXRJWkE2LXk2ZC1LbV9hdlN6LTJZMlVlbGJxVmdzc1ZuVmtyLWh4Q2JZZk1TbGRjOVRJUXpRcnVkdnZGcExSWWtDUW5UU0RWR2RTRmpzeUlXOWRnZXdSb3ktdVlnQUJRelpvMkhrMXdsQkJ6Wl9mVmd2aFdxZ3pPRTg3NUpCMjl2dkRiVlV3RlZ1emxOOWVyWnZtODMtZ3dMXzkwQXdieUlod0pPMi1Ca1NWQmowQnAzeHRwLXYyOUUwTUR1MHBWU0lyRjQybXctZDY5YUVidEUxaWtpM1F3X25R?oc=5",
-      "description": "Maharashtra pays ₹2,135 crore advance for MTNL land in Borivali affordable housing project &nbsp;&nbsp; ET Realty",
+      "id": "1327893d",
+      "title": "Bengaluru: GBA to use drones to check building plan violations as Nambike Nakshe 2.0 launched - ET Realty",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUVF3a1FfbUNEUDRWYjRCZEhtdmNIT0tTcm5MMkpjZGt0Tk45bGtTYkNPTms5Y19oUkJCWmhfUVpwMDN1QW5XNEtiR0YtXzcyX3ZHY014S0pkTXRaZ3dyREplN3Zqb0tLVEZYVkM4bDRtLVJNbHBfOHZVanRSeDlWN255bmI4d2JPSDJhLWttTU1yeHRvWTh6aHVmbzlUX2lhSTRUMG5jU2ROOE9QU29vQ0RjSVJ3T1RVQWQzWVhNWTM2LVBySzhabEtFME1USWdSbnJtYzJFc0VZU1lMTmlnN00xdnhGY2RycGFUbFBqRk9QdGNs0gH6AUFVX3lxTE5ibjB6UXdZc1NNLWkzWE5sUjlfTlZQVnV2cnNfbjJyY0dCbmFLZ25SZVZtNGsxSzduQzBvNGZfSmpONzZ0UVJWWkNIYU9oV0hnNnJJYmNSazZHVGpqM29wdlQ1VlM4UWQ5eEZ2UDZuU1F0VHhaQUVrZVE0OWk5V2o0dUpnNlM1YTdyS3JucHFSM3FaekVkZmNEZVFCeEpZYVk0dWF1X2x1dURWX2loWkpqYkJXSGxmOVlzamw0dU44Ty1XaHBTYmVHMllSbU1raGlrVmNwZkpMUmh5ZXRnb00yaEVNaU56RFJTemlfaW1DaTZhbHB2RGxhTGc?oc=5",
+      "description": "Bengaluru: GBA to use drones to check building plan violations as Nambike Nakshe 2.0 launched &nbsp;&nbsp; ET Realty",
       "source": "ET Realty",
-      "publishedAt": "2026-12-15T12:18:04.000Z",
-      "city": "Mumbai",
-      "category": "Land & acquisitions",
+      "publishedAt": "2026-12-18T03:38:29.000Z",
+      "city": "Bengaluru",
+      "category": "Projects & launches",
+      "tone": "negative",
+      "priority": "high",
+      "entities": [],
+      "stream": "projects"
+    },
+    {
+      "id": "850d6ede",
+      "title": "Blackstone-Sponsored India REIT Buying Mall for $106M and More APAC Real Estate Headlines - Mingtiandi",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNclMyODAwb0lVeW9qMm9WelpnVFhTR21EWDBGMEQ3U0hfaU53U0p6U0J3c256NUFYMFlRTnJHdUl0eXhzSXVFSVdsT0xJcUJtcE81cGlvWVpjMzdIR2F2bkpIWEFTdjBTSzE5MkJaQkt5SEJDZEtIUWNQbDBnZFFVVmYtY0hsQ01PcWZIUjA2Sjg3di1sUzJzOEwxWGM5cXJNY0o1dzNqa05CTzQ?oc=5",
+      "description": "Blackstone-Sponsored India REIT Buying Mall for $106M and More APAC Real Estate Headlines &nbsp;&nbsp; Mingtiandi",
+      "source": "Mingtiandi",
+      "publishedAt": "2026-12-17T13:57:46.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Blackstone Real Estate"
+      ],
+      "stream": "reit"
+    },
+    {
+      "id": "10cfae06",
+      "title": "Kokapet to Patancheru: How Hyderabad’s Residential Corridors Are Evolving - Lokmat Times",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQanR1N0c4VFlteDdDOTRkeDYtdVRVam1OSTFMWDVhY1FmYWVkYmR3VnkxUnVoZ1lZY2pHVmprd0pjV1FONm95MmExZEVTWFFNUGdrbUpHekJCaXdXTVd0eHB5c1h0cUZZVWF6RndqUUpkN2hGU2pKV0EtTWdjSVoyTmZEOFplWDNOWWtQUkI5LTJTakRHUUdfLXZoZ2dvMmo1eUNiUTBuaTRocllQSWRHTmREWjXSAboBQVVfeXFMTVp0aDVmeVk3bUNwcTlKUUhpWjRVSTh4Q2Y1Sk1aRXZFdWJXU3o5Q2ZiQWgxVkZmMkxoZG9oUlN0ZXNBN0dWQ1hfN1Y3NHU4NjY1ZEIzWU9lMENqMmNoenNZNGhMdkdhLXAyV29FdXNuS1UwenpITkMyU1hhM0lYMVpzSlhOLWxEbTM3TVNyYlBWZktGaVE4WUJoWEZ2enJDeWJQX2tDdTc1bW5YWmk2eXRyTVBTU1NZai1R?oc=5",
+      "description": "Kokapet to Patancheru: How Hyderabad’s Residential Corridors Are Evolving &nbsp;&nbsp; Lokmat Times",
+      "source": "Lokmat Times",
+      "publishedAt": "2026-12-17T13:23:53.000Z",
+      "city": "Hyderabad",
+      "category": "Projects & launches",
       "tone": "neutral",
       "priority": "normal",
       "entities": [],
-      "stream": "land"
+      "stream": "projects"
     },
     {
-      "id": "c3364b79",
-      "title": "Puravankara launches Purva Parkhill in Mumbai's Pali Hill, INR 2,700 crore luxury redevelopment project - PropNewsTime",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSG9qTVF5SjFyOEdwb1FQdENVdEdGTzdxZGZGZVJPc204UGJSSjJCb1UwLTVxcHRYNVNKX1d1QXYzMGpsX18yejZHMUpSbmF4QzFxSGEtSTJtZ0M4VkhMSmw5cVBlOEV0cDNpX0lJNV9GY1V3S01ZUXZjcGtQeGsxaGZkZzdfY00yVjlMWmQzakxERGgwRzc2Sm10QUY3YzhINEstMENFVGxveWVoSWJPVXNKMExSNGpES1RXcmRBOGFnbEUxakVuXzFXN056ZHpNbVdsODZpV0pBNXJMLU5zTF9BUXFSTE0tM3c?oc=5",
-      "description": "Puravankara launches Purva Parkhill in Mumbai's Pali Hill, INR 2,700 crore luxury redevelopment project &nbsp;&nbsp; PropNewsTime",
-      "source": "PropNewsTime",
-      "publishedAt": "2026-12-15T11:19:14.000Z",
-      "city": "Bengaluru",
-      "category": "Projects & launches",
+      "id": "66e48383",
+      "title": "India Real Estate Outlook 2027: AI-ready offices, premium housing and office demand seen driving growth - Zee Business",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNamFkd3JWbV9heGJCeFFhd25fQUZFSUVERXdKZE1KTFMtOWJnNm4wWlY4VTBFRVZhTGI3RjVldE9jTWY0VXhHQS1wR2lqelhCRl8tbl9DYzRsWU1taC0ybVJLSHNwVTVmYXBvUWtaWmRjTlR2ODhvd3JobXJYSUo2aGQ4OFh3SnotRU5vR1lrMU12ZExZM0xsYlE1eU54a0kzMUVVUE4yZEVoWXVLbG5zY0VXNDR0M2tXbkJtRjl2WFpXWXg2b3djVTN1MHRSNGlvTjh2eEZ3TExmTml4aklhQkdUVWUyX1ZicHJDUkg2Y3JpdkZtcnp3ci1WQ0p0N1FaVDFYc2E1ZFc0cWpi?oc=5",
+      "description": "India Real Estate Outlook 2027: AI-ready offices, premium housing and office demand seen driving growth &nbsp;&nbsp; Zee Business",
+      "source": "Zee Business",
+      "publishedAt": "2026-12-17T11:31:11.000Z",
+      "city": "India",
+      "category": "Market & policy",
       "tone": "positive",
       "priority": "normal",
-      "entities": [
-        "Puravankara Limited"
-      ],
-      "stream": "projects"
-    }
-  ],
-  "items": [
+      "entities": [],
+      "stream": "reit"
+    },
     {
       "id": "d038cf7e",
       "title": "Prestige Estates launches Thane housing project with INR 2,500 crore revenue potential - PropNewsTime",
@@ -633,6 +705,20 @@
         "Brookfield India Real Estate Trust"
       ],
       "stream": "reit"
+    },
+    {
+      "id": "d3f68807",
+      "title": "Lancor Holdings signs JDA for 108-unit Chennai project; CMDA permission secured - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdHF4ZGhzUXNoTlhZRDR5NWdvRTJBcVZTZFk5YWo0aFVsTml3ZHNXM0x2R21LWk1CbjJ0NHRfVGVBUnRQdUVVVXE5YXQ0TnVSMkZoN0kzWFRhYXQ3SHF4UFdnXzNUU0tLMlo1YXRzRC0xOUs1TnE0Wk1RTXhWcXpBY0RZRU1fNE9hN2I2T21rRGtWLVppOExZZ1JQT1NGb1dsQWt5a0FsRVROTjBFUjhyWXh1Ui1yZl96d2UtOEtjcnpVNDA?oc=5",
+      "description": "Lancor Holdings signs JDA for 108-unit Chennai project; CMDA permission secured &nbsp;&nbsp; scanx.trade",
+      "source": "scanx.trade",
+      "publishedAt": "2026-12-16T07:50:17.000Z",
+      "city": "Chennai",
+      "category": "Approvals & regulation",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "policy"
     },
     {
       "id": "2e5a0128",
@@ -866,6 +952,20 @@
       "id": "4fccfb50",
       "title": "Leap Right Ventures Puts Comparison, RERA Checks and the True Cost of Ownership Ahead of the Sales Pitch for Bengaluru Homebuyers - The Tribune",
       "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPRHZEVFFRLTNoMUg2eXVINnNUbjZvR1lCSF9YaEY1N0g0LW1NVnVvY05kMy1oQ3BZRldaN1Nxa0k5dk5HRXFZN0laU1I2NjR4MUZnRGJzMzFpM0tQajVQNFR1clJRc2tGa3BDbW1iX3Z5blowUGh6T1A0c1JsSzVmbEZWbjRwYWViWFRrMjhFNm5xbmNlZlgxUDJtMnV5RjVjUUJXX1ZZRS1fTXdVcXdzczgzWHJsUEoxVGVrVERnTi0xNDlCVjZHNGFCaEM0cDZzdGRPZG1rSGw1Z1pYTnVLVU1EMEthdWRDZkVHQV9lZWgyaEw3Nm1rRkRwZnBiMlJLc3lNUXBDcFZqS3o3bC1iQnVqbDc1TWtwa09KRThPTzVjZ9IBogJBVV95cUxPRHZEVFFRLTNoMUg2eXVINnNUbjZvR1lCSF9YaEY1N0g0LW1NVnVvY05kMy1oQ3BZRldaN1Nxa0k5dk5HRXFZN0laU1I2NjR4MUZnRGJzMzFpM0tQajVQNFR1clJRc2tGa3BDbW1iX3Z5blowUGh6T1A0c1JsSzVmbEZWbjRwYWViWFRrMjhFNm5xbmNlZlgxUDJtMnV5RjVjUUJXX1ZZRS1fTXdVcXdzczgzWHJsUEoxVGVrVERnTi0xNDlCVjZHNGFCaEM0cDZzdGRPZG1rSGw1Z1pYTnVLVU1EMEthdWRDZkVHQV9lZWgyaEw3Nm1rRkRwZnBiMlJLc3lNUXBDcFZqS3o3bC1iQnVqbDc1TWtwa09KRThPTzVjZw?oc=5",
+      "description": "Leap Right Ventures Puts Comparison, RERA Checks and the True Cost of Ownership Ahead of the Sales Pitch for Bengaluru Homebuyers &nbsp;&nbsp; The Tribune",
+      "source": "The Tribune",
+      "publishedAt": "2026-12-14T08:23:28.000Z",
+      "city": "Bengaluru",
+      "category": "Land & acquisitions",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "land"
+    },
+    {
+      "id": "d20bf1c3",
+      "title": "Leap Right Ventures Puts Comparison, RERA Checks and the True Cost of Ownership Ahead of the Sales Pitch for Bengaluru Homebuyers - The Tribune",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNNmh1Nzl5cjFyZXJ3eV95WVVobVdxdU5oMDU4UVM3THBKd3BWcE5hYWthaVZrV3M4YlNNRmJfbXptekl4S09Lbk1EMVh2ZFlSaThrNURwVGNTc3p6NV8tVi0tcXBpdXRDSjk3dWpSTFc5NWI1SUtxWVNWekJGMVkxWDlyOWpuYjRkZlpmRHVOMXBXMGNUTDRISWdHdDRWMXEyUWZ6aTlGOGZCU3ROZklBcjVnVWhZOXBsaW5mTm5KcC1pdGFlaE5zclBuZEhmMThIazZkWXd6S19fWDlZV2hJYTM0RGVLNFZNWkZabHNjWjVoTG9UN25BcnZ6X1BfV09OSGfSAYYCQVVfeXFMTlRtYTZDMGVTYURRWnRoV0QzLUc2WDJhVTZfdHpYWm1kZUhGM0FJTGNSZXVuQzJZU0dBNXdzUTVUd2Z2RjBPUnpBVi0tYUp4S3FwNGYyUU1PVC1wNElOS2s0UnpXS2JlejgzWDF0Rlpicmx3ZHhKazJRZWJKRWFLajFqcmo3Tnh1V3EzclVtTnREUFpMb21fTGdPdktYNFZUbkVvSDF3Wl94dzliY2JEX2pweE1qSzhZajVUU3B1bTF6aHRpbDZyYlp2cHdybUdNLVNBYW9DV3l6Ukw3a2pQZzlsamRYWm1JMW1rbmJmM2I1X1ZjLVJfbEg2MmlvSzdQTHFJR0lBZw?oc=5",
       "description": "Leap Right Ventures Puts Comparison, RERA Checks and the True Cost of Ownership Ahead of the Sales Pitch for Bengaluru Homebuyers &nbsp;&nbsp; The Tribune",
       "source": "The Tribune",
       "publishedAt": "2026-12-14T08:23:28.000Z",
@@ -4231,172 +4331,6 @@
       "priority": "normal",
       "entities": [],
       "stream": "reit"
-    },
-    {
-      "id": "62f5ba92",
-      "title": "Baner Pune: Locality Guide, Property Prices & Connectivity 2026 - Pune Mirror",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1URGJPLUpYdmkyZDdoQTBzbUdGQTkxUTNIdnhDbzhYVktScmY5S1gzT2hRSGE3YXZkVHVFSHVCYm5GUDJSVXpxQUdyY2E0NUh1Z18xUW11Q25CbkdBbGM5eVJVellyV1BWbFgtU1liZnROSTU5TU53?oc=5",
-      "description": "Baner Pune: Locality Guide, Property Prices & Connectivity 2026 &nbsp;&nbsp; Pune Mirror",
-      "source": "Pune Mirror",
-      "publishedAt": "2026-11-18T06:27:08.000Z",
-      "city": "Pune",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "58bc8367",
-      "title": "Godrej Property Penalised, From Haryana In North To Chennai In South - www.inventiva.co.in",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWFNidU1salhvQ19LTEgxX1VkU2dPVVdvSlF1YTlQamlNYTY1SnllaFQzX0pCdkcydEJhdUFPMGdFMFdGZlVGdDh0NWZrY3lJR2dZTmo2Y1lSWk5DbWdhYXVVaHlSdkE4U3VnaHNaN3IyM2wtblV3eGtfV1BrLWlxb2J3YUJ1dmh1VWZXTjgyMFJzZWNmTGxKa1pnYWpza1o2dk95UXpn?oc=5",
-      "description": "Godrej Property Penalised, From Haryana In North To Chennai In South &nbsp;&nbsp; www.inventiva.co.in",
-      "source": "www.inventiva.co.in",
-      "publishedAt": "2026-11-18T04:38:43.000Z",
-      "city": "Chennai",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "56f3be0f",
-      "title": "K Raheja Corp inks joint development agreement for 165-acre township in Mumbai region - ET Realty",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNYkJMbVpuSGNvSHJKSzk3V0lBMTJGVUhSMGgyTjhQX2Ffb2txYklka2VOSll5WVJTRHpkY0JEaGU2c1I2V0hHZER6cm8xTVlmQjl3ZFp6dkE4WXpYcXdmd1pla2ZYMmZMQXcwZFk3UzY0NFV3aXl6NTZaRk1kYUxBUFNSTVZFb3BaLUg0X0R5dzdIc05kLU1tZnVnTDVxZFRyN2RuMTVGWnVXVnJucHc4ems1Y3FveV9jZGw3dlVPdHJkNEI2MmJXdnRvSDVhQnpxZDNCY2hsbnNvNEpUN1JHRlUwLUpJWXVB0gHuAUFVX3lxTE1MY2hGWF95UkI2SXFGdmRHR0pBazFCOGxvY2N2ZllfODBJRnZBdl95c1BlbjJsc2hMQUhPX0lzZm1HaWYzSWNwSm84Uy1qUmtyVDU1bGZtVVN1bWZpN01YWTl6OTlSM01fMUU1OUlPcS1xMWIySzBUSUNYQ1J4YlRuNFhhY3JPQzdDT1U1aVlSRHlOVVd0dS1ReXJaZWsxSDEtMUFMOHVHZXMwQVN0Rm44SlVNaGh2TDlBQWw3NkR0d1VGUWJRUjhzSXAwLXNrcjVRVERVeks1TUhXYXdkZ0o5Yk80UVZtbmZ4ZktqYkE?oc=5",
-      "description": "K Raheja Corp inks joint development agreement for 165-acre township in Mumbai region &nbsp;&nbsp; ET Realty",
-      "source": "ET Realty",
-      "publishedAt": "2026-11-18T03:49:10.000Z",
-      "city": "Mumbai",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [
-        "K Raheja Corp"
-      ],
-      "stream": "projects"
-    },
-    {
-      "id": "304d0718",
-      "title": "Raheja arm inks deal for 165-acre realty project - The Financial Express",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOHBfOG1VemFKZFRTcEwtbEtpakFxSXFjRW8zakpSMG9rVm0yT0ZRNUxITVdUNGJVaEN3VHpBMTg2d1pud25paVo2TlpoNzlyTm0tZFhGSXZRZVRWLVJNdmRNajdhZ0w3RWllOGdhR01sWjZIeWhFNjVyZG5hUV9rcHBreFBYU0IyYW1xSE4zQjRvRk5OZzBvZ3ZzWjFUbEVmTkc1RHU1VdIBrgFBVV95cUxPcWprTkh5N1N0SWNDWTluVVRPVWxPaDU1Z3AxdDVPaHJNM3pnakFMcDZyYU1wQTRGVVkyY21jdElSN1RVSE94Zk90RXVNNGhDeHdjTElyMjRPMU1HRmFWdEJrRmR5RF9VRGZBdURBWFlUUi1tOFpRdmJYLV9CLXJlbHByUXN1SHNsbUI3TlFaT1FvR09OSlVoajlXb0tsUWlRYlNSRG1GWlV1V21rX3c?oc=5",
-      "description": "Raheja arm inks deal for 165-acre realty project &nbsp;&nbsp; The Financial Express",
-      "source": "The Financial Express",
-      "publishedAt": "2026-11-18T00:13:57.000Z",
-      "city": "Mumbai",
-      "category": "Land & acquisitions",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [
-        "K Raheja Corp"
-      ],
-      "stream": "land"
-    },
-    {
-      "id": "fdbe089b",
-      "title": "Signature Global enters Mumbai market with 475-acre land buy in Raigad - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdTNGMnlwUE40ZDBlckNmV1JzYnNCaTNUZUdnMm1ETXgzdXdvcVFKSVdrYXE3ZlVsVDRxaHJtZ0wteXl5RUhwLWNvdXdxbDE3VTVWMUk4OWZ1Qjg0bVBabWJtMWVmWWdlcXQwcmNkVi1wYTBfa2M2akVubUowQkx0NHFWeWxDQlpOMWcwUnhad1RLaGVfckRCTmRZTkdKUDFpUGhWTk5TN0tOVDFMRU9za1R5SzdONHVOdUlXLUw0ZUVRd0IwNVZvU1dENDRIX2lXd2psUWJB0gHbAUFVX3lxTE8wVDVfenV6Mjd4Z0h4SDJnTDRJRjNLRTA5MWkxZTFrUVJ0SzdUTVN4VmZGRnYwVUc5aEVhMzFDY2szTll2NlEyZ2hndnRYSUszRjB4MlRYNHlwcVZfczdxSDl5OWJ4c0lPQ1lrWXg4MGt5Zy1FejR4TXJnQTAxZWJaeThZWGl5Z1c4VDVkWDdpaXVPcVBOTlRWbk1UR0U3SnRwSDRpVFc1U1JIYmdUR1ZvblR5WjBFT2pUWURDY3lRYjJ3YTB4ckJtams4b1REWkM4RmZtZ0QxbnZhaw?oc=5",
-      "description": "Signature Global enters Mumbai market with 475-acre land buy in Raigad &nbsp;&nbsp; Business Standard",
-      "source": "Business Standard",
-      "publishedAt": "2026-11-17T19:17:00.000Z",
-      "city": "Mumbai",
-      "category": "Land & acquisitions",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "land"
-    },
-    {
-      "id": "5b48f05a",
-      "title": "SEBI’s Depository Receipts Framework For REITs And InvITs: A New Route For International Capital Into Indian Real Estate - Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOaVItX0FnRVBnTzRhbS1SbDFUUDNKQloxTEZZRklCRGJLRW9WRHZ5S3d0OXVISWZ1T19iTHIxU0hVeFItYUFJVVFYNVNidFpJWDRCTVpsUy1IQW1uYk1nckJCZTJsaE81X05wX01ib3hFSFoyWWFxc3A0LVE1QkhkVTZFbW5QX1JQeHVSZExPRU1MV2RRQ0VEQ1pDT0Q5M1hCS3l6LWR4ZGYtNHNOeGZiSnhDTERHUGhUdk5welQ3N3hIZU9nanNLdXhIR2xkX25ua244QmFkQ1NvZDNzU3FabTRtVWQyd0dDR0t2Z2xTdms2M1pBRkV2YjIxZmk4elFBdkVSd0libFBwMkh5b2Jz?oc=5",
-      "description": "SEBI’s Depository Receipts Framework For REITs And InvITs: A New Route For International Capital Into Indian Real Estate &nbsp;&nbsp; Legal 500",
-      "source": "Legal 500",
-      "publishedAt": "2026-11-17T15:23:04.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "a7c53c3b",
-      "title": "K Raheja Corp inks joint development agreement for 165-acre township in Mumbai region - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQY25UeEJvZDNqV29BSzhVcGJCYUstVlo3RzlJQ2lCNEV1T3lyTDR1S3hqbWNqUHR2Y256UzUtNklwdVQ2MWZkTmJneHRUYTAzMVRaWTVLcnh3elFfanFibnNCR1RiWGhCbXpVNkthQXpLVmhxbVhVdzNmbXdENHIwbFlUNGVUUGNYTWdMSU9jY3c3bmR3bjRScTNDRjlUamppUWRNdksyX0xkc2NDNkRodjhZWWoxT0RhSkFyVWhiQ2dLUEU1eGs0SW5KekJlUVVsR2gxUF9sS0VHejJIQ3ZMUEtpWHFpQU5kNVpabnZVd0gtMTNnbEM2WWxPVGp6RHJVT29CbV9lc0Q2WWPSAZACQVVfeXFMUHpUZUp2dUNmbzlvMngyQkJ1NkdNajBDY29ZOV9kRUJlX3ZNazBzQkhKdURjbFRkYkJZTjVlQ0ZkZjJmWWNwZWtoazRGMlpIUG4yM2RTR3JsM0s2WWxJNEtCRDh0MlhfRnUyT2RjdnRBWlcxeFlNeXpvMG9DcmdXa1phUVNwQnhzd0VrLTMwdFhRUG9EUzNVUXRzbnBFalVuNGJkQ2tlUGZNbk55Mm1nejIwTHpJQXprU0llTy1wblZYZTQ2ZGtXalU0TnpzVDFhWVZmOGdoX085bDMzdDBnMXhGZXdwM3YyVHMzTnBqVjZMWHk4bmxEeS1aOWN3TWRGSEdwSHlNLUNiTkFqZDM3ZnI?oc=5",
-      "description": "K Raheja Corp inks joint development agreement for 165-acre township in Mumbai region &nbsp;&nbsp; The Economic Times",
-      "source": "The Economic Times",
-      "publishedAt": "2026-11-17T14:33:25.000Z",
-      "city": "Mumbai",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [
-        "K Raheja Corp"
-      ],
-      "stream": "reit"
-    },
-    {
-      "id": "87047c4b",
-      "title": "Prestige Estates Plans Rs. 45,000 Crore in Project Launches Across Six Markets - The Realty Today",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaFE1V3pqM1hyRG54QWhrTGhIV2tIc3dDNTl5bVdOQWNYZWJxRHpEZkpaVkZrTzlWWU1XT3dSZ2xKdFB1UWtXWU9GdGdSMVZSNXVJVUlmaEVkTEpFeUZmb2w5UmNoUEpQS1QxYU0zQk5Vd1lzenBIWGJPMDZWU3BzN2F0dkltTHdmaXMyOTVOdnZCaWxYNWJIWWJBTzZmdWtpZmdYcXlfMkFtclQzZ0MyNGhlbURmVlZBT05Mag?oc=5",
-      "description": "Prestige Estates Plans Rs. 45,000 Crore in Project Launches Across Six Markets &nbsp;&nbsp; The Realty Today",
-      "source": "The Realty Today",
-      "publishedAt": "2026-11-17T13:10:44.000Z",
-      "city": "Bengaluru",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [
-        "Prestige Estates Projects"
-      ],
-      "stream": "projects"
-    },
-    {
-      "id": "84040723",
-      "title": "Meesho CEO Vidit Aatrey Buys Bengaluru Villa Plots From Byju's Family for Rs. 83.81 Crore - The Realty Today",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdm9IOHpsMlNWUkVRTXFoY0Znc1FXX3N0ZkphbUlwcE9lSlgzSHdSUkhMcDN2d2EwWUQ3d0xVeXlVV21Tbm1vNG5OUmR1LUtjZC1EVzBFV1dGVVdPS3hXakN3ZzR4S1pLQlg5REU2ak95eVBuRFpkSTJOaDFPTzV4MHllOHBPemVhYl9FYmpPdFBLTHlPcTExTWpnelJDekwwZEhoUGEwZTF3ZklIdTNpLVBsYVBTRVhYMGRyV2M0bmF6YS1xc1lYSzFR?oc=5",
-      "description": "Meesho CEO Vidit Aatrey Buys Bengaluru Villa Plots From Byju's Family for Rs. 83.81 Crore &nbsp;&nbsp; The Realty Today",
-      "source": "The Realty Today",
-      "publishedAt": "2026-11-17T12:29:57.000Z",
-      "city": "Bengaluru",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "6574fe9b",
-      "title": "K Raheja Corp inks Rs 956 crore development deal for 165-acre Panvel land - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNb2E0WkZQRFgtT0xGVjZRaFFEdmVZNENJUTJsQ2dMUnlLZnNrZU5TYm5PbEtGeDFNZjUzc0FWbFM2aG8tLXJvMlF1dGFLcDA4V1ZranB5NG15VGhZQ1BJb0owdlgwcXFFZ092WjdMcVVJS0ZhbkZrTkR0dlAxWkIzYS1CbldvU2RoRUVwSVdrWnNxc2t4M1BwZUR0NjhaaHBkTEJzOTVidDFHLUdDSDBUUGtIYjZWb1VJSkZUM1pFNkdEMmJTVmRPd1hGOExQazRJRXJXV3lLQnN1Z1NCVEtLd3dlbVhURy1KV3lYUlVmRU9FLUs4VHZkbG9ZWdIBgAJBVV95cUxPd0RBOWk5dlQ2YXBTX0xWUXd0NmczLXFWOFJHNG5UY0xfcnRYejBTeDhqaVQ3ZkxIcnRnWUx2ZHdjMW9qR2lKNGIxM25RVzE2LVh5ZXFUQmZLNFdWR2h6MU9YSmFNQlc5RDZXd0VjY1JNaC1zRUVBeDNvM2Ffa0RUSFp2QXFFMmx1Y1RYVllDMjdqOEVKdlpCbnRfaE0zNlRDYXVGVzJtTDNUSC12VnY3VXRVQ1RkVTl2RFVoTGFjMTBDT3pwZ201WkpVY1ZoRGk4MmZDSEVvUWtpRmp0dzR5MEgwR0tnNDVXc0NLVFdjaXZVMkNCSWdFMF8xQkdjZTlL?oc=5",
-      "description": "K Raheja Corp inks Rs 956 crore development deal for 165-acre Panvel land &nbsp;&nbsp; The Economic Times",
-      "source": "The Economic Times",
-      "publishedAt": "2026-11-17T10:48:40.000Z",
-      "city": "Mumbai",
-      "category": "Land & acquisitions",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [
-        "K Raheja Corp"
-      ],
-      "stream": "land"
-    },
-    {
-      "id": "fb234996",
-      "title": "K Raheja Corp inks Rs 956 crore development deal for 165-acre Panvel land - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPd0RBOWk5dlQ2YXBTX0xWUXd0NmczLXFWOFJHNG5UY0xfcnRYejBTeDhqaVQ3ZkxIcnRnWUx2ZHdjMW9qR2lKNGIxM25RVzE2LVh5ZXFUQmZLNFdWR2h6MU9YSmFNQlc5RDZXd0VjY1JNaC1zRUVBeDNvM2Ffa0RUSFp2QXFFMmx1Y1RYVllDMjdqOEVKdlpCbnRfaE0zNlRDYXVGVzJtTDNUSC12VnY3VXRVQ1RkVTl2RFVoTGFjMTBDT3pwZ201WkpVY1ZoRGk4MmZDSEVvUWtpRmp0dzR5MEgwR0tnNDVXc0NLVFdjaXZVMkNCSWdFMF8xQkdjZTlL0gGAAkFVX3lxTE93REE5aTl2VDZhcFNfTFZRd3Q2ZzMtcVY4Ukc0blRjTF9ydFh6MFN4OGppVDdmTEhydGdZTHZkd2Mxb2pHaUo0YjEzblFXMTYtWHllcVRCZks0V1ZHaHoxT1hKYU1CVzlENld3RWNjUk1oLXNFRUF4M28zYV9rRFRIWnZBcUUybHVjVFhWWUMyN2o4RUp2WkJudF9oTTM2VENhdUZXMm1MM1RILXZWdjdVdFVDVGRVOXZEVWhMYWMxMENPenBnbTVaSlVjVmhEaTgyZkNIRW9Ra2lGanR3NHkwSDBHS2c0NVdzQ0tUV2NpdlUyQ0JJZ0UwXzFCR2NlOUs?oc=5",
-      "description": "K Raheja Corp inks Rs 956 crore development deal for 165-acre Panvel land &nbsp;&nbsp; The Economic Times",
-      "source": "The Economic Times",
-      "publishedAt": "2026-11-17T10:48:00.000Z",
-      "city": "Mumbai",
-      "category": "Land & acquisitions",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [
-        "K Raheja Corp"
-      ],
-      "stream": "land"
     }
   ]
 }
