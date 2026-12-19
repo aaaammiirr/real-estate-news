@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T08:36:52.935Z",
+  "generatedAt": "2026-12-19T08:18:53.434Z",
   "timezone": "Asia/Kolkata",
   "provider": "Google News RSS public search feeds",
-  "itemCount": 265,
-  "todayCount": 17,
+  "itemCount": 268,
+  "todayCount": 8,
   "streamCount": 34,
   "successfulStreams": 34,
   "note": "Public web news discovery, not a complete record of all online or offline information. Tone and priority are keyword triage labels, not verified conclusions. Review original sources.",
@@ -41,11 +41,6 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
       "items": 0
     },
     {
@@ -71,37 +66,42 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
       "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 1
     },
     {
       "label": "undefined · undefined",
       "status": "ok",
       "items": 2
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 3
     },
     {
       "label": "undefined · undefined",
@@ -136,36 +136,6 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 3
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 2
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 3
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
       "items": 2
     },
     {
@@ -176,10 +146,96 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 16
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 12
     }
   ],
   "todayItems": [
+    {
+      "id": "d1f506e",
+      "title": "Pune: Good News For Senior Citizens As Naiknavare Developers Unveils Talegaon’s First Senior Living Project - PUNE PULSE",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUZJU3F1YzF4dldDSHVHWFpwTi1HelBJdHhQNVAzVXpQUzVzalg0Z2Naa1BWZ3djMUt5a1loSzdrNm1QTnoxT1d1MzBUX3Jvam9FX3FRTHRPUVZFUV9CTXVJdHlXbVlVbFJ0QjF4UXRMd3UxcmhaOVFZajlMQm1lVmhzaHpBWXFfZGNVU3JPTTBXbk1Na191NXdySWdhZkRiQWZrWUl3OVZzUmlEd1N0OHVPX3BvMzZCd0w1SVRSdF96cWFLZE1LUTd3?oc=5",
+      "description": "Pune: Good News For Senior Citizens As Naiknavare Developers Unveils Talegaon’s First Senior Living Project &nbsp;&nbsp; PUNE PULSE",
+      "source": "PUNE PULSE",
+      "publishedAt": "2026-12-18T12:12:15.000Z",
+      "city": "Pune",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "projects"
+    },
+    {
+      "id": "709e7c7e",
+      "title": "Sowparnika Strengthens East Bengaluru Footprint with Sowparnika The Native - The Realty Today",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVC1aMzcxY0NDWUE2Q2RhbmJHZGVsVWJzLVhfbDduRGJra3kteXgyRklUZWlyNS1iT0xELWhxbUg1TC1lTFQ0VDFHOGV5Zy12S1d0bEEybUMyTWZ6VzFiX3pnM1BkM3h1OU91M3J2LXh2NnJhS0lxNGtSUlE0dEUxbVB5STdXUzZ5bWw1ODRrZXVZcjRtN0owT2FTNDVudk1ad3paVDdtZF9aMXhHLWUyb2JxWnc3UkRacmc?oc=5",
+      "description": "Sowparnika Strengthens East Bengaluru Footprint with Sowparnika The Native &nbsp;&nbsp; The Realty Today",
+      "source": "The Realty Today",
+      "publishedAt": "2026-12-18T10:10:17.000Z",
+      "city": "Bengaluru",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "projects"
+    },
+    {
+      "id": "cd3036ed",
+      "title": "Beyond Mumbai’s City Limits, Real Estate Leaders See Redevelopment, Emerging Cities and Infrastructure Driving Growth in 2027 - Prittle Prattle News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRzVMVG5MWlhVZFFqVVN3T1hvX0xDb2ptVXBVbDh1aHRxNDBxTV9fYmxxWXczemlWMXFueTMtZklFZFNFRGVTWGctd1gyazhQVkdLSFpfMXYzOVZ3UzlERmw1MTdET3QzbGxGaW8xeWgxV1VsZ2VMVzZaRUFMd3E2MUo5ZV8xYlF3bnNjY2IzTk51cUZ3ZjZ4Q0RlbUxFYlNOWXJ3enRtaGlsWTAyamNGQ0N5Qmh6WmRD?oc=5",
+      "description": "Beyond Mumbai’s City Limits, Real Estate Leaders See Redevelopment, Emerging Cities and Infrastructure Driving Growth in 2027 &nbsp;&nbsp; Prittle Prattle News",
+      "source": "Prittle Prattle News",
+      "publishedAt": "2026-12-18T09:58:22.000Z",
+      "city": "Mumbai",
+      "category": "Company & leadership",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "companies"
+    },
+    {
+      "id": "92415d16",
+      "title": "Chennai Construction Sector Sees New Projects, Planning Reforms and Infrastructure Push - LiveChennai",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1nNEN1WUMtaWo3UmxkMm5NMFJEdjBHZXk4ZWZNYTlUeG81VGs0SG9DX3RWeTZDRlJPSmN5UHBxb29qUkRqSjdmWVYwVEZPYk5xWTc1M1J1TE02TWN4UXRhTVRmVEN1OEF6LXV6QWlvalVYbWNRRy0zZFpzbw?oc=5",
+      "description": "Chennai Construction Sector Sees New Projects, Planning Reforms and Infrastructure Push &nbsp;&nbsp; LiveChennai",
+      "source": "LiveChennai",
+      "publishedAt": "2026-12-18T08:56:25.000Z",
+      "city": "Chennai",
+      "category": "Approvals & regulation",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "policy"
+    },
     {
       "id": "e4fa46",
       "title": "REIT Distributions: Tax Rules in India - HDFC Sky",
@@ -225,20 +281,6 @@
       "stream": "reit"
     },
     {
-      "id": "10cfae06",
-      "title": "Kokapet to Patancheru: How Hyderabad’s Residential Corridors Are Evolving - Lokmat Times",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQanR1N0c4VFlteDdDOTRkeDYtdVRVam1OSTFMWDVhY1FmYWVkYmR3VnkxUnVoZ1lZY2pHVmprd0pjV1FONm95MmExZEVTWFFNUGdrbUpHekJCaXdXTVd0eHB5c1h0cUZZVWF6RndqUUpkN2hGU2pKV0EtTWdjSVoyTmZEOFplWDNOWWtQUkI5LTJTakRHUUdfLXZoZ2dvMmo1eUNiUTBuaTRocllQSWRHTmREWjXSAboBQVVfeXFMTVp0aDVmeVk3bUNwcTlKUUhpWjRVSTh4Q2Y1Sk1aRXZFdWJXU3o5Q2ZiQWgxVkZmMkxoZG9oUlN0ZXNBN0dWQ1hfN1Y3NHU4NjY1ZEIzWU9lMENqMmNoenNZNGhMdkdhLXAyV29FdXNuS1UwenpITkMyU1hhM0lYMVpzSlhOLWxEbTM3TVNyYlBWZktGaVE4WUJoWEZ2enJDeWJQX2tDdTc1bW5YWmk2eXRyTVBTU1NZai1R?oc=5",
-      "description": "Kokapet to Patancheru: How Hyderabad’s Residential Corridors Are Evolving &nbsp;&nbsp; Lokmat Times",
-      "source": "Lokmat Times",
-      "publishedAt": "2026-12-17T13:23:53.000Z",
-      "city": "Hyderabad",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
       "id": "66e48383",
       "title": "India Real Estate Outlook 2027: AI-ready offices, premium housing and office demand seen driving growth - Zee Business",
       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNamFkd3JWbV9heGJCeFFhd25fQUZFSUVERXdKZE1KTFMtOWJnNm4wWlY4VTBFRVZhTGI3RjVldE9jTWY0VXhHQS1wR2lqelhCRl8tbl9DYzRsWU1taC0ybVJLSHNwVTVmYXBvUWtaWmRjTlR2ODhvd3JobXJYSUo2aGQ4OFh3SnotRU5vR1lrMU12ZExZM0xsYlE1eU54a0kzMUVVUE4yZEVoWXVLbG5zY0VXNDR0M2tXbkJtRjl2WFpXWXg2b3djVTN1MHRSNGlvTjh2eEZ3TExmTml4aklhQkdUVWUyX1ZicHJDUkg2Y3JpdkZtcnp3ci1WQ0p0N1FaVDFYc2E1ZFc0cWpi?oc=5",
@@ -251,88 +293,16 @@
       "priority": "normal",
       "entities": [],
       "stream": "reit"
-    },
+    }
+  ],
+  "items": [
     {
-      "id": "9d135880",
-      "title": "Mahindra's Chennai industrial park leases another 41.32 acres to Princeton Digital Group - The Realty Today",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNjBXNHhUVGtIb2pyVHp2Vkg2WTA0RjloR2RIYW9vSHhLYTZ3c1BEZmtvbWlNRm5zVHhhN1pNUVVCUEI5YXQxUlZmczUzS19MSURFWjlKLWxFMnFfb2JzV3BLVnZOZzJaYjdtNkF0dFZzRzAxeGFhZWZzbWJXQUd5TEUtQ2Z2RzRSZWczbHZWR0FQYXVvR3VVajdvS2o0S05FN05Ra25EWWlxVVpnMFBKZ3RQclpfMzZNR3JtM1dQUmdhZ0N5WnJFRA?oc=5",
-      "description": "Mahindra's Chennai industrial park leases another 41.32 acres to Princeton Digital Group &nbsp;&nbsp; The Realty Today",
-      "source": "The Realty Today",
-      "publishedAt": "2026-12-17T05:30:22.000Z",
-      "city": "Chennai",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "3c58491d",
-      "title": "REIT Nexus Select secures Rs.1,080-Cr loan - Venture Intelligence News",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVFRtZ19TUV9UOWx2VmJFVUF0ZF91RkUwZlA1QlhIZ090Mm5Ca1haMmJQOTdlNnd1Zm40U2FtRVVrM05RcUwweFlZYms0X3dZZ2xWN3JvU1kyOU5iNWNTVlllT05PYXd3NmtWS0lPQUJOQThlOUU5VFU3dUxQQ1dCc1J3dV9WcDJwdnEtdA?oc=5",
-      "description": "REIT Nexus Select secures Rs.1,080-Cr loan &nbsp;&nbsp; Venture Intelligence News",
-      "source": "Venture Intelligence News",
-      "publishedAt": "2026-12-17T04:30:31.000Z",
-      "city": "India",
-      "category": "Capital & lending",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [
-        "Nexus Select Trust"
-      ],
-      "stream": "funds"
-    },
-    {
-      "id": "3d1e4661",
-      "title": "Arkade Developers launches ₹1,000 crore Grade A office project in Mumbai - scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZkp6VXBEME5yNUVoZEhwbDJ2SkFwa2V3eGt3MTJBdHJfVjF2M2RRWGRqdWNhUHFwUG41OEV0V1R0empvb3pYM25IeVVidlU0ZFRteDF6aGZtY1pBSWhJOFo0dFc3YTgyU1RwV1E5czBFQnFRcW1JX2hDbkF1LVdLZzJUejZ4dkdaWEptamdhZEFzQllNbENnMG5RT0dIRHVmODBJTkFSdVBHS0YwQW95OV9lN2EyVWxQbFFoR3NEYW8ycEU?oc=5",
-      "description": "Arkade Developers launches ₹1,000 crore Grade A office project in Mumbai &nbsp;&nbsp; scanx.trade",
-      "source": "scanx.trade",
-      "publishedAt": "2026-12-17T03:40:45.000Z",
-      "city": "Mumbai",
-      "category": "Land & acquisitions",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "land"
-    },
-    {
-      "id": "133e8ce1",
-      "title": "Arkade Developers Plans 1,000 Crore Office Project in Andheri East - www.siliconindiahomes.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdlN3ZExaXzB0anlqSmM0VTRhdGFhaEpqMHpSQ0tPcmhBT2VsYkxEYklZWTQydW90ZDBURWhpZ0FUV3I0cXBiTDlRM0xmbS1RY0M2Tk9pcEw1T1VreFdETTJnVTVqekRCQ0JVeHN0SGNld084cE1rOE52bE1aRGZyeDQ1azUyWU9MRlRpYkFhV1VjZmxXbHhRU3pXUzBKQnZuWUtUSERtaXdMTE0yTW82NFRMa3E5X295NHRr?oc=5",
-      "description": "Arkade Developers Plans 1,000 Crore Office Project in Andheri East &nbsp;&nbsp; www.siliconindiahomes.com",
-      "source": "www.siliconindiahomes.com",
-      "publishedAt": "2026-12-17T00:33:08.000Z",
-      "city": "Mumbai",
-      "category": "Land & acquisitions",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "land"
-    },
-    {
-      "id": "d038cf7e",
-      "title": "Prestige Estates launches Thane housing project with INR 2,500 crore revenue potential - PropNewsTime",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSXdsZkZDUzE5a0Y0NkM3LWtlOV9CYWVSemhUdDhRalQwTlgzb0RtU3hrdHV6UjM3QmlSLTN6NE9SVlZyMWMtYjdHOTNzR2Z4am55SVpaR1hfR1V5azVQU1dlTXVMZkgzX0pXeDRQTnRBZy1fdGdaUzRqQWdJUDRQVHZNZjFIUUtTYWlRalpCN3g3OFd4ZDQ5aFdRUW9qXzRydjVpZkQ3RW5pOW43ODJEWk5lYTJ0a0dqeHRVTmhJcTE1NmlIdS1VNzh3MmxyZ1lLMDN5bQ?oc=5",
-      "description": "Prestige Estates launches Thane housing project with INR 2,500 crore revenue potential &nbsp;&nbsp; PropNewsTime",
-      "source": "PropNewsTime",
-      "publishedAt": "2026-12-16T18:30:00.000Z",
-      "city": "Bengaluru",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [
-        "Prestige Estates Projects"
-      ],
-      "stream": "projects"
-    },
-    {
-      "id": "e45f223",
-      "title": "Krisala Developers enters Central Wakad in Pune with hospitality-led luxury housing project worth about INR 1,010 crore - PropNewsTime",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQalE4XzZZQ3BjMnVVUElvOUduQ2tHS21NVlJNT000ZzctOEhJcXg3UXpaNHV5ZWdSRkh5cUhHR3d6dDAwZ1hUWHFYLUNnZU9MVTJISHFMR2VjN2pmOVFGZDRfU1VsMjhHbzctanV0TmlObU9HbFRaNGY2VVBXR0xOSmp5SXRjYk4zbW1xRWJOaW8tUjloOGttbm9DUWtDdlJlTnRXQzR5UVdaRWtmX0RTblNBUm1TOUhnV1hGSm92QnJKaHRHUU9zdU02NjlnQmZxLXowWjdDVWxPZGM1U0hBdVdUdDg5TFpEYVVvOEZCeTJVblRQMFpVcEJjMk8taFdE?oc=5",
-      "description": "Krisala Developers enters Central Wakad in Pune with hospitality-led luxury housing project worth about INR 1,010 crore &nbsp;&nbsp; PropNewsTime",
-      "source": "PropNewsTime",
-      "publishedAt": "2026-12-16T18:30:00.000Z",
+      "id": "d1f506e",
+      "title": "Pune: Good News For Senior Citizens As Naiknavare Developers Unveils Talegaon’s First Senior Living Project - PUNE PULSE",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUZJU3F1YzF4dldDSHVHWFpwTi1HelBJdHhQNVAzVXpQUzVzalg0Z2Naa1BWZ3djMUt5a1loSzdrNm1QTnoxT1d1MzBUX3Jvam9FX3FRTHRPUVZFUV9CTXVJdHlXbVlVbFJ0QjF4UXRMd3UxcmhaOVFZajlMQm1lVmhzaHpBWXFfZGNVU3JPTTBXbk1Na191NXdySWdhZkRiQWZrWUl3OVZzUmlEd1N0OHVPX3BvMzZCd0w1SVRSdF96cWFLZE1LUTd3?oc=5",
+      "description": "Pune: Good News For Senior Citizens As Naiknavare Developers Unveils Talegaon’s First Senior Living Project &nbsp;&nbsp; PUNE PULSE",
+      "source": "PUNE PULSE",
+      "publishedAt": "2026-12-18T12:12:15.000Z",
       "city": "Pune",
       "category": "Projects & launches",
       "tone": "neutral",
@@ -341,101 +311,47 @@
       "stream": "projects"
     },
     {
-      "id": "5bc66b5f",
-      "title": "Nexus Select Trust secures ₹1,080 crore bank loan to refinance existing debt - ET Realty",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWmRXOGJTbHlFQjJmdm4xcVBRZE1zUnpFd3A2YnMxNFVBczJTcHppSllCSGlReWZWb1FNUzNucFN1QV96YjVvTkxCTnY1OGN5Y2dtRFozTHZobmE4MWJ5azN5Q1p4VlkxWnVYcmJ1RWpJTVVEVWVTekp5WVFudmVkYzhBRXcwZExTQy1aUUg1VVhqeVBPWktONFp2N1dMVkdCV3Y5RnhHMjNQc2VTM1I0SFN0czFDR09SbWhuV1lxdUxha1drYy10aGhpQXdkck5oWGRpR0tic9IB3AFBVV95cUxPYk0xbUVycHFidUpEVDBJQWUzTFhLOFZvSHlYS1dYY0lqRXFyTzlfdDkwNTNZbVRhRmpiWjFXOEdkX25CeW9mMFlNNENGRjN3VHFXMUZicnVYMGpXVkd3X1BUbk0wbE9iYlpxT284WUtxd1pwWFZhNkxnUlZKN0tQbHVqREdkZGFLcklDOTN0T0xvQVFhbGJ6d1VMZ2cyRXhtWWdLWTdjTjZ4QmdsVXBmREw5WXR0YWgyTkhBQkNvVEJ4bnZQX202bzNLYl9mcWVhTUJfOFNBQWpWTVZj?oc=5",
-      "description": "Nexus Select Trust secures ₹1,080 crore bank loan to refinance existing debt &nbsp;&nbsp; ET Realty",
-      "source": "ET Realty",
-      "publishedAt": "2026-12-16T16:09:35.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [
-        "Nexus Select Trust"
-      ],
-      "stream": "reit"
-    },
-    {
-      "id": "95547da4",
-      "title": "Nexus Select Trust Secures ₹1,080 Crore Bank Loan Under RBI’s New REIT Lending Framework for 15 Years - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZlBYUnBKZ0h0OU9nWURFeTZob24yYzJWX1lXb2N1U3E2UXRKSGRBSHBSXzVfU1VoSFNydjJuZ25sSEFuRkVSNkxjZDdJV09iWDhGVHJEUnZWZmpJVC1JMkQxenUyaDIydUpYczloTFl5V2N4ZHVrT3h1WWI4UzJWRi1uUmR6YWtqUjIxdWduSDRxMlIxUUZKTVRKUmhlRjc3TmdZYmNlZUNuTDRLeDlYTU1hbnctMVRldWtKMnowOTBTZjFYLTZESHZVZ0dtZXNrOXFTbkNB?oc=5",
-      "description": "Nexus Select Trust Secures ₹1,080 Crore Bank Loan Under RBI’s New REIT Lending Framework for 15 Years &nbsp;&nbsp; Kotak Neo",
-      "source": "Kotak Neo",
-      "publishedAt": "2026-12-16T14:37:42.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [
-        "Nexus Select Trust"
-      ],
-      "stream": "reit"
-    },
-    {
-      "id": "562e7bc1",
-      "title": "Nexus Select Trust gets ₹1,080 crore bank loan, the first Indian REIT to tap new RBI route - IndiaIPO",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS1o2Xy04N25aTkNBTDhiTnR0TVlkcVNwcWIwR0d6T2Jod3JhdGNaTGJNbTU2X01IWTVaMVpRdlVydXF5bm1BMjJnVXpvRnNCbE9rUFBLbW40YWFJNnlJdWttaTh3ZUJmalFJa0ptTFVDSWQ0MmlrTG1qb2FHcDFxRUxEOXBzcE5LeDcxN3U1QnZDZEdNSm50Z2g3cW5QbGthcmdlV2Y0cmQ2bDJjSUh1al95bVBpYmFTVERzR0tuemI?oc=5",
-      "description": "Nexus Select Trust gets ₹1,080 crore bank loan, the first Indian REIT to tap new RBI route &nbsp;&nbsp; IndiaIPO",
-      "source": "IndiaIPO",
-      "publishedAt": "2026-12-16T14:35:12.000Z",
-      "city": "India",
-      "category": "Capital & lending",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [
-        "Nexus Select Trust"
-      ],
-      "stream": "funds"
-    },
-    {
-      "id": "934a1987",
-      "title": "Nexus Select Trust gets ₹1,080 crore bank loan, the first Indian REIT to tap new RBI route - CNBC TV18",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRGJOUWJ1N2tDX09RWjdhd2xGN19EUHRsVElyZTRadGtaT2JCUEZmNV9ILXN1NHhuWGZBU19CeHlpYndHeTB4M0NjZE9xX2MySmJsV0E1TnN4QkhmcVhLM2Q2SXFXdWN6c1Z4OUtISGREQnNPbTRJZm9hWHpXNE5FcGw3clN1VDNEeHhkSWdVbGxrU0hXNWVSVFBDN0huYTNiSGlvZHNkVHFBZnVaTEczWW9IQWoxck11T2lpcnpGX2pTZjgtak51Q0tqZVV1dnPSAdQBQVVfeXFMTWdBZUNhR1R6eEMzaUR0TGN3QzdUMG9tUUNIWXpGSjU4V0xzRVItb1cxNTE5alozMVNGUHlRSHRRdkdrZUh5X2VIZWpxMkt6WGdSb3d1ZTRMb2cxV2d1WGFIX1VJckpkUlRVX3hKazh6UmV4UDZhVldtUVRnNFVvVjFTZDdQMG1mVGZSWGZxUzYwMTdOQVR5LUdXem43Q05yTzNtVDFuQ0pjODl3Q1V0QlF0cnJ1OTQxemt2NlV4ZTJYQ2Iyckk0V3ByZTdEZ1Awa2VSN2I?oc=5",
-      "description": "Nexus Select Trust gets ₹1,080 crore bank loan, the first Indian REIT to tap new RBI route &nbsp;&nbsp; CNBC TV18",
-      "source": "CNBC TV18",
-      "publishedAt": "2026-12-16T13:09:25.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [
-        "Nexus Select Trust"
-      ],
-      "stream": "reit"
-    },
-    {
-      "id": "fb8a7731",
-      "title": "Brookfield India REIT presents Q2FY27 updates at Axis Capital forum - scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQkg0UExXQkJNdTdfb0tpc1RURU9LWDVHc2ZFMG5jRktRSXdaZWZCX0pyWmhqT1hISF9qcDB0QnFvMzEwcUFaNUhWSklReTE0bU5OSEJhU2pzM0w1eDFUYUhKYTRRZi1NYXp3OEpTM1dwSFdGOXdxT1ZFRGY5VWFOYkdQRW9kYUgwY3YyWGtFeHlFMndLeDhZWXZPclhFYUhxR1BKODc5TEdkQ0tFR0xIYXhCM1BmQVdLTk4zTFB3?oc=5",
-      "description": "Brookfield India REIT presents Q2FY27 updates at Axis Capital forum &nbsp;&nbsp; scanx.trade",
-      "source": "scanx.trade",
-      "publishedAt": "2026-12-16T12:30:22.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [
-        "Brookfield India Real Estate Trust"
-      ],
-      "stream": "reit"
-    },
-    {
-      "id": "f55d0bc6",
-      "title": "Transline’s Rs 67.87 crore borrowings use property security - Multibagg AI",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRURoeHotQ3h2Sk01dWJKLVRjckZjZk5oLXVfbEdMcFVtTmd6a2Vucm82TWNzZlZ2Y2hzd2VoQ09LZS1DVWNDYS03Wi03UzNxSFY4aVdyQi1wcGRESWFNLVMxZnFaMHFmeWNSdXM1SDVsTHRwY2o3RHpyaElIOF9nSmVQV19JeEpidU5qWW1xQ3NoNDY1czBwVDFBTkc?oc=5",
-      "description": "Transline’s Rs 67.87 crore borrowings use property security &nbsp;&nbsp; Multibagg AI",
-      "source": "Multibagg AI",
-      "publishedAt": "2026-12-16T12:30:09.000Z",
-      "city": "India",
-      "category": "Capital & lending",
+      "id": "709e7c7e",
+      "title": "Sowparnika Strengthens East Bengaluru Footprint with Sowparnika The Native - The Realty Today",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVC1aMzcxY0NDWUE2Q2RhbmJHZGVsVWJzLVhfbDduRGJra3kteXgyRklUZWlyNS1iT0xELWhxbUg1TC1lTFQ0VDFHOGV5Zy12S1d0bEEybUMyTWZ6VzFiX3pnM1BkM3h1OU91M3J2LXh2NnJhS0lxNGtSUlE0dEUxbVB5STdXUzZ5bWw1ODRrZXVZcjRtN0owT2FTNDVudk1ad3paVDdtZF9aMXhHLWUyb2JxWnc3UkRacmc?oc=5",
+      "description": "Sowparnika Strengthens East Bengaluru Footprint with Sowparnika The Native &nbsp;&nbsp; The Realty Today",
+      "source": "The Realty Today",
+      "publishedAt": "2026-12-18T10:10:17.000Z",
+      "city": "Bengaluru",
+      "category": "Projects & launches",
       "tone": "neutral",
       "priority": "normal",
       "entities": [],
-      "stream": "lenders"
-    }
-  ],
-  "items": [
+      "stream": "projects"
+    },
+    {
+      "id": "cd3036ed",
+      "title": "Beyond Mumbai’s City Limits, Real Estate Leaders See Redevelopment, Emerging Cities and Infrastructure Driving Growth in 2027 - Prittle Prattle News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRzVMVG5MWlhVZFFqVVN3T1hvX0xDb2ptVXBVbDh1aHRxNDBxTV9fYmxxWXczemlWMXFueTMtZklFZFNFRGVTWGctd1gyazhQVkdLSFpfMXYzOVZ3UzlERmw1MTdET3QzbGxGaW8xeWgxV1VsZ2VMVzZaRUFMd3E2MUo5ZV8xYlF3bnNjY2IzTk51cUZ3ZjZ4Q0RlbUxFYlNOWXJ3enRtaGlsWTAyamNGQ0N5Qmh6WmRD?oc=5",
+      "description": "Beyond Mumbai’s City Limits, Real Estate Leaders See Redevelopment, Emerging Cities and Infrastructure Driving Growth in 2027 &nbsp;&nbsp; Prittle Prattle News",
+      "source": "Prittle Prattle News",
+      "publishedAt": "2026-12-18T09:58:22.000Z",
+      "city": "Mumbai",
+      "category": "Company & leadership",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "companies"
+    },
+    {
+      "id": "92415d16",
+      "title": "Chennai Construction Sector Sees New Projects, Planning Reforms and Infrastructure Push - LiveChennai",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1nNEN1WUMtaWo3UmxkMm5NMFJEdjBHZXk4ZWZNYTlUeG81VGs0SG9DX3RWeTZDRlJPSmN5UHBxb29qUkRqSjdmWVYwVEZPYk5xWTc1M1J1TE02TWN4UXRhTVRmVEN1OEF6LXV6QWlvalVYbWNRRy0zZFpzbw?oc=5",
+      "description": "Chennai Construction Sector Sees New Projects, Planning Reforms and Infrastructure Push &nbsp;&nbsp; LiveChennai",
+      "source": "LiveChennai",
+      "publishedAt": "2026-12-18T08:56:25.000Z",
+      "city": "Chennai",
+      "category": "Approvals & regulation",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "policy"
+    },
     {
       "id": "e4fa46",
       "title": "REIT Distributions: Tax Rules in India - HDFC Sky",
@@ -989,6 +905,20 @@
       "priority": "normal",
       "entities": [],
       "stream": "policy"
+    },
+    {
+      "id": "4fb95168",
+      "title": "NLMC auctions 12 flats in Chennai, Prayagraj for ₹9.82 crore, fetches 31% premium - ET Realty",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQ1pFZlo4c21FSV9EWU51ZUY3UjRad2xHVGVFRUxWWVJHRVNYVWZPWGR5U2dvWEczaXF4LUwzZ1JBSjRJVzVLeGRZdHVFcnZvXzRRVThLMzhMSzJ0SE1qalRWMVQ4WUVCbFJrX0JIcm9mZk9adk0tZ0pVSU5KdThKZmdvWEZCTFJPTl9mTzRubHFpcFFtb0JkVGNXV1VfZzNqNDAzeWhVaVp2Q0NySERzXzZ3Q2JPbHpXZldfYmlzXy1tSGs2ZGdVSnljeUZrMU5UWkVaWU1QLTgyZVBRc0lITmF30gHnAUFVX3lxTE1qanVTanVlTC01Y1pmZExBSjFiWlpJdXRjZmItN1pxNnFwMWR6dWp6TkdEX1FQMG50ajFRRy1mRHlCWlpXal9LUTZhUmRHYzMtRmNMMk9TNzdXelJ6Z0dheUhMODI4T05YS3JEeUx5OE05OHJGaXEtN1BsdzVFaXYyV2s4MEd0LTd5cFJfUUVXRlhoeDhfNkh5dGtFTENmWV9FVWsydkdneW9leXgyQTJVeHN5cFZqSVBsR0R6cnRKWTZnOG5sSG1XSTVWenA5V2FKLURZTVJXM3NpS216NFliazM1MTNjOA?oc=5",
+      "description": "NLMC auctions 12 flats in Chennai, Prayagraj for ₹9.82 crore, fetches 31% premium &nbsp;&nbsp; ET Realty",
+      "source": "ET Realty",
+      "publishedAt": "2026-12-13T14:21:04.000Z",
+      "city": "Chennai",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "projects"
     },
     {
       "id": "10e7d5b2",
@@ -4300,34 +4230,6 @@
       "city": "India",
       "category": "Market & policy",
       "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "d19dff02",
-      "title": "American Healthcare REIT Stock: Trading, Earnings and Momentum - Kalkine India",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbkxWNWk0TFZNSjY2c3hXTVlDYXFaY2pOYXFOWUVkMUR1d2Q3TzZHT0ZqLXpTSWxuRHdJU2dlcXV2WVNtTTQwcU9OTDBza2c1b3lPeVktNElnX3ZqY2R5YkFSZXR1aEdNOS01UVlrSzVWTllCNE04UlA4S3hYS2trOTRZQzlEdGx0TzVGMHRjUWktMWNQTDZnaU9ELTY3MGNXS2JsWk9OcndyUDllOEpSNVVxdUFmRU1hU0ZycEpqdVFZNWdhdnBhM010cVh2clBvV3VPdnEzY01QVUNVdHJpV1ZLcUVNLUVpU2M4LVI4WUM?oc=5",
-      "description": "American Healthcare REIT Stock: Trading, Earnings and Momentum &nbsp;&nbsp; Kalkine India",
-      "source": "Kalkine India",
-      "publishedAt": "2026-11-18T17:26:00.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "afa42be5",
-      "title": "Earnings call transcript: Canadian Net REIT posts steady q3 2026 growth By Investing.com - Investing.com India",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPM180aVUwX01wb1hNR1FTNTN5S1NKc201djVibU1JZ29pbUxQcjhhR25GcjdvMHE5alg1SXZOeHFQcmdEdkhwVGxVS2xva3g1NlpTOE1OQ3ZWeEN1a1dHQlgyQ3YyOXFzUGVDcTdlRmh6Z3VJTXdTbTZveUZoT1BoQWh0QlZDUVVTcHpyMVVFd1MyRlR1QmphcEwxTkY5dGlBUURIUDFyZVlVWnE3VkdLbVpGNnVHanZvTVRMM3E5SXI4c3o3SnNrUzNpOA?oc=5",
-      "description": "Earnings call transcript: Canadian Net REIT posts steady q3 2026 growth By Investing.com &nbsp;&nbsp; Investing.com India",
-      "source": "Investing.com India",
-      "publishedAt": "2026-11-18T14:38:56.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "positive",
       "priority": "normal",
       "entities": [],
       "stream": "reit"
