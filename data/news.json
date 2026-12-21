@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-20T08:34:17.485Z",
+  "generatedAt": "2026-12-21T09:23:42.888Z",
   "timezone": "Asia/Kolkata",
   "provider": "Google News RSS public search feeds",
-  "itemCount": 262,
-  "todayCount": 7,
+  "itemCount": 264,
+  "todayCount": 9,
   "streamCount": 34,
   "successfulStreams": 34,
   "note": "Public web news discovery, not a complete record of all online or offline information. Tone and priority are keyword triage labels, not verified conclusions. Review original sources.",
@@ -11,7 +11,127 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 5
+      "items": 4
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 3
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 3
     },
     {
       "label": "undefined · undefined",
@@ -36,106 +156,6 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 2
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 2
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 3
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
       "items": 3
     },
     {
@@ -146,21 +166,6 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 3
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
       "items": 1
     },
     {
@@ -171,15 +176,216 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 12
+      "items": 16
     }
   ],
   "todayItems": [
+    {
+      "id": "f768651",
+      "title": "Mindspace Business Parks Reit to raise ₹18,200 cr via debt instruments - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSnhBTzBsY01WejZRMkdENWQ3TnRuSVRfVGFxR3hsZVZ2a3dzOG1ac25XM0o2cFNJcHdJQVJMSDVxbXFTaUoyZGU2SDNYTGhVVld4MGwxOVF1dDJ2TDhqbDlYODB5eWdBbXdZTUw0Qk8xU0hUeUdkTjI3V2wxRXdmTTc4YlJ3MHZjWG1aRDQ2UkFhQnIzYnpYR19Lb0lCVlVLZ0RfTm9VTnItT19xU0JWeklFaW1VVzRqZlhSUm55VjlxOWRVNk52N0xOWjJ6OEZTR0Jv0gHYAUFVX3lxTE83WUtxaTVEOUpyQTVtcTFxZHhQTkJvNUxVMmJWY2NjSDJ6WHlvOHJMRzdqaGlFYjNBbVBhTl94MmJ2eTRaTTdjLVNmV1ZMMDZXejdxX1g2WDk5VVdUeTNHYkpzcUNyU3IwZ3VqaDRnY1pBUFdPM2s5aUN4TlN3WkJiUXZqNnBCa1RxQkc1M1hwbkhubDdwbkp3elk2ajJkZW81VmhtNnJWYTQtbDdvbkZ5R0pIb1lqZ3R3T1FTNnlnZkIxQXRRSHZ3dTdKVW4wM1BlUEc2V213Rw?oc=5",
+      "description": "Mindspace Business Parks Reit to raise ₹18,200 cr via debt instruments &nbsp;&nbsp; Business Standard",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-21T08:35:14.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "e448a5f8",
+      "title": "Mindspace REIT to Raise Rs 18,200 Cr via Debt Instruments - Rediff Money",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMWlSc1VEWmdOdC1kVlpNZEVaUm1QejI5NzN1OFBBS2NSWlRFY3o5NUd2MS03cHA2eUlfMnU2NVpVVWxBSG1mMmZUcXVKSGtzVG51eUhEb29YQlg1SV9ZOS1VTnFUMXdQLUpxNC1oR2pnWVlxYWltUFVxdTg2c00xX000dmk3SXdYMU93LVVsQnNZaVA2d3JOSlkzT2ZFeTRpbGFmSWlaWFZVekZwNHfSAbMBQVVfeXFMUHFPRk5fRWNhX2Z5YmVpZlQtOUlRWG9DcE04UGZWcGI2SFZXRVdFR0kxX280eUQwOTVZakJQYWtmVFhPbDV2bHZ4cnVram1RcGIyaGVQaUFZNmpNVFdOZU1adGxHUEE2XzVPUE53SVI5OTZMWlVrMU12T2dkZTZwcWs0SUx1RG5GM2xMbTBlZHNzcFlhRTFMa0g5Q2EtdTFsOTFiTHpPdDM5Rnp6TGVvQTFTeFE?oc=5",
+      "description": "Mindspace REIT to Raise Rs 18,200 Cr via Debt Instruments &nbsp;&nbsp; Rediff Money",
+      "source": "Rediff Money",
+      "publishedAt": "2026-12-21T08:31:00.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "e6f3adcb",
+      "title": "Nexus Select Trust Secures Rs. 10.8 bn Loan for 15 Years - Construction World",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVnFEd3p1UXAzUXJtSENDRkoteDNtcy1mMXdiemxHbURkX091cGx3ejJfNjVNSEZlSnA3MExBNXk2N1AxRzNDaVNxTDhNVUQtbkRtcXZRbENRWlV1TkNaSzBsUVpMaUFXbk9zNlNiMlpCMzNpcDhrRHhWRjhoRHpReFFXcFJXZDZjcVdIX0U0QkNLSmluVUJYbnItQVNzaFc2dE1ZODd2X2VWaExpVnlCYnpraDVsbGJGbC1kWTlhSHZWeHZvMFpKNw?oc=5",
+      "description": "Nexus Select Trust Secures Rs. 10.8 bn Loan for 15 Years &nbsp;&nbsp; Construction World",
+      "source": "Construction World",
+      "publishedAt": "2026-12-21T06:15:20.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Nexus Select Trust"
+      ],
+      "stream": "reit"
+    },
+    {
+      "id": "fe265d38",
+      "title": "Keystone Realtors, Marubeni in pact to explore Indian property market collaboration - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNNXJxWmZwbE9sVFI2RDk3TU52SDF3QXgtNjY1dkVGM1JmUl8yTEwxZUFPdXBfeGdiNjVSd2psYUc3TW9jYW1TZWRQeTV4blB0N0RTRHRjRzhsa0RKWC1jLUNvb2xPSWFDUkFGTzJYanJfcjBOdTUtc19QV2ZDNkxNbXA2bFg0WFV4V01OYVlEUHJpdHZzdkN3dUJrNHlwZmtnVkNqRGZFbWRJYU84Mkhra2s2ZUhRQzBhRnRIOVNaVUl3ckN1RDFuei1UXzRRbUhSdmxraHh5eUMxNzdveXd3Wno0RHdSUjFCZ0tWblNLanVXMXpZU2VjQUNXODVGWm1HbEFOOEpqONIBjAJBVV95cUxOcS1XX3AwRU1SdXhneWJWNWRWbU9OSWt0cUhKcm52MWU2V05sZDNXejFwRXBEUTdvRWhfNXVZSkptUlEyWk03WndDbkpiYTNLZC13RTBTd0xuNDJYcUpQcnRJcjdnUTBqc2s1NnRSZTIwVl9adEU0WDJZaVYxTk9yeVFtUEVmUnVMLVljdlgyT3Fja3Y1ZEV3TVJ0d2dtSnVzTndKYXA4T3JxOWp0WGFmTjl3UVQ0VWlCZFRBWVhYeURPU3h2aWM0SkhRd0UxbTV4czNEZVRubHFWcGktbGd5MHM2dmRzZjBxLXpJcnRJY2FNR2JRUzA5NXNJOG8xYXZ3NUdOamJKS2JDSnhf?oc=5",
+      "description": "Keystone Realtors, Marubeni in pact to explore Indian property market collaboration &nbsp;&nbsp; The Economic Times",
+      "source": "The Economic Times",
+      "publishedAt": "2026-12-21T06:03:51.000Z",
+      "city": "Mumbai",
+      "category": "Land & acquisitions",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Keystone Realtors"
+      ],
+      "stream": "land"
+    },
+    {
+      "id": "10a69680",
+      "title": "India's Real Estate Investment Falls 29% To $7.5 Bn, Domestic Share Hits 57% - BW Businessworld",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcTV4MUdZNG1tdHZiMmhuSlF1N3ZGUXpMMmN0NkZBU2FJMnlaNnZIeTc1YmhDdTZDcmoxRk80a1h0S3V2aHZ0bWNIOGFLRTJOa2tISjF5LXBqQ2VDSGlwU2FKODdMZ0N0Y0ZJVzNKRlg0bnJqUUd4NTRQdDJhYm9zOUMtampfb2xFejhOS0ZKdnJRVkN4eGxHMDdsdXlILW5pREhQejlJelktc0dyNDZvb1ZDS2RGbzg?oc=5",
+      "description": "India's Real Estate Investment Falls 29% To $7.5 Bn, Domestic Share Hits 57% &nbsp;&nbsp; BW Businessworld",
+      "source": "BW Businessworld",
+      "publishedAt": "2026-12-20T19:30:05.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "1050f782",
+      "title": "Apartment or independent house? Bengaluru homebuyers debate space, privacy, security and convenience | Hindustan Times - Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNU05qOHA5Q1ZGYThyajcwcVRtZ2pwV0hhaWxkMk5PTG1aNTNXVzVLdmlKT21QQ0YtY3c3MEJiemF5S3B2RUtfbzZnVU14ZnQ2R0Y5bUVkSjk5SjFSV1c0N0dxeFRwZC1GVjZGb000QTFGTFVod2hiRE9UQU5QZXZmaXMxNFBPSkdWRHhrZ3ZvUlVnQUdGSkYtM0xaUXZXMGVxMGVyTExxMXFFZGIzS3c4NWxPQW9lU2tZWHZ4SWhieFJwZmdSaHpZRERLcTlqMlNxNzNiWmFSY1JFZGY5ekhqV3kzazhlWlZndUgwWDkyTjNxZzZ5cV9lQlY4NzNwN21Va3BZU3BaaEcwRUnSAZACQVVfeXFMTkVMNUJxbVVBYzgxTkVXbXotNWswUncxWGVJZE9tSHRwaGZWWXRua0d1YWJWb0tSNGMtZUt0djlBUVZ5ZXBUTWlTam1EQzhIckZzZDM5NU9IV1BKOFR2YUVORHNsdndydndYT0tuN0JPdnRGT24xbzhJQ0hWd0Nyc3Z4QmRISWlFZUE5bGVCWUxhYWxfWXFjOVpLcGZZODNyaHJhdF81UEpTTmJQMnRtcU4xTTVBY0hMX2pFZVV2Qms4UnNBRF9TOFV2eHBKdjVrb2NZZGxHTG41LUU4WDc0Mjdqal91VmZrMkk4NkdQeTM4b2w5OTVJaTNWVmpMZHVsZ05hVEM0WXBTbUJRSmUyeDI?oc=5",
+      "description": "Apartment or independent house? Bengaluru homebuyers debate space, privacy, security and convenience | Hindustan Times &nbsp;&nbsp; Hindustan Times",
+      "source": "Hindustan Times",
+      "publishedAt": "2026-12-20T05:58:27.000Z",
+      "city": "Bengaluru",
+      "category": "Land & acquisitions",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "land"
+    },
+    {
+      "id": "3d1e4661",
+      "title": "Arkade Developers launches ₹1,000 crore Grade A office project in Mumbai - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZkp6VXBEME5yNUVoZEhwbDJ2SkFwa2V3eGt3MTJBdHJfVjF2M2RRWGRqdWNhUHFwUG41OEV0V1R0empvb3pYM25IeVVidlU0ZFRteDF6aGZtY1pBSWhJOFo0dFc3YTgyU1RwV1E5czBFQnFRcW1JX2hDbkF1LVdLZzJUejZ4dkdaWEptamdhZEFzQllNbENnMG5RT0dIRHVmODBJTkFSdVBHS0YwQW95OV9lN2EyVWxQbFFoR3NEYW8ycEU?oc=5",
+      "description": "Arkade Developers launches ₹1,000 crore Grade A office project in Mumbai &nbsp;&nbsp; scanx.trade",
+      "source": "scanx.trade",
+      "publishedAt": "2026-12-19T19:58:13.000Z",
+      "city": "Mumbai",
+      "category": "Land & acquisitions",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "land"
+    },
+    {
+      "id": "9f53765a",
+      "title": "Beyond apartments: How plotted developments are shaping Bengaluru's next residential growth corridors - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNMTZFZ0tlMVNQU0plWjNwb3FXRVY5VFZDbGhxTG8tbENEOS0zTkcxNzZOOHdCLUowdHRZZ0l4MmVraU9UeGxGdUsybjRhd3ZWWkZESjh6NzNvaF9XVEFJLWt6R3hwUGVEc01ZSlVVUXBVTHFYWTE2dlNBSldIYUc3TnZhbHhVYmlCcWlucXZzV3lGOV95Z0JpcjFRRHNfRWZWQ2QwWXRPUFBuV2d4QWJLbFpoSk5rTlhTSGJpVlZvcFlYaHpOaGNreVVQblhDSWlvS1o0OFRyMTNJWWVmUl9aNG83cUFKckhKZ25oUEJYdTZSOG5wVHRmUmxzeHNWUVFVMkpVZUkzWlYtd9IBjwJBVV95cUxOX2Y3NUlhbFc5YzlaTDczVHVqSVAtZklmMkZ6ZzZXcTV2YVR3bElfWUtYbzdLMjBadGZGVG9TV24zWllVQkg3Sk5RcmVISHJieThMNU4xOTUzSG15WkRJOU1NNk9zVUxnNWFnY3BJdjlhaFJrSnUycVlmOWwzWGlleGZrYlVTUnZncnR2Z19NM1Zkb3RQbjI5LUR6cGNhaFA4OG9xUDhjcERUTzZRRF9TRVJLdi1OeXZ4R2ZfQjd5ckQ1N1VJcnpVZk1vQkptUmpLWThHN0VVeVZpbVBWRXl0eFJiaXFGa0NkOFpGcDEtQTFwOFdHSkxuN2NHR0tSTVltM1pqUWpjUnh4dGhQTi1N?oc=5",
+      "description": "Beyond apartments: How plotted developments are shaping Bengaluru's next residential growth corridors &nbsp;&nbsp; The Times of India",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-19T17:58:00.000Z",
+      "city": "Bengaluru",
+      "category": "Land & acquisitions",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "land"
+    },
+    {
+      "id": "11a63983",
+      "title": "Dr Chandan Dash Examines India’s Real Estate Growth, Emerging Opportunities and Challenges in 2026 - Mena FN",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVi1ab24zeHJYdlc0d1l2cVdzX2ZBbENfcEE1RXQzelFVUGQ0NGFIMW05ZF9PNmZ1SWpLWk12WjkybGh4UHJHWFM1QnRPSkhzMTRyVEI0VnB0akVTbzJ5UTFZSHhuU0d1UTdnekQ3Q0ZBWTJVOUpXb05LdXBCbGJBeWg3MTloQVpRbmlaR2RxLTJxTG1HQlNZUHRaYlQzbVBhb1RDcHlTSEdTaWRmNUJ2amZsVC1IZjc5TlV2Sm56R3YzMWhr?oc=5",
+      "description": "Dr Chandan Dash Examines India’s Real Estate Growth, Emerging Opportunities and Challenges in 2026 &nbsp;&nbsp; Mena FN",
+      "source": "Mena FN",
+      "publishedAt": "2026-12-19T10:19:02.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    }
+  ],
+  "items": [
+    {
+      "id": "f768651",
+      "title": "Mindspace Business Parks Reit to raise ₹18,200 cr via debt instruments - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSnhBTzBsY01WejZRMkdENWQ3TnRuSVRfVGFxR3hsZVZ2a3dzOG1ac25XM0o2cFNJcHdJQVJMSDVxbXFTaUoyZGU2SDNYTGhVVld4MGwxOVF1dDJ2TDhqbDlYODB5eWdBbXdZTUw0Qk8xU0hUeUdkTjI3V2wxRXdmTTc4YlJ3MHZjWG1aRDQ2UkFhQnIzYnpYR19Lb0lCVlVLZ0RfTm9VTnItT19xU0JWeklFaW1VVzRqZlhSUm55VjlxOWRVNk52N0xOWjJ6OEZTR0Jv0gHYAUFVX3lxTE83WUtxaTVEOUpyQTVtcTFxZHhQTkJvNUxVMmJWY2NjSDJ6WHlvOHJMRzdqaGlFYjNBbVBhTl94MmJ2eTRaTTdjLVNmV1ZMMDZXejdxX1g2WDk5VVdUeTNHYkpzcUNyU3IwZ3VqaDRnY1pBUFdPM2s5aUN4TlN3WkJiUXZqNnBCa1RxQkc1M1hwbkhubDdwbkp3elk2ajJkZW81VmhtNnJWYTQtbDdvbkZ5R0pIb1lqZ3R3T1FTNnlnZkIxQXRRSHZ3dTdKVW4wM1BlUEc2V213Rw?oc=5",
+      "description": "Mindspace Business Parks Reit to raise ₹18,200 cr via debt instruments &nbsp;&nbsp; Business Standard",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-21T08:35:14.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "e448a5f8",
+      "title": "Mindspace REIT to Raise Rs 18,200 Cr via Debt Instruments - Rediff Money",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMWlSc1VEWmdOdC1kVlpNZEVaUm1QejI5NzN1OFBBS2NSWlRFY3o5NUd2MS03cHA2eUlfMnU2NVpVVWxBSG1mMmZUcXVKSGtzVG51eUhEb29YQlg1SV9ZOS1VTnFUMXdQLUpxNC1oR2pnWVlxYWltUFVxdTg2c00xX000dmk3SXdYMU93LVVsQnNZaVA2d3JOSlkzT2ZFeTRpbGFmSWlaWFZVekZwNHfSAbMBQVVfeXFMUHFPRk5fRWNhX2Z5YmVpZlQtOUlRWG9DcE04UGZWcGI2SFZXRVdFR0kxX280eUQwOTVZakJQYWtmVFhPbDV2bHZ4cnVram1RcGIyaGVQaUFZNmpNVFdOZU1adGxHUEE2XzVPUE53SVI5OTZMWlVrMU12T2dkZTZwcWs0SUx1RG5GM2xMbTBlZHNzcFlhRTFMa0g5Q2EtdTFsOTFiTHpPdDM5Rnp6TGVvQTFTeFE?oc=5",
+      "description": "Mindspace REIT to Raise Rs 18,200 Cr via Debt Instruments &nbsp;&nbsp; Rediff Money",
+      "source": "Rediff Money",
+      "publishedAt": "2026-12-21T08:31:00.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "e6f3adcb",
+      "title": "Nexus Select Trust Secures Rs. 10.8 bn Loan for 15 Years - Construction World",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVnFEd3p1UXAzUXJtSENDRkoteDNtcy1mMXdiemxHbURkX091cGx3ejJfNjVNSEZlSnA3MExBNXk2N1AxRzNDaVNxTDhNVUQtbkRtcXZRbENRWlV1TkNaSzBsUVpMaUFXbk9zNlNiMlpCMzNpcDhrRHhWRjhoRHpReFFXcFJXZDZjcVdIX0U0QkNLSmluVUJYbnItQVNzaFc2dE1ZODd2X2VWaExpVnlCYnpraDVsbGJGbC1kWTlhSHZWeHZvMFpKNw?oc=5",
+      "description": "Nexus Select Trust Secures Rs. 10.8 bn Loan for 15 Years &nbsp;&nbsp; Construction World",
+      "source": "Construction World",
+      "publishedAt": "2026-12-21T06:15:20.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Nexus Select Trust"
+      ],
+      "stream": "reit"
+    },
+    {
+      "id": "fe265d38",
+      "title": "Keystone Realtors, Marubeni in pact to explore Indian property market collaboration - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNNXJxWmZwbE9sVFI2RDk3TU52SDF3QXgtNjY1dkVGM1JmUl8yTEwxZUFPdXBfeGdiNjVSd2psYUc3TW9jYW1TZWRQeTV4blB0N0RTRHRjRzhsa0RKWC1jLUNvb2xPSWFDUkFGTzJYanJfcjBOdTUtc19QV2ZDNkxNbXA2bFg0WFV4V01OYVlEUHJpdHZzdkN3dUJrNHlwZmtnVkNqRGZFbWRJYU84Mkhra2s2ZUhRQzBhRnRIOVNaVUl3ckN1RDFuei1UXzRRbUhSdmxraHh5eUMxNzdveXd3Wno0RHdSUjFCZ0tWblNLanVXMXpZU2VjQUNXODVGWm1HbEFOOEpqONIBjAJBVV95cUxOcS1XX3AwRU1SdXhneWJWNWRWbU9OSWt0cUhKcm52MWU2V05sZDNXejFwRXBEUTdvRWhfNXVZSkptUlEyWk03WndDbkpiYTNLZC13RTBTd0xuNDJYcUpQcnRJcjdnUTBqc2s1NnRSZTIwVl9adEU0WDJZaVYxTk9yeVFtUEVmUnVMLVljdlgyT3Fja3Y1ZEV3TVJ0d2dtSnVzTndKYXA4T3JxOWp0WGFmTjl3UVQ0VWlCZFRBWVhYeURPU3h2aWM0SkhRd0UxbTV4czNEZVRubHFWcGktbGd5MHM2dmRzZjBxLXpJcnRJY2FNR2JRUzA5NXNJOG8xYXZ3NUdOamJKS2JDSnhf?oc=5",
+      "description": "Keystone Realtors, Marubeni in pact to explore Indian property market collaboration &nbsp;&nbsp; The Economic Times",
+      "source": "The Economic Times",
+      "publishedAt": "2026-12-21T06:03:51.000Z",
+      "city": "Mumbai",
+      "category": "Land & acquisitions",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Keystone Realtors"
+      ],
+      "stream": "land"
+    },
+    {
+      "id": "10a69680",
+      "title": "India's Real Estate Investment Falls 29% To $7.5 Bn, Domestic Share Hits 57% - BW Businessworld",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcTV4MUdZNG1tdHZiMmhuSlF1N3ZGUXpMMmN0NkZBU2FJMnlaNnZIeTc1YmhDdTZDcmoxRk80a1h0S3V2aHZ0bWNIOGFLRTJOa2tISjF5LXBqQ2VDSGlwU2FKODdMZ0N0Y0ZJVzNKRlg0bnJqUUd4NTRQdDJhYm9zOUMtampfb2xFejhOS0ZKdnJRVkN4eGxHMDdsdXlILW5pREhQejlJelktc0dyNDZvb1ZDS2RGbzg?oc=5",
+      "description": "India's Real Estate Investment Falls 29% To $7.5 Bn, Domestic Share Hits 57% &nbsp;&nbsp; BW Businessworld",
+      "source": "BW Businessworld",
+      "publishedAt": "2026-12-20T19:30:05.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
     {
       "id": "1050f782",
       "title": "Apartment or independent house? Bengaluru homebuyers debate space, privacy, security and convenience | Hindustan Times - Hindustan Times",
@@ -221,6 +427,22 @@
       "priority": "normal",
       "entities": [],
       "stream": "reit"
+    },
+    {
+      "id": "929f90db",
+      "title": "Oberoi Realty Signs Development Agreement With MHADA For Versova Project - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZENSNk1SX2RXemV2dV9SU1gzNzdjWmRkUTRFbHRyRTFQOUlVdzdVVk52WHJwY2hwU2dhUFlzRDhiZjlhUzE3SFJwYVo3blBTM0YwUmMxeVVEenYwemQzQk9BTlRBb1Q4c25LUmFpNlFjQ2oyNDdmQUpTb1dWX0RKRHZMS1NTU0EzT0lJMElsRlBQQ3ByeURrdFEzX01jZ1dIRHp2VzZnTVUzLWZwbkQxR0stYW83dFBGZl9WRHlEZ0ZVLVVLNGNrTUxtSWZiQmtNeEE?oc=5",
+      "description": "Oberoi Realty Signs Development Agreement With MHADA For Versova Project &nbsp;&nbsp; scanx.trade",
+      "source": "scanx.trade",
+      "publishedAt": "2026-12-19T04:43:03.000Z",
+      "city": "Mumbai",
+      "category": "Approvals & regulation",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Oberoi Realty"
+      ],
+      "stream": "policy"
     },
     {
       "id": "d1f506e",
@@ -277,100 +499,14 @@
       "priority": "normal",
       "entities": [],
       "stream": "policy"
-    }
-  ],
-  "items": [
-    {
-      "id": "1050f782",
-      "title": "Apartment or independent house? Bengaluru homebuyers debate space, privacy, security and convenience | Hindustan Times - Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNU05qOHA5Q1ZGYThyajcwcVRtZ2pwV0hhaWxkMk5PTG1aNTNXVzVLdmlKT21QQ0YtY3c3MEJiemF5S3B2RUtfbzZnVU14ZnQ2R0Y5bUVkSjk5SjFSV1c0N0dxeFRwZC1GVjZGb000QTFGTFVod2hiRE9UQU5QZXZmaXMxNFBPSkdWRHhrZ3ZvUlVnQUdGSkYtM0xaUXZXMGVxMGVyTExxMXFFZGIzS3c4NWxPQW9lU2tZWHZ4SWhieFJwZmdSaHpZRERLcTlqMlNxNzNiWmFSY1JFZGY5ekhqV3kzazhlWlZndUgwWDkyTjNxZzZ5cV9lQlY4NzNwN21Va3BZU3BaaEcwRUnSAZACQVVfeXFMTkVMNUJxbVVBYzgxTkVXbXotNWswUncxWGVJZE9tSHRwaGZWWXRua0d1YWJWb0tSNGMtZUt0djlBUVZ5ZXBUTWlTam1EQzhIckZzZDM5NU9IV1BKOFR2YUVORHNsdndydndYT0tuN0JPdnRGT24xbzhJQ0hWd0Nyc3Z4QmRISWlFZUE5bGVCWUxhYWxfWXFjOVpLcGZZODNyaHJhdF81UEpTTmJQMnRtcU4xTTVBY0hMX2pFZVV2Qms4UnNBRF9TOFV2eHBKdjVrb2NZZGxHTG41LUU4WDc0Mjdqal91VmZrMkk4NkdQeTM4b2w5OTVJaTNWVmpMZHVsZ05hVEM0WXBTbUJRSmUyeDI?oc=5",
-      "description": "Apartment or independent house? Bengaluru homebuyers debate space, privacy, security and convenience | Hindustan Times &nbsp;&nbsp; Hindustan Times",
-      "source": "Hindustan Times",
-      "publishedAt": "2026-12-20T05:58:27.000Z",
-      "city": "Bengaluru",
-      "category": "Land & acquisitions",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "land"
     },
     {
-      "id": "9f53765a",
-      "title": "Beyond apartments: How plotted developments are shaping Bengaluru's next residential growth corridors - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNMTZFZ0tlMVNQU0plWjNwb3FXRVY5VFZDbGhxTG8tbENEOS0zTkcxNzZOOHdCLUowdHRZZ0l4MmVraU9UeGxGdUsybjRhd3ZWWkZESjh6NzNvaF9XVEFJLWt6R3hwUGVEc01ZSlVVUXBVTHFYWTE2dlNBSldIYUc3TnZhbHhVYmlCcWlucXZzV3lGOV95Z0JpcjFRRHNfRWZWQ2QwWXRPUFBuV2d4QWJLbFpoSk5rTlhTSGJpVlZvcFlYaHpOaGNreVVQblhDSWlvS1o0OFRyMTNJWWVmUl9aNG83cUFKckhKZ25oUEJYdTZSOG5wVHRmUmxzeHNWUVFVMkpVZUkzWlYtd9IBjwJBVV95cUxOX2Y3NUlhbFc5YzlaTDczVHVqSVAtZklmMkZ6ZzZXcTV2YVR3bElfWUtYbzdLMjBadGZGVG9TV24zWllVQkg3Sk5RcmVISHJieThMNU4xOTUzSG15WkRJOU1NNk9zVUxnNWFnY3BJdjlhaFJrSnUycVlmOWwzWGlleGZrYlVTUnZncnR2Z19NM1Zkb3RQbjI5LUR6cGNhaFA4OG9xUDhjcERUTzZRRF9TRVJLdi1OeXZ4R2ZfQjd5ckQ1N1VJcnpVZk1vQkptUmpLWThHN0VVeVZpbVBWRXl0eFJiaXFGa0NkOFpGcDEtQTFwOFdHSkxuN2NHR0tSTVltM1pqUWpjUnh4dGhQTi1N?oc=5",
-      "description": "Beyond apartments: How plotted developments are shaping Bengaluru's next residential growth corridors &nbsp;&nbsp; The Times of India",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-19T17:58:00.000Z",
-      "city": "Bengaluru",
-      "category": "Land & acquisitions",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "land"
-    },
-    {
-      "id": "11a63983",
-      "title": "Dr Chandan Dash Examines India’s Real Estate Growth, Emerging Opportunities and Challenges in 2026 - Mena FN",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVi1ab24zeHJYdlc0d1l2cVdzX2ZBbENfcEE1RXQzelFVUGQ0NGFIMW05ZF9PNmZ1SWpLWk12WjkybGh4UHJHWFM1QnRPSkhzMTRyVEI0VnB0akVTbzJ5UTFZSHhuU0d1UTdnekQ3Q0ZBWTJVOUpXb05LdXBCbGJBeWg3MTloQVpRbmlaR2RxLTJxTG1HQlNZUHRaYlQzbVBhb1RDcHlTSEdTaWRmNUJ2amZsVC1IZjc5TlV2Sm56R3YzMWhr?oc=5",
-      "description": "Dr Chandan Dash Examines India’s Real Estate Growth, Emerging Opportunities and Challenges in 2026 &nbsp;&nbsp; Mena FN",
-      "source": "Mena FN",
-      "publishedAt": "2026-12-19T10:19:02.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "d1f506e",
-      "title": "Pune: Good News For Senior Citizens As Naiknavare Developers Unveils Talegaon’s First Senior Living Project - PUNE PULSE",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUZJU3F1YzF4dldDSHVHWFpwTi1HelBJdHhQNVAzVXpQUzVzalg0Z2Naa1BWZ3djMUt5a1loSzdrNm1QTnoxT1d1MzBUX3Jvam9FX3FRTHRPUVZFUV9CTXVJdHlXbVlVbFJ0QjF4UXRMd3UxcmhaOVFZajlMQm1lVmhzaHpBWXFfZGNVU3JPTTBXbk1Na191NXdySWdhZkRiQWZrWUl3OVZzUmlEd1N0OHVPX3BvMzZCd0w1SVRSdF96cWFLZE1LUTd3?oc=5",
-      "description": "Pune: Good News For Senior Citizens As Naiknavare Developers Unveils Talegaon’s First Senior Living Project &nbsp;&nbsp; PUNE PULSE",
-      "source": "PUNE PULSE",
-      "publishedAt": "2026-12-18T12:12:15.000Z",
-      "city": "Pune",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "709e7c7e",
-      "title": "Sowparnika Strengthens East Bengaluru Footprint with Sowparnika The Native - The Realty Today",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVC1aMzcxY0NDWUE2Q2RhbmJHZGVsVWJzLVhfbDduRGJra3kteXgyRklUZWlyNS1iT0xELWhxbUg1TC1lTFQ0VDFHOGV5Zy12S1d0bEEybUMyTWZ6VzFiX3pnM1BkM3h1OU91M3J2LXh2NnJhS0lxNGtSUlE0dEUxbVB5STdXUzZ5bWw1ODRrZXVZcjRtN0owT2FTNDVudk1ad3paVDdtZF9aMXhHLWUyb2JxWnc3UkRacmc?oc=5",
-      "description": "Sowparnika Strengthens East Bengaluru Footprint with Sowparnika The Native &nbsp;&nbsp; The Realty Today",
-      "source": "The Realty Today",
-      "publishedAt": "2026-12-18T10:10:17.000Z",
-      "city": "Bengaluru",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "cd3036ed",
-      "title": "Beyond Mumbai’s City Limits, Real Estate Leaders See Redevelopment, Emerging Cities and Infrastructure Driving Growth in 2027 - Prittle Prattle News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRzVMVG5MWlhVZFFqVVN3T1hvX0xDb2ptVXBVbDh1aHRxNDBxTV9fYmxxWXczemlWMXFueTMtZklFZFNFRGVTWGctd1gyazhQVkdLSFpfMXYzOVZ3UzlERmw1MTdET3QzbGxGaW8xeWgxV1VsZ2VMVzZaRUFMd3E2MUo5ZV8xYlF3bnNjY2IzTk51cUZ3ZjZ4Q0RlbUxFYlNOWXJ3enRtaGlsWTAyamNGQ0N5Qmh6WmRD?oc=5",
-      "description": "Beyond Mumbai’s City Limits, Real Estate Leaders See Redevelopment, Emerging Cities and Infrastructure Driving Growth in 2027 &nbsp;&nbsp; Prittle Prattle News",
-      "source": "Prittle Prattle News",
-      "publishedAt": "2026-12-18T09:58:22.000Z",
-      "city": "Mumbai",
-      "category": "Company & leadership",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "companies"
-    },
-    {
-      "id": "92415d16",
+      "id": "9d6b11a6",
       "title": "Chennai Construction Sector Sees New Projects, Planning Reforms and Infrastructure Push - LiveChennai",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1nNEN1WUMtaWo3UmxkMm5NMFJEdjBHZXk4ZWZNYTlUeG81VGs0SG9DX3RWeTZDRlJPSmN5UHBxb29qUkRqSjdmWVYwVEZPYk5xWTc1M1J1TE02TWN4UXRhTVRmVEN1OEF6LXV6QWlvalVYbWNRRy0zZFpzbw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15X0pFY253YzlTZzZDRkJKTkVHNFlFdnp2TmozTkxncTQ3WUNRbFY5RVBnYmdHd0R5Skd5RHVkaXJRbG1USThmUEF1N0dlU041SFd1OWI5MTYwRld6MTA1STNFXzhBczM1N2NSV0ZnWWVxYldkQnpVZkx2QQ?oc=5",
       "description": "Chennai Construction Sector Sees New Projects, Planning Reforms and Infrastructure Push &nbsp;&nbsp; LiveChennai",
       "source": "LiveChennai",
-      "publishedAt": "2026-12-18T08:56:25.000Z",
+      "publishedAt": "2026-12-18T08:16:23.000Z",
       "city": "Chennai",
       "category": "Approvals & regulation",
       "tone": "neutral",
@@ -661,6 +797,22 @@
       "priority": "normal",
       "entities": [],
       "stream": "policy"
+    },
+    {
+      "id": "8b3836eb",
+      "title": "Ambuja Neotia, Nexus Select Trust Join Hands for Three Retail Assets in Eastern India - Realty Plus Magazine",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQX05IZHhPZ0kyR1JUdTJoVFVyZDRtMXpUY1l2dHNYTXBNU2lJMmE4TktJUU5LTUV3cXNqMl80MHh2ZGRHamV5dFpNZGplY203OVNKeGhrS2V1aVhwQlFZdmlXU3Y4RjVfYk10bS1sQ1FzbVd5MUwzeDRsZ2VnUldta1lDWFhabGNUbW5Dc3lYRG1JRWNRc1VpSXU2TEoyUm9nZ0FHT2xGb0ZDbEZUMFRoY1o3cms2a3dneTlDMnh1MExwSzVqcTRZeGF5VFFHeDkwQUE?oc=5",
+      "description": "Ambuja Neotia, Nexus Select Trust Join Hands for Three Retail Assets in Eastern India &nbsp;&nbsp; Realty Plus Magazine",
+      "source": "Realty Plus Magazine",
+      "publishedAt": "2026-12-16T03:20:29.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Nexus Select Trust"
+      ],
+      "stream": "reit"
     },
     {
       "id": "2e5a0128",
@@ -4037,94 +4189,6 @@
         "HDFC Capital Advisors"
       ],
       "stream": "projects"
-    },
-    {
-      "id": "68bca8f5",
-      "title": "The Godrej Properties Paradox India's Real Estate Superstar Or A Developer Struggling With Delivery, Compliance And Accountability? - Inventiva",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORU1hUTRyMWVyZnVhZXlxLUF2RFpVUTlHS0l1TlUxaE1xeU5tS3VjOEl1REVfaXZvV2E4NHMtZ0NMYW91WmJ6V3RGT3JtOTlCY2oyS2tjYjhxYzZGZjlkc1VsMGRhQUNGMVdHNmFnX2syb1pVWnUzS2d6R1U4RXB0clRfZzQxZzBIcWctbklseEt1VTZjWjBkN3l3Y3RYaVg5eVg0T0ZKd2xiRzdsWnVvVmNIVzN1U0NDb1ZLYmpkbnJSTFgtT1RKTkE0bF9pZTA3NzN2a2QtTEhZTGZpU08wU1E1M18td290VTJDSnN2TzU2OFlnRjNZ?oc=5",
-      "description": "The Godrej Properties Paradox India's Real Estate Superstar Or A Developer Struggling With Delivery, Compliance And Accountability? &nbsp;&nbsp; Inventiva",
-      "source": "Inventiva",
-      "publishedAt": "2026-11-21T07:25:33.000Z",
-      "city": "Mumbai",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [
-        "Godrej Properties"
-      ],
-      "stream": "projects"
-    },
-    {
-      "id": "ff7ae4f0",
-      "title": "Embassy REIT Q2FY27 Results: Record ₹7.07 payout; FY27 guidance held - scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWU1kWml5XzU4RV8zRExFTmZ5aDRWSjdUd2xfOXVlRTBIcU9lRFl5RWdWNnNmSjFKV3JfS01nZG9FbGZBRWRUUGNxRXVfOTE0RXNlMnNaZ2lSa1FNT18wMEowR1hnZXZUWkQwYUlybDNrRS1pd19oWTE4bjVFZ3IwcVk0TlVRZnkwMlc5SzlucF9tWFFabjlkcXhzcFFIY0xGNUlQV1pXWUZ0RTM1UGhDbkVyNFhhQXBpTzJzVVBUbmQ?oc=5",
-      "description": "Embassy REIT Q2FY27 Results: Record ₹7.07 payout; FY27 guidance held &nbsp;&nbsp; scanx.trade",
-      "source": "scanx.trade",
-      "publishedAt": "2026-11-21T02:00:51.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "c4def5e0",
-      "title": "BM Property: Harohalli enters race for Bengaluru’s second airport - Bangalore Mirror",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYVZHbTRiSUVESGFFZjEyd1dLOVl6QkFtZllEdW91RVB1TEJYRlBtYkVZRHRKV1A4bDlNdWlwbHZ4S3NuRF9adURnNXBBNWd1ZVJJXzJNTHpCMXUyLXRhYWtta0VLR3RKN0dLcTQ5QnAxMVljQlhmaGwzcjQtYnQwMnkzcHkzcDZvY1NQNldpV0FiLUFTUVJlZXVsYS01dmk4d09tMVdNRF9XU1V1LTJfVDVGZFItd3p3UmNfV25hU1QtbTVHQk5hVTJYWXF3SUdsOUh4a2FISEl0WDc5ZGfSAeMBQVVfeXFMUGxHQ1N3Uk9UUU9rSjVDVUlOekZpV2FfaVFZVXdubUR2bjNiVWQ0Rk1nUjFGWTlZdXljWmJqYmhNel9mT3hOcFBKUWtzMlpyNURlN0VqR1NSVDFISklMYldRZnVGV1h2bFEwT2xseUtJOURUbUVpTHQ2eERBUHNPNjQzVV9nR0ZCWE1zMFhYXzhGcHV4NF9Ia2FLSXJyMGNxMHNNZWJjTjdvQ2ZHN0NuVVl3LWhDMTlnOXgtSGRLS20wd3NHRldWMXE2d3pGYnJtdGlOX2o3Z2FpNXpTS2w1QTJUR00?oc=5",
-      "description": "BM Property: Harohalli enters race for Bengaluru’s second airport &nbsp;&nbsp; Bangalore Mirror",
-      "source": "Bangalore Mirror",
-      "publishedAt": "2026-11-21T00:30:00.000Z",
-      "city": "Bengaluru",
-      "category": "Land & acquisitions",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "land"
-    },
-    {
-      "id": "c14db137",
-      "title": "Reflecting Strong Demand for Villa-Plot Developments in Bengaluru, Address Maker’s Apollo Address Sells Over Two-Thirds of Inventory in Six Weeks of Launch - The Realty Today",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPdUhrN1IyamVRRHA0TU0ta0hKMGl5R244dWJPak96M2FfMW16N1Q2eFNpdVVTYVBHNENwQlNKU0tHRHVHTEFPemxNNTl1NGhuekZNbnQzS0VzVTZVNHZrQjJWWUNZNTdmNkdsM3BaTFJ5OV8xR2JsVVFfS0hBMFBPcFpWVldPM2VHSnFhUUFMZXprTnh5dGJrVzVZQVRWMHo5cjNzR3hWWGV6SE9hMmRKLXZfS21jVU81a19rRzVrVUNEU3RWYlEwMzJRSVVURWJiU29pck1vSHZRejR0b2c0cEZlZndWOVpnLUV3ejVWbHZmWTdpZ21QN0dyTHFtTkVTVmlEMWFMR3hTTkxiZ1VmT2tKLVRoQVNfdXc?oc=5",
-      "description": "Reflecting Strong Demand for Villa-Plot Developments in Bengaluru, Address Maker’s Apollo Address Sells Over Two-Thirds of Inventory in Six Weeks of Launch &nbsp;&nbsp; The Realty Today",
-      "source": "The Realty Today",
-      "publishedAt": "2026-11-20T11:48:06.000Z",
-      "city": "Bengaluru",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "1f0a31f3",
-      "title": "Sunteck Realty Launches Sunteck Belvedere Park: Its Second Premium Luxury Development in Mira Road - The Realty Today",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQ2gyRjZlNll5X0hQUzBWU3FXSUhJQzN1NVA3S3ZaMUQzRzZHcGFpcDdQV2NTTWxDTlowVS1jamdOZ0tLaTdRdkNiZ0dWREYwMjg1Q1JhSkgzWU9lY0d4WmJkeUU5ZXQzZTluRG1mNlpFRElwOFA3V2xES3VwWm5fQVRqUDFyb1E3ZmZrc1ZzeGNUVTlqV3J2NTNMQ2VYM24zRlFMOE82a2s0Ri1yT3d1MmwtU3hubE5yU1ZaUUNGYmQ1bW1LZlp3OUF5MmVnVTg?oc=5",
-      "description": "Sunteck Realty Launches Sunteck Belvedere Park: Its Second Premium Luxury Development in Mira Road &nbsp;&nbsp; The Realty Today",
-      "source": "The Realty Today",
-      "publishedAt": "2026-11-20T11:41:32.000Z",
-      "city": "Mumbai",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "ff81485e",
-      "title": "K Raheja Corp to Develop 165-Acre Township in Mumbai MMR - Construction World",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRDJEN1N5TjhXZTlzaU93eDhnUUFpQlVZRDNqVDJCMWlPcGdxaXRiaUt4ZzZhVGtLSmY4bGoyZk9ITURDTW5TbzFPZ1NsWG5yT3p0OUszWGxSYlJGZVhTb2t4S2RzN0ktNm1kc21YUEZZNDVKdHR6VHJfc1F4bnZQektNLWhZQVZCR1FfZ2E1cFVMbTJnVVFDX3B4YnJYbUxIaFFSWnMzVXpPc3JsVmU4ZWI3SmpqMF9jVGg2ei1JYlNwWHZ0UU85TXVSYVMzbVhnUFJXRw?oc=5",
-      "description": "K Raheja Corp to Develop 165-Acre Township in Mumbai MMR &nbsp;&nbsp; Construction World",
-      "source": "Construction World",
-      "publishedAt": "2026-11-20T08:35:48.000Z",
-      "city": "Mumbai",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [
-        "K Raheja Corp"
-      ],
-      "stream": "reit"
     }
   ]
 }
