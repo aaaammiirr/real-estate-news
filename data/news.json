@@ -1,102 +1,17 @@
 {
-  "generatedAt": "2026-12-21T09:23:42.888Z",
+  "generatedAt": "2026-12-22T09:21:19.907Z",
   "timezone": "Asia/Kolkata",
   "provider": "Google News RSS public search feeds",
-  "itemCount": 264,
-  "todayCount": 9,
+  "itemCount": 277,
+  "todayCount": 20,
   "streamCount": 34,
-  "successfulStreams": 34,
+  "successfulStreams": 33,
   "note": "Public web news discovery, not a complete record of all online or offline information. Tone and priority are keyword triage labels, not verified conclusions. Review original sources.",
   "streams": [
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 4
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 3
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 1
+      "items": 2
     },
     {
       "label": "undefined · undefined",
@@ -121,22 +36,108 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
+      "items": 1
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
       "items": 0
     },
     {
       "label": "undefined · undefined",
       "status": "ok",
       "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "failed",
+      "items": 0,
+      "error": "HTTP 429"
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 1
     },
     {
       "label": "undefined · undefined",
       "status": "ok",
       "items": 3
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 4
     },
     {
       "label": "undefined · undefined",
@@ -176,11 +177,239 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 16
+      "items": 23
     }
   ],
   "todayItems": [
     {
+      "id": "1743e6c1",
+      "title": "SEBI Warns Against Fractional Real Estate Investment Platforms: 6 Safeguards Investors Should Know - Dalal Street Investment Journal",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRG15aUQ1enJMVDltNXZrV1dsWUdJcnJZNGlXN2FPTHZ0cnBSaExWdkxKbTVnQm5ERGFaM09NemMwN3MyQ3BxRXppNnI0aUtpbVpXSlI3U3VWMnFlcnNTMld4aXhYdWFXbktTSnBQcG5zd1k5bEVrbHpZWUg0U3dZZWhNUmpLNTRjaDZ3R05LdkFyWkRSV0VDMHR2TXN6eC1mM1NMMmdnbXhMMWFvUEQ4VS1jTGJxZ1NneTF2M2V3emZBWUQzTjJUcmxhUWw4b0RCTkJ0NGQxVkJ2Q1JHVHpB?oc=5",
+      "description": "SEBI Warns Against Fractional Real Estate Investment Platforms: 6 Safeguards Investors Should Know &nbsp;&nbsp; Dalal Street Investment Journal",
+      "source": "Dalal Street Investment Journal",
+      "publishedAt": "2026-12-22T09:15:14.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "f983d511",
+      "title": "Actress Bhumi Pednekar buys ₹5-cr apartment in DLF's The Westpark in Mumbai - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdC1DYTlfbnlOWUJuZ0VwY0xjdUxFN1hzRGhPLVEtQjNObm9CWFloQ3dvbjRSYXZRMmltcm4tUzJGWVdBWXJncHJJMl9sYksxNkxDeFpPbG5WRUMyYlZGS2RlTUNneGYweS1GdWxmcXU5UExrOTBwVmItazZFMV91MTNyZkhtY3QzdWkwb2F0ek5UX1ZaU0hCanp4Q1FJc1FZcmRYbWprOFF5a2FLZi1GUXdRekU0R1o5bm5JZUdId21tU1ltOWt2ZmxON3ZHMGNheXRZd0ZrREFGOHhWNEo1d19aTHNDZmRQ0gHuAUFVX3lxTE9fQkU1aTRoR0wxdXM5WlJKc3hYRUNUQmE5ZWhOTm4wYmlkbVhuNW1KUURreGNCMnJfbzl2aERjUVFvZVV5UGZ2Q3BYMUI5b3ByYWlkc3BLcVdFb2p6ckotOHpmTG0weS1DTW15NkpvN3hoMGpDRm55RXdkdkdHelhfaTF1VG1XSlYyYk9WbnZnMUNoRTV1R25Cd05obmhrSVczamloZWRiRmpDeVNyZzZ1cFVCMEs3Zkd6TkJfZFc1T0N0OFpQRmlYcFVHV3JTVzBkcFZYTWREeWZacXhpZTNCNkkyNm9DRFFKRXZKTWc?oc=5",
+      "description": "Actress Bhumi Pednekar buys ₹5-cr apartment in DLF's The Westpark in Mumbai &nbsp;&nbsp; Business Standard",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-22T08:59:15.000Z",
+      "city": "Mumbai",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "DLF Limited"
+      ],
+      "stream": "projects"
+    },
+    {
+      "id": "33925f80",
+      "title": "Mt K Kapital, Japan's Marubeni to set up $450 mn India housing fund - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVFBNVU9oNVlWd211TS1YOG80OEc4ZXZjeDVZLW9ET1JZSXdKLS1GQllPYTItS0VGYjNSeVpkRjNBYU00SGNGYnoyNVhZQUdUanVWNFdWc2loM0g0MVBsMzRWaWE1X2U0dzA1X1N4VFBOMkdJWFFCakFjV1EzSW9QdnNGM1NrOTJiZXVsZmgxbUdxYWtXNjZqdXNKN1hDWkhmNGVtUjJwWm1jdzVLd1BlNW8xcTVOQ1dpSXlUdVBOUjhnT0otT2pqX1JKREJZd9IB0wFBVV95cUxPUWhSUkF5aVdNbUVYVkNmSTNpVXBFcE9EZjI3ekVVTnNNQWMzVjNfelh4akZaQUxBZ2FxTjREYzk5VWR5U29ZZVY2U0Y2N2NTRldzUE5kby1qX29obWZxX1NnU2dZTWU4TmZleVM3OVlKWFdiNlR1YWtBTTFxeC1TR2JadTN1eUo4cjN1UnpVSjJGZ1psSnRYaG43UFdqRjVZQVBRN2ZHLWtSeWd2OVpkVkFsWlhDVExRSTFtZDJQYUd0QU0xXzlKa1NqNVp5RVR3ZTdF?oc=5",
+      "description": "Mt K Kapital, Japan's Marubeni to set up $450 mn India housing fund &nbsp;&nbsp; Business Standard",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-22T06:03:23.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "a1a18a76",
+      "title": "Investing in fractional property? Sebi has a warning for you - India Today",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaWJza1A2NWFzS3V4SE11clg3TjA1MWtTaVlPVGtnVWRUZy03MzVPMjRjWTVBOUQwaWp2NTI4U2NRdWdjc0Z4ZmNFNXJBMkxiVktqYVlpMFo0ek1KUGYyTHhsRVh5NGxENS1MMlBWY3Z3cG5rNS14SWNJbUcyUTZza09ZakVOY3hzcWpyR09xYlBsQ3FJV1c4Tzh6Q284QnU0QkNIM3BYLTZuTl9HVVA0Q1hKN1J3cFZybjZwUGJWWFjSAcABQVVfeXFMT2lic2tQNjVhc0t1eEhNdXJYN04wNTFrU2lZT1RrZ1VkVGctNzM1TzI0Y1k1QTlEMGlqdjUyOFNjUXVnY3NGeGZjRTVyQTJMYlZLamFZaTBaNHpNSlBmMkx4bEVYeTRsRDUtTDJQVmN2d3BuazUteEljSW1HMlE2c2tPWWpFTmN4c3FqckdPcWJQbENxSVdXOE84ekNvOEJ1NEJDSDNwWC02bk5fR1VQNENYSjdSd3BWcm42cFBiVlhY?oc=5",
+      "description": "Investing in fractional property? Sebi has a warning for you &nbsp;&nbsp; India Today",
+      "source": "India Today",
+      "publishedAt": "2026-12-22T05:39:59.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "a5ec3a1c",
+      "title": "SEBI Issues Cautionary Notice Against Unregulated Real Estate Fractional Ownership Platforms - Legal Wires",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNVdnU2VPN2tYRFBoS2JKRVo1dGptVm1PQXFoY3RwUlVkTTZ2THVOUFdUNUdMby1hWHc2NjVkN0tmeDlNcm5pU1I4S3I5bWV2YzVTUmhxSDhiR09TYVFVZGM0ZEhndVdZYnhLSlJiTy1YNE1VZU5wWFY5bG9FSUhqWEJQejA4S2h2d3JnMW5n?oc=5",
+      "description": "SEBI Issues Cautionary Notice Against Unregulated Real Estate Fractional Ownership Platforms &nbsp;&nbsp; Legal Wires",
+      "source": "Legal Wires",
+      "publishedAt": "2026-12-22T05:04:52.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "5e2bdbc0",
+      "title": "Sebi Warns Fractional Realty Investors of No Redressal Access - Multibagg AI",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNnJlVU5uTG1Hc2RGWGZSSERwWXUtMDdZSDNZTWZIRDR4QzNURnNKSjFvdjZORjdHMlA3T3pBQThQOW1xMTdaSUhIUlgwOWNxMFNOb2NveHQ2WTJYZTJ6SHZ1Rzlyc2hJV2hPSHpXSGlMVnVSRWJkNVRNU1l4cVlFaGlhSkR2UXI3NURDRW5uYw?oc=5",
+      "description": "Sebi Warns Fractional Realty Investors of No Redressal Access &nbsp;&nbsp; Multibagg AI",
+      "source": "Multibagg AI",
+      "publishedAt": "2026-12-22T05:00:39.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "418d967c",
+      "title": "Sebi warns investors against unregulated platforms offering fractional ownership in real estate - ETLegalWorld",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPNmtzdFEzcHcybk5IaFdfWHV4a2xoOUZkVnluc2hoU1ZhajFWVldpUVpDWXJWU0J0VU9CMUdWckExTWtRTWhxVHlMUHpIRFg5WWVfaXNtaHE5R25aeFhpRFY1aFBVLW5yeWlOMmVUWVZGUE1sZkJGT0FEVjVoMW9ldWdwa2tLU2tRUGNOdWh0Qk1xSTNFSnpoTGd0OUNfVV80SXJvdHdqczNkbG1wYW96OUk4aHpVVHVBU2ZFZFAwcmJIREc3REliMGk3cGR6Qm5nLUFpbzdtcU54UlhBU0I5V2s1OVptWkNON01nVlh6SU9LVENyTW5z0gH8AUFVX3lxTE9XRl9QcldETDZhX3lqTkNlVjlxZUhIcy1TRE5YRTBCYUlrRFdLVlZ4eEY5a3lwdHdsa2xvTzRvZkZza01lV0VURUI4VG1IbUxjYl80X3JjTTFGeFhoYXBBanctUnVFczhkRkRBNG1KTm13QVRoLU80bzJUZW5zam1YOGhyeUoyQVhITXlSeDJ6VmFheVRob01tUnBTN1J6bkE3MHBYM3dleEk5QTBfdmJ5S1Jha3VEZVNxMDFibTFObnlzQTc1SmZ1cDBMdW1MSkJRakNSN240XzhDUXM3X1JSTk85VGEzM20xaUhmYnU0dFpjMFM1VFh5N3NONQ?oc=5",
+      "description": "Sebi warns investors against unregulated platforms offering fractional ownership in real estate &nbsp;&nbsp; ETLegalWorld",
+      "source": "ETLegalWorld",
+      "publishedAt": "2026-12-22T04:04:12.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "c19e5ead",
+      "title": "Keystone Realtors signs MoU with Japan's Marubeni Corporation to explore real estate opportunities - ET Realty",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNZENOZlZ4TFkxRmZMMG9Cc1BNOTJPVHVwTlhVcXAzUDBNamY4b0V1NXc1QW92ZkRqWmZNemZFaHRfV2JJeTN1Z3lRcDR5MFJEMWNDaFVzc2d6VUhSUnMtWC01enZ0QlFPa3c0RWVESjRQdldPOFJzZHdjMVZjOXh5NjFaVkVUVVBzMW05UGRQcWJGcWgxRUV1SENSWUp3c2lXbXVTWjdUS2ZDNVZGQ3JaN2N3NHZGSWF0dVdraHp3YUpBVXhGWXl5UnRuX3ZiWkNWUnVlNDZ6QjllWFQtNzBtNzBGSFpyV1NlTmVFeHYwNkpwNk9QVy15SjkzLW5oZHZvQVAxelBhcXh2aDFY0gGMAkFVX3lxTE1kQ05mVnhMWTFGZkwwb0JzUE05Mk9UdXBOWFVxcDNQME1qZjhvRXU1dzVBb3ZmRGpaZk16ZkVodF9XYkl5M3VneVFwNHkwUkQxY0NoVXNzZ3pVSFJScy1YLTV6dnRCUU9rdzRFZURKNFB2V084UnNkd2MxVmM5eHk2MVpWRVRVUHMxbTlQZFBxYkZxaDFFRXVIQ1JZSndzaVdtdVNaN1RLZkM1VkZDclo3Y3c0dkZJYXR1V2toendhSkFVeEZZeXlSdG5fdmJaQ1ZSdWU0NnpCOWVYVC03MG03MEZIWnJXU2VOZUV4djA2SnA2T1BXLXlKOTMtbmhkdm9BUDF6UGFxeHZoMVg?oc=5",
+      "description": "Keystone Realtors signs MoU with Japan's Marubeni Corporation to explore real estate opportunities &nbsp;&nbsp; ET Realty",
+      "source": "ET Realty",
+      "publishedAt": "2026-12-22T03:33:56.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Keystone Realtors"
+      ],
+      "stream": "reit"
+    },
+    {
+      "id": "b36e3029",
+      "title": "MMRDA secures ₹1,163.35 crore in bids for two residential plots in Mumbai's BKC - ET Realty",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdFdWQm0zbTVZWHBOaTR3VXRqbS1paHBQdU9mY1Job1NETy1VcnlUaFJTMG9uVHlKOFNrdzBzREdRWlh4Vl8tOXlFU3M4Z3NkWEZlSEhzTWg2NnVnUWlHVkVodDRUamhXVklhdEs4ZjcxaUNxODBnbVhkTWVWTVF5X3dZak1lbkcxZ3B2dE5lX2pwbmdWMXdNNEotWlVtX2o5bEpMNHJTSGZhTktlelFOOEF6eTBkak5WZ1pENkx6b1ZZZThNZWlXdjJPYWdXZ3ZrU1pFVUlhaGYxZEFvVTU3YtIB5gFBVV95cUxQbHFSMms5elpleFV4ZVlUQWwtYWd0YUtSMmpZRTR1SjNEaWR1eEtxSXZIb2VtSGswalFaVUJ5NGJPWVhDRjU5Y0w5c0R3Vm12LVdCRU1BczR4eVBHbkxtY09maWZUOG5uaFcxSjlDV2VVaGphN2VSeGxuaGNhSndaQ2VjME4wck13M3R5SldsZExkT25Td0g5Wl9DeDI0UkF5YzhPcUNtUk9qNXp5b0NtVHJ3b2g0MG1HNVZzQWswMy1wZjBuekFNUklVQUt3dDFVOEhCLXVvQnlIYjdISGhFVThpYzlOUQ?oc=5",
+      "description": "MMRDA secures ₹1,163.35 crore in bids for two residential plots in Mumbai's BKC &nbsp;&nbsp; ET Realty",
+      "source": "ET Realty",
+      "publishedAt": "2026-12-22T03:19:47.000Z",
+      "city": "Mumbai",
+      "category": "Approvals & regulation",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "policy"
+    },
+    {
+      "id": "e3bef868",
+      "title": "Marubeni Enters India’s Real Estate Asset Management Business Alongside MTK and Signs Memorandum of Understanding with KRL to Explore Broader Collaboration - Marubeni Corporation",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IWXNyb3VGY0o0MVhMNFpyN3lDV1ctSkhMZm5IdEVwOW5CNkxpRmF4TVBGclNqYXhGNXpNUi12UFQzeHdoVE1xb01oZUhGZHZxckJybWNOYmlLRnZFSjVZVkliNGJpazQ?oc=5",
+      "description": "Marubeni Enters India’s Real Estate Asset Management Business Alongside MTK and Signs Memorandum of Understanding with KRL to Explore Broader Collaboration &nbsp;&nbsp; Marubeni Corporation",
+      "source": "Marubeni Corporation",
+      "publishedAt": "2026-12-22T02:03:48.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "10a69680",
+      "title": "India's Real Estate Investment Falls 29% To $7.5 Bn, Domestic Share Hits 57% - BW Businessworld",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcTV4MUdZNG1tdHZiMmhuSlF1N3ZGUXpMMmN0NkZBU2FJMnlaNnZIeTc1YmhDdTZDcmoxRk80a1h0S3V2aHZ0bWNIOGFLRTJOa2tISjF5LXBqQ2VDSGlwU2FKODdMZ0N0Y0ZJVzNKRlg0bnJqUUd4NTRQdDJhYm9zOUMtampfb2xFejhOS0ZKdnJRVkN4eGxHMDdsdXlILW5pREhQejlJelktc0dyNDZvb1ZDS2RGbzg?oc=5",
+      "description": "India's Real Estate Investment Falls 29% To $7.5 Bn, Domestic Share Hits 57% &nbsp;&nbsp; BW Businessworld",
+      "source": "BW Businessworld",
+      "publishedAt": "2026-12-21T20:24:34.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "3b8b4be6",
+      "title": "SEBI warns investors against unregulated fractional real estate platforms: What you should know - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNTBpQk1wU3BoSDFGMU5PWWh4U2tWUEp6blhyYWR5OUpGUTNDbFdMVGZvemRuZFV4NDV2UjJ4NnBFbkdsUThtNTA0Yjg2ME5HU1dHcGZCTWtvZndDQ294cUtrdVVzNWs5Y2JRRGE4THQwYTJVUkxHa3Z1Z1k1RDZoNXpnZ3BvTld2WVdUZ0hmWnV4ZkNad2hxQmkweW1LV3JabEliVjJNS0x0am9qR2FncjllSDJaMnZkLUx2cDU4Q2dPVjRDNUh3M3NrYnN6UTl5d1lnS3RUMHdBaXNfTTBKYnJ3ZkF4SnFRR3pYaEc0VXp4UdIB9wFBVV95cUxNQWs3Uy12WDJERnRfYnZRNXZMYmhLM0UwaEhXbC1tVVFsOXJwMVg5ZDl1UGp0TFA5RnVvNTRFbWNIbzJFbEFia2dZZ242SC1rc01nanJUZEgxeDUtSmZ5WWFFckROYUZ0b2NFWndLOC1WVmNaYWhVM2tIOUpqYmlNZE9DNUxKSjZpaEp6dzdvMjM3YkdLNXBlakl2c0F6NVhlRllOT0JYMmZsVmJzTVJ5a2VyQkpnM1J6WF9YbjNtWFpRa0h1QkR0SnZfWGRaZVVsRERyOXF5eUFYeVhDd05POXNOMW4tYzdlTHctQ3ZoYXR0Z3FCT2p3?oc=5",
+      "description": "SEBI warns investors against unregulated fractional real estate platforms: What you should know &nbsp;&nbsp; Livemint",
+      "source": "Livemint",
+      "publishedAt": "2026-12-21T17:55:27.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "99f7a352",
+      "title": "SEBI warns investors against unregulated fractional real estate investment platforms - The Hawk",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZi1NejhBamllOWtBUW95U2Y2MnRfdHFKd3k3M2R6dE1zMG05OHYzTUNmTGNWREZnOEJLTlNJQUJaZUhpcFFRWHd0YVk1MVRCak9mOUV2dVJ2YXVmWGNXdk9vblFPZTEyRjE1U0lBYjliR2pLMlBsNWlSV3JwX2JHNzlWOXF1TjRkdW1jb096VUt1QVpfMEx4dEVZaTR6TUY1bGJILThzWlN0YXF5SEd1ek5ENEVWcGwwNm0yeHNOdU1JeDNpSDl2ZXBkMFBpc19GVjhxU0RlbmV3UQ?oc=5",
+      "description": "SEBI warns investors against unregulated fractional real estate investment platforms &nbsp;&nbsp; The Hawk",
+      "source": "The Hawk",
+      "publishedAt": "2026-12-21T15:29:19.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "bac11625",
+      "title": "SEBI cautions investors against unregulated fractional real estate investment platforms - Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSW1LVjloUjZmTUNwcnlZOXBMNFRaTEItdzI5Ymp1TVNORnM4OWgtemtoUXc0eVhGaWsydmQ2alJNUGRlMFZmOHlEYlVsN0lZRG93YnNlSmtUdEpXdzU2OEI0Tkl0dkxyeFZmSWhqa3hTd05ibldnUXR6elJwcmJUYXRQb2poOHFneDd3aHdoaUNtT1FsLVZ0TTRVWnY1WGh4QlNkb29YeDhkb2dGYUNQUTVsenV5bGNoSzl3MVNDdDZXR2JiU09taWp2YnJ5TFh5RDhBWjJSVTZGczFSYUVnbGhTcC05a3fSAewBQVVfeXFMUGQxVklkdl9JWHViM2Zkb0xiem50ZjFxQ0IzbjQzdEcxczM1TUhUbW83TlZvTk9JUWlXSFAteXZjVEM4aTZzSVZWTkFPRmZqLUNCOVI2cWRKSFZseEJVMWpYakxJRjBaSzVnLUs5aW9IVHZnV2xmRlhIX0ozUUVXTU0yZEcwQjBBOGYtR3o0UWd4eWE5OUs4YmZKQnl4YXkzcndvRUExczZlbnlFS0s2cWUzUmZ1NUJRN25OUWkyTEZ0aXRpeW9LYjR6Z0tHM0FZS29VZVpxZVV0bHIxeWROVUpiSTBwZGkzdS1xekU?oc=5",
+      "description": "SEBI cautions investors against unregulated fractional real estate investment platforms &nbsp;&nbsp; Moneycontrol.com",
+      "source": "Moneycontrol.com",
+      "publishedAt": "2026-12-21T13:40:56.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "fa3d4d74",
+      "title": "India Real Estate Investment Down 35% in 2026: JLL Report - Rediff Money",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYVBxcGlKckFIQ0U2bzUxRzl5cURLRk9ycWNsSjF0Y1JoU2pXdjVzcGpqX1A5TUdWOXhGUGZzUjkwZTN6RjNuYXlYS0ZxQnpYZ1NBM3RKdm1ia2lZdG9RckVTWnBpdm5obVRLemhsR3lwejRwcVpNRE91X1N4Z3ltQWFOSjlkNzdtMEVCcGlRRG1zeWFRdExmd3R1cXJkaXBTcmJHZnZLWU5sbS15LW54SNIBtgFBVV95cUxPVlA5dVd4QVdyYjU0QVRnNHBwakZqdWdSbDRTdEJWd09ZVHg4c1NWWmRQUGU1Nk1mUUllNkZFVGVoelN4dWsycC0tdnNUX216MUp4UVdzQWNuNXcwdV8zanprXzFLd1FGcVpzNG4wTDlQUTdzdVNnVjRCRm03a0ZVdW53Y082ZGVfNjJBdUFFczZZeHk0UDJKSXVGYWxrX2d2Q045MzY3M0VDVDJvMk84ZFZuYzFEUQ?oc=5",
+      "description": "India Real Estate Investment Down 35% in 2026: JLL Report &nbsp;&nbsp; Rediff Money",
+      "source": "Rediff Money",
+      "publishedAt": "2026-12-21T13:22:01.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "3c9991b3",
+      "title": "SEBI cautions public against unregulated platforms offering fractional real estate ownership - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQc0FtU1YzZnhOTmh1eDVjRGRpSDVPWUE1c0NLR2dVTWVNYVZSZlRWT2dwRnVGQWVsVi0zamRzSzFhTDhxZktYM3FjdXhVSmZHUWpyYnAtLS1NSXlhNWYtQ0kyLW1VWW40eEZCdVRjZTNxSWRXd3JvS0hlNzRfT1VPMlphZUZlUlpjYzhKejJycUV0enFLalJtNFdudWthWDFtaVBmUEJlNHYwbHRNMjRtTExla2VoNTBYN0Q1S3AzTG50MENuQmR2N1AwN0htT3E2em4zdnUybU5QMnND?oc=5",
+      "description": "SEBI cautions public against unregulated platforms offering fractional real estate ownership &nbsp;&nbsp; ANI News",
+      "source": "ANI News",
+      "publishedAt": "2026-12-21T11:14:00.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
       "id": "f768651",
       "title": "Mindspace Business Parks Reit to raise ₹18,200 cr via debt instruments - Business Standard",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSnhBTzBsY01WejZRMkdENWQ3TnRuSVRfVGFxR3hsZVZ2a3dzOG1ac25XM0o2cFNJcHdJQVJMSDVxbXFTaUoyZGU2SDNYTGhVVld4MGwxOVF1dDJ2TDhqbDlYODB5eWdBbXdZTUw0Qk8xU0hUeUdkTjI3V2wxRXdmTTc4YlJ3MHZjWG1aRDQ2UkFhQnIzYnpYR19Lb0lCVlVLZ0RfTm9VTnItT19xU0JWeklFaW1VVzRqZlhSUm55VjlxOWRVNk52N0xOWjJ6OEZTR0Jv0gHYAUFVX3lxTE83WUtxaTVEOUpyQTVtcTFxZHhQTkJvNUxVMmJWY2NjSDJ6WHlvOHJMRzdqaGlFYjNBbVBhTl94MmJ2eTRaTTdjLVNmV1ZMMDZXejdxX1g2WDk5VVdUeTNHYkpzcUNyU3IwZ3VqaDRnY1pBUFdPM2s5aUN4TlN3WkJiUXZqNnBCa1RxQkc1M1hwbkhubDdwbkp3elk2ajJkZW81VmhtNnJWYTQtbDdvbkZ5R0pIb1lqZ3R3T1FTNnlnZkIxQXRRSHZ3dTdKVW4wM1BlUEc2V213Rw?oc=5",
@@ -195,18 +424,18 @@
       "stream": "reit"
     },
     {
-      "id": "e448a5f8",
-      "title": "Mindspace REIT to Raise Rs 18,200 Cr via Debt Instruments - Rediff Money",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMWlSc1VEWmdOdC1kVlpNZEVaUm1QejI5NzN1OFBBS2NSWlRFY3o5NUd2MS03cHA2eUlfMnU2NVpVVWxBSG1mMmZUcXVKSGtzVG51eUhEb29YQlg1SV9ZOS1VTnFUMXdQLUpxNC1oR2pnWVlxYWltUFVxdTg2c00xX000dmk3SXdYMU93LVVsQnNZaVA2d3JOSlkzT2ZFeTRpbGFmSWlaWFZVekZwNHfSAbMBQVVfeXFMUHFPRk5fRWNhX2Z5YmVpZlQtOUlRWG9DcE04UGZWcGI2SFZXRVdFR0kxX280eUQwOTVZakJQYWtmVFhPbDV2bHZ4cnVram1RcGIyaGVQaUFZNmpNVFdOZU1adGxHUEE2XzVPUE53SVI5OTZMWlVrMU12T2dkZTZwcWs0SUx1RG5GM2xMbTBlZHNzcFlhRTFMa0g5Q2EtdTFsOTFiTHpPdDM5Rnp6TGVvQTFTeFE?oc=5",
-      "description": "Mindspace REIT to Raise Rs 18,200 Cr via Debt Instruments &nbsp;&nbsp; Rediff Money",
-      "source": "Rediff Money",
-      "publishedAt": "2026-12-21T08:31:00.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "positive",
+      "id": "1050f782",
+      "title": "Apartment or independent house? Bengaluru homebuyers debate space, privacy, security and convenience | Hindustan Times - Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNU05qOHA5Q1ZGYThyajcwcVRtZ2pwV0hhaWxkMk5PTG1aNTNXVzVLdmlKT21QQ0YtY3c3MEJiemF5S3B2RUtfbzZnVU14ZnQ2R0Y5bUVkSjk5SjFSV1c0N0dxeFRwZC1GVjZGb000QTFGTFVod2hiRE9UQU5QZXZmaXMxNFBPSkdWRHhrZ3ZvUlVnQUdGSkYtM0xaUXZXMGVxMGVyTExxMXFFZGIzS3c4NWxPQW9lU2tZWHZ4SWhieFJwZmdSaHpZRERLcTlqMlNxNzNiWmFSY1JFZGY5ekhqV3kzazhlWlZndUgwWDkyTjNxZzZ5cV9lQlY4NzNwN21Va3BZU3BaaEcwRUnSAZACQVVfeXFMTkVMNUJxbVVBYzgxTkVXbXotNWswUncxWGVJZE9tSHRwaGZWWXRua0d1YWJWb0tSNGMtZUt0djlBUVZ5ZXBUTWlTam1EQzhIckZzZDM5NU9IV1BKOFR2YUVORHNsdndydndYT0tuN0JPdnRGT24xbzhJQ0hWd0Nyc3Z4QmRISWlFZUE5bGVCWUxhYWxfWXFjOVpLcGZZODNyaHJhdF81UEpTTmJQMnRtcU4xTTVBY0hMX2pFZVV2Qms4UnNBRF9TOFV2eHBKdjVrb2NZZGxHTG41LUU4WDc0Mjdqal91VmZrMkk4NkdQeTM4b2w5OTVJaTNWVmpMZHVsZ05hVEM0WXBTbUJRSmUyeDI?oc=5",
+      "description": "Apartment or independent house? Bengaluru homebuyers debate space, privacy, security and convenience | Hindustan Times &nbsp;&nbsp; Hindustan Times",
+      "source": "Hindustan Times",
+      "publishedAt": "2026-12-21T07:18:43.000Z",
+      "city": "Bengaluru",
+      "category": "Land & acquisitions",
+      "tone": "neutral",
       "priority": "normal",
       "entities": [],
-      "stream": "reit"
+      "stream": "land"
     },
     {
       "id": "e6f3adcb",
@@ -239,80 +468,224 @@
         "Keystone Realtors"
       ],
       "stream": "land"
-    },
-    {
-      "id": "10a69680",
-      "title": "India's Real Estate Investment Falls 29% To $7.5 Bn, Domestic Share Hits 57% - BW Businessworld",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcTV4MUdZNG1tdHZiMmhuSlF1N3ZGUXpMMmN0NkZBU2FJMnlaNnZIeTc1YmhDdTZDcmoxRk80a1h0S3V2aHZ0bWNIOGFLRTJOa2tISjF5LXBqQ2VDSGlwU2FKODdMZ0N0Y0ZJVzNKRlg0bnJqUUd4NTRQdDJhYm9zOUMtampfb2xFejhOS0ZKdnJRVkN4eGxHMDdsdXlILW5pREhQejlJelktc0dyNDZvb1ZDS2RGbzg?oc=5",
-      "description": "India's Real Estate Investment Falls 29% To $7.5 Bn, Domestic Share Hits 57% &nbsp;&nbsp; BW Businessworld",
-      "source": "BW Businessworld",
-      "publishedAt": "2026-12-20T19:30:05.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "1050f782",
-      "title": "Apartment or independent house? Bengaluru homebuyers debate space, privacy, security and convenience | Hindustan Times - Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNU05qOHA5Q1ZGYThyajcwcVRtZ2pwV0hhaWxkMk5PTG1aNTNXVzVLdmlKT21QQ0YtY3c3MEJiemF5S3B2RUtfbzZnVU14ZnQ2R0Y5bUVkSjk5SjFSV1c0N0dxeFRwZC1GVjZGb000QTFGTFVod2hiRE9UQU5QZXZmaXMxNFBPSkdWRHhrZ3ZvUlVnQUdGSkYtM0xaUXZXMGVxMGVyTExxMXFFZGIzS3c4NWxPQW9lU2tZWHZ4SWhieFJwZmdSaHpZRERLcTlqMlNxNzNiWmFSY1JFZGY5ekhqV3kzazhlWlZndUgwWDkyTjNxZzZ5cV9lQlY4NzNwN21Va3BZU3BaaEcwRUnSAZACQVVfeXFMTkVMNUJxbVVBYzgxTkVXbXotNWswUncxWGVJZE9tSHRwaGZWWXRua0d1YWJWb0tSNGMtZUt0djlBUVZ5ZXBUTWlTam1EQzhIckZzZDM5NU9IV1BKOFR2YUVORHNsdndydndYT0tuN0JPdnRGT24xbzhJQ0hWd0Nyc3Z4QmRISWlFZUE5bGVCWUxhYWxfWXFjOVpLcGZZODNyaHJhdF81UEpTTmJQMnRtcU4xTTVBY0hMX2pFZVV2Qms4UnNBRF9TOFV2eHBKdjVrb2NZZGxHTG41LUU4WDc0Mjdqal91VmZrMkk4NkdQeTM4b2w5OTVJaTNWVmpMZHVsZ05hVEM0WXBTbUJRSmUyeDI?oc=5",
-      "description": "Apartment or independent house? Bengaluru homebuyers debate space, privacy, security and convenience | Hindustan Times &nbsp;&nbsp; Hindustan Times",
-      "source": "Hindustan Times",
-      "publishedAt": "2026-12-20T05:58:27.000Z",
-      "city": "Bengaluru",
-      "category": "Land & acquisitions",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "land"
-    },
-    {
-      "id": "3d1e4661",
-      "title": "Arkade Developers launches ₹1,000 crore Grade A office project in Mumbai - scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZkp6VXBEME5yNUVoZEhwbDJ2SkFwa2V3eGt3MTJBdHJfVjF2M2RRWGRqdWNhUHFwUG41OEV0V1R0empvb3pYM25IeVVidlU0ZFRteDF6aGZtY1pBSWhJOFo0dFc3YTgyU1RwV1E5czBFQnFRcW1JX2hDbkF1LVdLZzJUejZ4dkdaWEptamdhZEFzQllNbENnMG5RT0dIRHVmODBJTkFSdVBHS0YwQW95OV9lN2EyVWxQbFFoR3NEYW8ycEU?oc=5",
-      "description": "Arkade Developers launches ₹1,000 crore Grade A office project in Mumbai &nbsp;&nbsp; scanx.trade",
-      "source": "scanx.trade",
-      "publishedAt": "2026-12-19T19:58:13.000Z",
-      "city": "Mumbai",
-      "category": "Land & acquisitions",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "land"
-    },
-    {
-      "id": "9f53765a",
-      "title": "Beyond apartments: How plotted developments are shaping Bengaluru's next residential growth corridors - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNMTZFZ0tlMVNQU0plWjNwb3FXRVY5VFZDbGhxTG8tbENEOS0zTkcxNzZOOHdCLUowdHRZZ0l4MmVraU9UeGxGdUsybjRhd3ZWWkZESjh6NzNvaF9XVEFJLWt6R3hwUGVEc01ZSlVVUXBVTHFYWTE2dlNBSldIYUc3TnZhbHhVYmlCcWlucXZzV3lGOV95Z0JpcjFRRHNfRWZWQ2QwWXRPUFBuV2d4QWJLbFpoSk5rTlhTSGJpVlZvcFlYaHpOaGNreVVQblhDSWlvS1o0OFRyMTNJWWVmUl9aNG83cUFKckhKZ25oUEJYdTZSOG5wVHRmUmxzeHNWUVFVMkpVZUkzWlYtd9IBjwJBVV95cUxOX2Y3NUlhbFc5YzlaTDczVHVqSVAtZklmMkZ6ZzZXcTV2YVR3bElfWUtYbzdLMjBadGZGVG9TV24zWllVQkg3Sk5RcmVISHJieThMNU4xOTUzSG15WkRJOU1NNk9zVUxnNWFnY3BJdjlhaFJrSnUycVlmOWwzWGlleGZrYlVTUnZncnR2Z19NM1Zkb3RQbjI5LUR6cGNhaFA4OG9xUDhjcERUTzZRRF9TRVJLdi1OeXZ4R2ZfQjd5ckQ1N1VJcnpVZk1vQkptUmpLWThHN0VVeVZpbVBWRXl0eFJiaXFGa0NkOFpGcDEtQTFwOFdHSkxuN2NHR0tSTVltM1pqUWpjUnh4dGhQTi1N?oc=5",
-      "description": "Beyond apartments: How plotted developments are shaping Bengaluru's next residential growth corridors &nbsp;&nbsp; The Times of India",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-19T17:58:00.000Z",
-      "city": "Bengaluru",
-      "category": "Land & acquisitions",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "land"
-    },
-    {
-      "id": "11a63983",
-      "title": "Dr Chandan Dash Examines India’s Real Estate Growth, Emerging Opportunities and Challenges in 2026 - Mena FN",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVi1ab24zeHJYdlc0d1l2cVdzX2ZBbENfcEE1RXQzelFVUGQ0NGFIMW05ZF9PNmZ1SWpLWk12WjkybGh4UHJHWFM1QnRPSkhzMTRyVEI0VnB0akVTbzJ5UTFZSHhuU0d1UTdnekQ3Q0ZBWTJVOUpXb05LdXBCbGJBeWg3MTloQVpRbmlaR2RxLTJxTG1HQlNZUHRaYlQzbVBhb1RDcHlTSEdTaWRmNUJ2amZsVC1IZjc5TlV2Sm56R3YzMWhr?oc=5",
-      "description": "Dr Chandan Dash Examines India’s Real Estate Growth, Emerging Opportunities and Challenges in 2026 &nbsp;&nbsp; Mena FN",
-      "source": "Mena FN",
-      "publishedAt": "2026-12-19T10:19:02.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
     }
   ],
   "items": [
     {
+      "id": "1743e6c1",
+      "title": "SEBI Warns Against Fractional Real Estate Investment Platforms: 6 Safeguards Investors Should Know - Dalal Street Investment Journal",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRG15aUQ1enJMVDltNXZrV1dsWUdJcnJZNGlXN2FPTHZ0cnBSaExWdkxKbTVnQm5ERGFaM09NemMwN3MyQ3BxRXppNnI0aUtpbVpXSlI3U3VWMnFlcnNTMld4aXhYdWFXbktTSnBQcG5zd1k5bEVrbHpZWUg0U3dZZWhNUmpLNTRjaDZ3R05LdkFyWkRSV0VDMHR2TXN6eC1mM1NMMmdnbXhMMWFvUEQ4VS1jTGJxZ1NneTF2M2V3emZBWUQzTjJUcmxhUWw4b0RCTkJ0NGQxVkJ2Q1JHVHpB?oc=5",
+      "description": "SEBI Warns Against Fractional Real Estate Investment Platforms: 6 Safeguards Investors Should Know &nbsp;&nbsp; Dalal Street Investment Journal",
+      "source": "Dalal Street Investment Journal",
+      "publishedAt": "2026-12-22T09:15:14.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "f983d511",
+      "title": "Actress Bhumi Pednekar buys ₹5-cr apartment in DLF's The Westpark in Mumbai - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdC1DYTlfbnlOWUJuZ0VwY0xjdUxFN1hzRGhPLVEtQjNObm9CWFloQ3dvbjRSYXZRMmltcm4tUzJGWVdBWXJncHJJMl9sYksxNkxDeFpPbG5WRUMyYlZGS2RlTUNneGYweS1GdWxmcXU5UExrOTBwVmItazZFMV91MTNyZkhtY3QzdWkwb2F0ek5UX1ZaU0hCanp4Q1FJc1FZcmRYbWprOFF5a2FLZi1GUXdRekU0R1o5bm5JZUdId21tU1ltOWt2ZmxON3ZHMGNheXRZd0ZrREFGOHhWNEo1d19aTHNDZmRQ0gHuAUFVX3lxTE9fQkU1aTRoR0wxdXM5WlJKc3hYRUNUQmE5ZWhOTm4wYmlkbVhuNW1KUURreGNCMnJfbzl2aERjUVFvZVV5UGZ2Q3BYMUI5b3ByYWlkc3BLcVdFb2p6ckotOHpmTG0weS1DTW15NkpvN3hoMGpDRm55RXdkdkdHelhfaTF1VG1XSlYyYk9WbnZnMUNoRTV1R25Cd05obmhrSVczamloZWRiRmpDeVNyZzZ1cFVCMEs3Zkd6TkJfZFc1T0N0OFpQRmlYcFVHV3JTVzBkcFZYTWREeWZacXhpZTNCNkkyNm9DRFFKRXZKTWc?oc=5",
+      "description": "Actress Bhumi Pednekar buys ₹5-cr apartment in DLF's The Westpark in Mumbai &nbsp;&nbsp; Business Standard",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-22T08:59:15.000Z",
+      "city": "Mumbai",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "DLF Limited"
+      ],
+      "stream": "projects"
+    },
+    {
+      "id": "33925f80",
+      "title": "Mt K Kapital, Japan's Marubeni to set up $450 mn India housing fund - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVFBNVU9oNVlWd211TS1YOG80OEc4ZXZjeDVZLW9ET1JZSXdKLS1GQllPYTItS0VGYjNSeVpkRjNBYU00SGNGYnoyNVhZQUdUanVWNFdWc2loM0g0MVBsMzRWaWE1X2U0dzA1X1N4VFBOMkdJWFFCakFjV1EzSW9QdnNGM1NrOTJiZXVsZmgxbUdxYWtXNjZqdXNKN1hDWkhmNGVtUjJwWm1jdzVLd1BlNW8xcTVOQ1dpSXlUdVBOUjhnT0otT2pqX1JKREJZd9IB0wFBVV95cUxPUWhSUkF5aVdNbUVYVkNmSTNpVXBFcE9EZjI3ekVVTnNNQWMzVjNfelh4akZaQUxBZ2FxTjREYzk5VWR5U29ZZVY2U0Y2N2NTRldzUE5kby1qX29obWZxX1NnU2dZTWU4TmZleVM3OVlKWFdiNlR1YWtBTTFxeC1TR2JadTN1eUo4cjN1UnpVSjJGZ1psSnRYaG43UFdqRjVZQVBRN2ZHLWtSeWd2OVpkVkFsWlhDVExRSTFtZDJQYUd0QU0xXzlKa1NqNVp5RVR3ZTdF?oc=5",
+      "description": "Mt K Kapital, Japan's Marubeni to set up $450 mn India housing fund &nbsp;&nbsp; Business Standard",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-22T06:03:23.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "a1a18a76",
+      "title": "Investing in fractional property? Sebi has a warning for you - India Today",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaWJza1A2NWFzS3V4SE11clg3TjA1MWtTaVlPVGtnVWRUZy03MzVPMjRjWTVBOUQwaWp2NTI4U2NRdWdjc0Z4ZmNFNXJBMkxiVktqYVlpMFo0ek1KUGYyTHhsRVh5NGxENS1MMlBWY3Z3cG5rNS14SWNJbUcyUTZza09ZakVOY3hzcWpyR09xYlBsQ3FJV1c4Tzh6Q284QnU0QkNIM3BYLTZuTl9HVVA0Q1hKN1J3cFZybjZwUGJWWFjSAcABQVVfeXFMT2lic2tQNjVhc0t1eEhNdXJYN04wNTFrU2lZT1RrZ1VkVGctNzM1TzI0Y1k1QTlEMGlqdjUyOFNjUXVnY3NGeGZjRTVyQTJMYlZLamFZaTBaNHpNSlBmMkx4bEVYeTRsRDUtTDJQVmN2d3BuazUteEljSW1HMlE2c2tPWWpFTmN4c3FqckdPcWJQbENxSVdXOE84ekNvOEJ1NEJDSDNwWC02bk5fR1VQNENYSjdSd3BWcm42cFBiVlhY?oc=5",
+      "description": "Investing in fractional property? Sebi has a warning for you &nbsp;&nbsp; India Today",
+      "source": "India Today",
+      "publishedAt": "2026-12-22T05:39:59.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "a5ec3a1c",
+      "title": "SEBI Issues Cautionary Notice Against Unregulated Real Estate Fractional Ownership Platforms - Legal Wires",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNVdnU2VPN2tYRFBoS2JKRVo1dGptVm1PQXFoY3RwUlVkTTZ2THVOUFdUNUdMby1hWHc2NjVkN0tmeDlNcm5pU1I4S3I5bWV2YzVTUmhxSDhiR09TYVFVZGM0ZEhndVdZYnhLSlJiTy1YNE1VZU5wWFY5bG9FSUhqWEJQejA4S2h2d3JnMW5n?oc=5",
+      "description": "SEBI Issues Cautionary Notice Against Unregulated Real Estate Fractional Ownership Platforms &nbsp;&nbsp; Legal Wires",
+      "source": "Legal Wires",
+      "publishedAt": "2026-12-22T05:04:52.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "5e2bdbc0",
+      "title": "Sebi Warns Fractional Realty Investors of No Redressal Access - Multibagg AI",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNnJlVU5uTG1Hc2RGWGZSSERwWXUtMDdZSDNZTWZIRDR4QzNURnNKSjFvdjZORjdHMlA3T3pBQThQOW1xMTdaSUhIUlgwOWNxMFNOb2NveHQ2WTJYZTJ6SHZ1Rzlyc2hJV2hPSHpXSGlMVnVSRWJkNVRNU1l4cVlFaGlhSkR2UXI3NURDRW5uYw?oc=5",
+      "description": "Sebi Warns Fractional Realty Investors of No Redressal Access &nbsp;&nbsp; Multibagg AI",
+      "source": "Multibagg AI",
+      "publishedAt": "2026-12-22T05:00:39.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "418d967c",
+      "title": "Sebi warns investors against unregulated platforms offering fractional ownership in real estate - ETLegalWorld",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPNmtzdFEzcHcybk5IaFdfWHV4a2xoOUZkVnluc2hoU1ZhajFWVldpUVpDWXJWU0J0VU9CMUdWckExTWtRTWhxVHlMUHpIRFg5WWVfaXNtaHE5R25aeFhpRFY1aFBVLW5yeWlOMmVUWVZGUE1sZkJGT0FEVjVoMW9ldWdwa2tLU2tRUGNOdWh0Qk1xSTNFSnpoTGd0OUNfVV80SXJvdHdqczNkbG1wYW96OUk4aHpVVHVBU2ZFZFAwcmJIREc3REliMGk3cGR6Qm5nLUFpbzdtcU54UlhBU0I5V2s1OVptWkNON01nVlh6SU9LVENyTW5z0gH8AUFVX3lxTE9XRl9QcldETDZhX3lqTkNlVjlxZUhIcy1TRE5YRTBCYUlrRFdLVlZ4eEY5a3lwdHdsa2xvTzRvZkZza01lV0VURUI4VG1IbUxjYl80X3JjTTFGeFhoYXBBanctUnVFczhkRkRBNG1KTm13QVRoLU80bzJUZW5zam1YOGhyeUoyQVhITXlSeDJ6VmFheVRob01tUnBTN1J6bkE3MHBYM3dleEk5QTBfdmJ5S1Jha3VEZVNxMDFibTFObnlzQTc1SmZ1cDBMdW1MSkJRakNSN240XzhDUXM3X1JSTk85VGEzM20xaUhmYnU0dFpjMFM1VFh5N3NONQ?oc=5",
+      "description": "Sebi warns investors against unregulated platforms offering fractional ownership in real estate &nbsp;&nbsp; ETLegalWorld",
+      "source": "ETLegalWorld",
+      "publishedAt": "2026-12-22T04:04:12.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "c19e5ead",
+      "title": "Keystone Realtors signs MoU with Japan's Marubeni Corporation to explore real estate opportunities - ET Realty",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNZENOZlZ4TFkxRmZMMG9Cc1BNOTJPVHVwTlhVcXAzUDBNamY4b0V1NXc1QW92ZkRqWmZNemZFaHRfV2JJeTN1Z3lRcDR5MFJEMWNDaFVzc2d6VUhSUnMtWC01enZ0QlFPa3c0RWVESjRQdldPOFJzZHdjMVZjOXh5NjFaVkVUVVBzMW05UGRQcWJGcWgxRUV1SENSWUp3c2lXbXVTWjdUS2ZDNVZGQ3JaN2N3NHZGSWF0dVdraHp3YUpBVXhGWXl5UnRuX3ZiWkNWUnVlNDZ6QjllWFQtNzBtNzBGSFpyV1NlTmVFeHYwNkpwNk9QVy15SjkzLW5oZHZvQVAxelBhcXh2aDFY0gGMAkFVX3lxTE1kQ05mVnhMWTFGZkwwb0JzUE05Mk9UdXBOWFVxcDNQME1qZjhvRXU1dzVBb3ZmRGpaZk16ZkVodF9XYkl5M3VneVFwNHkwUkQxY0NoVXNzZ3pVSFJScy1YLTV6dnRCUU9rdzRFZURKNFB2V084UnNkd2MxVmM5eHk2MVpWRVRVUHMxbTlQZFBxYkZxaDFFRXVIQ1JZSndzaVdtdVNaN1RLZkM1VkZDclo3Y3c0dkZJYXR1V2toendhSkFVeEZZeXlSdG5fdmJaQ1ZSdWU0NnpCOWVYVC03MG03MEZIWnJXU2VOZUV4djA2SnA2T1BXLXlKOTMtbmhkdm9BUDF6UGFxeHZoMVg?oc=5",
+      "description": "Keystone Realtors signs MoU with Japan's Marubeni Corporation to explore real estate opportunities &nbsp;&nbsp; ET Realty",
+      "source": "ET Realty",
+      "publishedAt": "2026-12-22T03:33:56.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Keystone Realtors"
+      ],
+      "stream": "reit"
+    },
+    {
+      "id": "b36e3029",
+      "title": "MMRDA secures ₹1,163.35 crore in bids for two residential plots in Mumbai's BKC - ET Realty",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdFdWQm0zbTVZWHBOaTR3VXRqbS1paHBQdU9mY1Job1NETy1VcnlUaFJTMG9uVHlKOFNrdzBzREdRWlh4Vl8tOXlFU3M4Z3NkWEZlSEhzTWg2NnVnUWlHVkVodDRUamhXVklhdEs4ZjcxaUNxODBnbVhkTWVWTVF5X3dZak1lbkcxZ3B2dE5lX2pwbmdWMXdNNEotWlVtX2o5bEpMNHJTSGZhTktlelFOOEF6eTBkak5WZ1pENkx6b1ZZZThNZWlXdjJPYWdXZ3ZrU1pFVUlhaGYxZEFvVTU3YtIB5gFBVV95cUxQbHFSMms5elpleFV4ZVlUQWwtYWd0YUtSMmpZRTR1SjNEaWR1eEtxSXZIb2VtSGswalFaVUJ5NGJPWVhDRjU5Y0w5c0R3Vm12LVdCRU1BczR4eVBHbkxtY09maWZUOG5uaFcxSjlDV2VVaGphN2VSeGxuaGNhSndaQ2VjME4wck13M3R5SldsZExkT25Td0g5Wl9DeDI0UkF5YzhPcUNtUk9qNXp5b0NtVHJ3b2g0MG1HNVZzQWswMy1wZjBuekFNUklVQUt3dDFVOEhCLXVvQnlIYjdISGhFVThpYzlOUQ?oc=5",
+      "description": "MMRDA secures ₹1,163.35 crore in bids for two residential plots in Mumbai's BKC &nbsp;&nbsp; ET Realty",
+      "source": "ET Realty",
+      "publishedAt": "2026-12-22T03:19:47.000Z",
+      "city": "Mumbai",
+      "category": "Approvals & regulation",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "policy"
+    },
+    {
+      "id": "e3bef868",
+      "title": "Marubeni Enters India’s Real Estate Asset Management Business Alongside MTK and Signs Memorandum of Understanding with KRL to Explore Broader Collaboration - Marubeni Corporation",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IWXNyb3VGY0o0MVhMNFpyN3lDV1ctSkhMZm5IdEVwOW5CNkxpRmF4TVBGclNqYXhGNXpNUi12UFQzeHdoVE1xb01oZUhGZHZxckJybWNOYmlLRnZFSjVZVkliNGJpazQ?oc=5",
+      "description": "Marubeni Enters India’s Real Estate Asset Management Business Alongside MTK and Signs Memorandum of Understanding with KRL to Explore Broader Collaboration &nbsp;&nbsp; Marubeni Corporation",
+      "source": "Marubeni Corporation",
+      "publishedAt": "2026-12-22T02:03:48.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "3b8b4be6",
+      "title": "SEBI warns investors against unregulated fractional real estate platforms: What you should know - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNTBpQk1wU3BoSDFGMU5PWWh4U2tWUEp6blhyYWR5OUpGUTNDbFdMVGZvemRuZFV4NDV2UjJ4NnBFbkdsUThtNTA0Yjg2ME5HU1dHcGZCTWtvZndDQ294cUtrdVVzNWs5Y2JRRGE4THQwYTJVUkxHa3Z1Z1k1RDZoNXpnZ3BvTld2WVdUZ0hmWnV4ZkNad2hxQmkweW1LV3JabEliVjJNS0x0am9qR2FncjllSDJaMnZkLUx2cDU4Q2dPVjRDNUh3M3NrYnN6UTl5d1lnS3RUMHdBaXNfTTBKYnJ3ZkF4SnFRR3pYaEc0VXp4UdIB9wFBVV95cUxNQWs3Uy12WDJERnRfYnZRNXZMYmhLM0UwaEhXbC1tVVFsOXJwMVg5ZDl1UGp0TFA5RnVvNTRFbWNIbzJFbEFia2dZZ242SC1rc01nanJUZEgxeDUtSmZ5WWFFckROYUZ0b2NFWndLOC1WVmNaYWhVM2tIOUpqYmlNZE9DNUxKSjZpaEp6dzdvMjM3YkdLNXBlakl2c0F6NVhlRllOT0JYMmZsVmJzTVJ5a2VyQkpnM1J6WF9YbjNtWFpRa0h1QkR0SnZfWGRaZVVsRERyOXF5eUFYeVhDd05POXNOMW4tYzdlTHctQ3ZoYXR0Z3FCT2p3?oc=5",
+      "description": "SEBI warns investors against unregulated fractional real estate platforms: What you should know &nbsp;&nbsp; Livemint",
+      "source": "Livemint",
+      "publishedAt": "2026-12-21T17:55:27.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "99f7a352",
+      "title": "SEBI warns investors against unregulated fractional real estate investment platforms - The Hawk",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZi1NejhBamllOWtBUW95U2Y2MnRfdHFKd3k3M2R6dE1zMG05OHYzTUNmTGNWREZnOEJLTlNJQUJaZUhpcFFRWHd0YVk1MVRCak9mOUV2dVJ2YXVmWGNXdk9vblFPZTEyRjE1U0lBYjliR2pLMlBsNWlSV3JwX2JHNzlWOXF1TjRkdW1jb096VUt1QVpfMEx4dEVZaTR6TUY1bGJILThzWlN0YXF5SEd1ek5ENEVWcGwwNm0yeHNOdU1JeDNpSDl2ZXBkMFBpc19GVjhxU0RlbmV3UQ?oc=5",
+      "description": "SEBI warns investors against unregulated fractional real estate investment platforms &nbsp;&nbsp; The Hawk",
+      "source": "The Hawk",
+      "publishedAt": "2026-12-21T15:29:19.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "bac11625",
+      "title": "SEBI cautions investors against unregulated fractional real estate investment platforms - Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSW1LVjloUjZmTUNwcnlZOXBMNFRaTEItdzI5Ymp1TVNORnM4OWgtemtoUXc0eVhGaWsydmQ2alJNUGRlMFZmOHlEYlVsN0lZRG93YnNlSmtUdEpXdzU2OEI0Tkl0dkxyeFZmSWhqa3hTd05ibldnUXR6elJwcmJUYXRQb2poOHFneDd3aHdoaUNtT1FsLVZ0TTRVWnY1WGh4QlNkb29YeDhkb2dGYUNQUTVsenV5bGNoSzl3MVNDdDZXR2JiU09taWp2YnJ5TFh5RDhBWjJSVTZGczFSYUVnbGhTcC05a3fSAewBQVVfeXFMUGQxVklkdl9JWHViM2Zkb0xiem50ZjFxQ0IzbjQzdEcxczM1TUhUbW83TlZvTk9JUWlXSFAteXZjVEM4aTZzSVZWTkFPRmZqLUNCOVI2cWRKSFZseEJVMWpYakxJRjBaSzVnLUs5aW9IVHZnV2xmRlhIX0ozUUVXTU0yZEcwQjBBOGYtR3o0UWd4eWE5OUs4YmZKQnl4YXkzcndvRUExczZlbnlFS0s2cWUzUmZ1NUJRN25OUWkyTEZ0aXRpeW9LYjR6Z0tHM0FZS29VZVpxZVV0bHIxeWROVUpiSTBwZGkzdS1xekU?oc=5",
+      "description": "SEBI cautions investors against unregulated fractional real estate investment platforms &nbsp;&nbsp; Moneycontrol.com",
+      "source": "Moneycontrol.com",
+      "publishedAt": "2026-12-21T13:40:56.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "fa3d4d74",
+      "title": "India Real Estate Investment Down 35% in 2026: JLL Report - Rediff Money",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYVBxcGlKckFIQ0U2bzUxRzl5cURLRk9ycWNsSjF0Y1JoU2pXdjVzcGpqX1A5TUdWOXhGUGZzUjkwZTN6RjNuYXlYS0ZxQnpYZ1NBM3RKdm1ia2lZdG9RckVTWnBpdm5obVRLemhsR3lwejRwcVpNRE91X1N4Z3ltQWFOSjlkNzdtMEVCcGlRRG1zeWFRdExmd3R1cXJkaXBTcmJHZnZLWU5sbS15LW54SNIBtgFBVV95cUxPVlA5dVd4QVdyYjU0QVRnNHBwakZqdWdSbDRTdEJWd09ZVHg4c1NWWmRQUGU1Nk1mUUllNkZFVGVoelN4dWsycC0tdnNUX216MUp4UVdzQWNuNXcwdV8zanprXzFLd1FGcVpzNG4wTDlQUTdzdVNnVjRCRm03a0ZVdW53Y082ZGVfNjJBdUFFczZZeHk0UDJKSXVGYWxrX2d2Q045MzY3M0VDVDJvMk84ZFZuYzFEUQ?oc=5",
+      "description": "India Real Estate Investment Down 35% in 2026: JLL Report &nbsp;&nbsp; Rediff Money",
+      "source": "Rediff Money",
+      "publishedAt": "2026-12-21T13:22:01.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "3c9991b3",
+      "title": "SEBI cautions public against unregulated platforms offering fractional real estate ownership - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQc0FtU1YzZnhOTmh1eDVjRGRpSDVPWUE1c0NLR2dVTWVNYVZSZlRWT2dwRnVGQWVsVi0zamRzSzFhTDhxZktYM3FjdXhVSmZHUWpyYnAtLS1NSXlhNWYtQ0kyLW1VWW40eEZCdVRjZTNxSWRXd3JvS0hlNzRfT1VPMlphZUZlUlpjYzhKejJycUV0enFLalJtNFdudWthWDFtaVBmUEJlNHYwbHRNMjRtTExla2VoNTBYN0Q1S3AzTG50MENuQmR2N1AwN0htT3E2em4zdnUybU5QMnND?oc=5",
+      "description": "SEBI cautions public against unregulated platforms offering fractional real estate ownership &nbsp;&nbsp; ANI News",
+      "source": "ANI News",
+      "publishedAt": "2026-12-21T11:14:00.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
       "id": "f768651",
       "title": "Mindspace Business Parks Reit to raise ₹18,200 cr via debt instruments - Business Standard",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSnhBTzBsY01WejZRMkdENWQ3TnRuSVRfVGFxR3hsZVZ2a3dzOG1ac25XM0o2cFNJcHdJQVJMSDVxbXFTaUoyZGU2SDNYTGhVVld4MGwxOVF1dDJ2TDhqbDlYODB5eWdBbXdZTUw0Qk8xU0hUeUdkTjI3V2wxRXdmTTc4YlJ3MHZjWG1aRDQ2UkFhQnIzYnpYR19Lb0lCVlVLZ0RfTm9VTnItT19xU0JWeklFaW1VVzRqZlhSUm55VjlxOWRVNk52N0xOWjJ6OEZTR0Jv0gHYAUFVX3lxTE83WUtxaTVEOUpyQTVtcTFxZHhQTkJvNUxVMmJWY2NjSDJ6WHlvOHJMRzdqaGlFYjNBbVBhTl94MmJ2eTRaTTdjLVNmV1ZMMDZXejdxX1g2WDk5VVdUeTNHYkpzcUNyU3IwZ3VqaDRnY1pBUFdPM2s5aUN4TlN3WkJiUXZqNnBCa1RxQkc1M1hwbkhubDdwbkp3elk2ajJkZW81VmhtNnJWYTQtbDdvbkZ5R0pIb1lqZ3R3T1FTNnlnZkIxQXRRSHZ3dTdKVW4wM1BlUEc2V213Rw?oc=5",
@@ -413,6 +786,20 @@
       "priority": "normal",
       "entities": [],
       "stream": "land"
+    },
+    {
+      "id": "29fd74fc",
+      "title": "Trent subsidiary to divest Netria stake to TreBits REIT for ₹171.91 crore - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbDZqLURoTFFDaFo2UTBKeUxLOVc0UHNqazRtLVRYMHJ2SW5yUHduTkcyNVVEUmVZa19pTWhjSXlXVEM1bTJJMkFhSy1qakFWWDVHN0hYR3kwY2xTUmozOHdZbU5GMy1lNlhrSUhxdEdDVnE3M3VSdE9qRUpXaFNyQWdkMXNsdVpselh5bGZzNWRNNU16a3V0RXVsOFM5b2k1ZWdxY3M5R3ZhU0lfcGpaMFhLbHNDb1VJZG5v?oc=5",
+      "description": "Trent subsidiary to divest Netria stake to TreBits REIT for ₹171.91 crore &nbsp;&nbsp; scanx.trade",
+      "source": "scanx.trade",
+      "publishedAt": "2026-12-19T12:24:55.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
     },
     {
       "id": "11a63983",
@@ -513,6 +900,20 @@
       "priority": "normal",
       "entities": [],
       "stream": "policy"
+    },
+    {
+      "id": "8603c2e",
+      "title": "SEBI Warns Against Unregulated Platforms Offering Fractional Ownership in Real Estate - Moneylife",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVnFIWUZPQW1PYm5KZE1uVnpfZThLSlh5TVB5ZVdIaXFseFZ2RXA0Ykhua1FyRS1OWTR4eXpUODFVZEFwVzVtc1h2X2JVUklaNDMyZTE3aEw4bkx6R3h2LTRBenoxQlpaQWhGT0ZqMzdSb1BtajFFcVQ2amF3Q2R4NmU5ZVQ0ZzRvdDRWQk5FVnBoX3VkaHNjMTlBV0lsUXZ4Rzdqd3RZTUw2bERZMWFoQ1ZBejlOM1R2YXZMekV2UHdITHhWRlk2MA?oc=5",
+      "description": "SEBI Warns Against Unregulated Platforms Offering Fractional Ownership in Real Estate &nbsp;&nbsp; Moneylife",
+      "source": "Moneylife",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
     },
     {
       "id": "e4fa46",
@@ -4130,64 +4531,6 @@
       "tone": "neutral",
       "priority": "normal",
       "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "31f7a6ef",
-      "title": "MAK Projects Launches “MAK Fern,” A 15-Acre Luxury Gated Villa Community Near Tukkuguda, Hyderabad. - TRIPURA STAR NEWS",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd1Q0TWtuZE9tUExvNkR4Y08wZ0s0RVVjbUthaDVzQlhoTFYtU2FWVTZia1ZFMTVyYXVuNzc0OGdoSGhyQU9tTmpRX0ZkbWo4M281U1ctNUpfdjBQZVp3VXZWTDhUMXo4RnhxRkVxZnY5Z2RnZ19VR3FqS2JycTR4dXF1ektZV3pad1ZDZ2pCYTY5SUkweDZhX3FTMGxkVXJOcDQyUmVkaHNka2J4SnAyenc4dlg5MHNzdzFrSXVtRzdMQkhPWFE?oc=5",
-      "description": "MAK Projects Launches “MAK Fern,” A 15-Acre Luxury Gated Villa Community Near Tukkuguda, Hyderabad. &nbsp;&nbsp; TRIPURA STAR NEWS",
-      "source": "TRIPURA STAR NEWS",
-      "publishedAt": "2026-11-22T08:02:14.000Z",
-      "city": "Hyderabad",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "919cf862",
-      "title": "Autodesk and Neilsoft to Establish BIM and Digital Twin Centre in Pune - The Realty Today",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOW1ZOV9mWjVCTXdXTDdOemc1Q2dEYmZkUXlsMFUwSW5KTUJrYjMwTk5BWmtfd0pYLWh3N3JCTHFPTWJGVTR5WlFzVUFPTTlrc3hfQlI0X3J6M2ZuNElEcFA2LVFKZFRTS2tRR0lSaFJHaGpWRnFGWWZEdTR5dEpWVVh4QTMwWFR6U2ZObk5Ldm1wUk94MEhMb1d6YS12Yjh6YWVlbFJwVndrZXplVlNFWjZkZw?oc=5",
-      "description": "Autodesk and Neilsoft to Establish BIM and Digital Twin Centre in Pune &nbsp;&nbsp; The Realty Today",
-      "source": "The Realty Today",
-      "publishedAt": "2026-11-21T23:00:06.000Z",
-      "city": "Pune",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "12def0f3",
-      "title": "MAK Projects Launches \"MAK Fern,\" a 15-Acre Luxury Gated Villa Community Near Tukkuguda, Hyderabad - India Education Diary",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPX01rN0NyZlRvTnM1YmVjTHBwSHpOdGVqdlg3cXBjNUxfLWMxUDFiZko5MWk1NVRtR2VYUjl3cmg4UFJwXzg3eTFzNVRkdkpQVHZaMUMtUlpRc2l1ZHhxM1puNzlwM1JtUHNEWTJlbzFKRlVrLWlUQkhlemhWRlpqd19PZjduLUZONl9TRWpIeXVKLXh3OGZUdVNTcjd2ejFRVFNLOFJSdFpUZU9IOUIzVlNvdFZDeDE2Nng4Mnk2dUJxQkdI?oc=5",
-      "description": "MAK Projects Launches \"MAK Fern,\" a 15-Acre Luxury Gated Villa Community Near Tukkuguda, Hyderabad &nbsp;&nbsp; India Education Diary",
-      "source": "India Education Diary",
-      "publishedAt": "2026-11-21T11:18:31.000Z",
-      "city": "Hyderabad",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "e5518c98",
-      "title": "Pecan Realty and HDFC Capital launch commercial development platform with INR 1,000 crore Andheri project - Prop News Time",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUjI3eFg5azE5MzluaXlEZWI0TFpJUThmTDIwUjF5Z1FEcWFLdkh1S1hyZnUxazlrWTdNelVDVFpJQmJZMHp1MWdCSDY5OXdHTDducmJwd0Z6TVBNQWNuUDN0LWRyakxOZ1lUT0NDZU5DTmQ4cGtsdkdSVEotT2toS3h0NmJTWF9wM2thZEJFZzVtN1FMWllSQjdGaDVLa0Nic1k3Z0ZmN09RNnotTG9UdnRzbUdweUVtV2FtejVOZFpIY1JBZDhHMFFoSUU3TlV0MG1LemVfVzBheHJtRUhfNjZvNngtWlZkbm10UDlB?oc=5",
-      "description": "Pecan Realty and HDFC Capital launch commercial development platform with INR 1,000 crore Andheri project &nbsp;&nbsp; Prop News Time",
-      "source": "Prop News Time",
-      "publishedAt": "2026-11-21T10:03:48.000Z",
-      "city": "Mumbai",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [
-        "HDFC Capital Advisors"
-      ],
       "stream": "projects"
     }
   ]
