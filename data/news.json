@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T08:58:13.613Z",
+  "generatedAt": "2026-12-24T09:07:55.356Z",
   "timezone": "Asia/Kolkata",
   "provider": "Google News RSS public search feeds",
-  "itemCount": 285,
-  "todayCount": 25,
+  "itemCount": 300,
+  "todayCount": 14,
   "streamCount": 34,
   "successfulStreams": 34,
   "note": "Public web news discovery, not a complete record of all online or offline information. Tone and priority are keyword triage labels, not verified conclusions. Review original sources.",
@@ -11,12 +11,72 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 2
+      "items": 5
     },
     {
       "label": "undefined · undefined",
       "status": "ok",
       "items": 2
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 1
     },
     {
       "label": "undefined · undefined",
@@ -71,72 +131,12 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 1
+      "items": 3
     },
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 2
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 2
+      "items": 8
     },
     {
       "label": "undefined · undefined",
@@ -161,7 +161,12 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 1
+      "items": 2
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
     },
     {
       "label": "undefined · undefined",
@@ -171,28 +176,133 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 24
+      "items": 13
     }
   ],
   "todayItems": [
+    {
+      "id": "2722c968",
+      "title": "Puravankara Launches Residential Project in Bengaluru; Shares Trade Flat - HDFC Sky",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdnpxQjctck9obV9yOGtaYmZpbm9pdkQ0b0wtNHEzTzBMdURuZE9taTU5R0g0R29uY0E3U1pwNVlzVEswYlYwb25zZWJGY0dOM2x0U1Y2TmxmNk1hcy1sVk95dTZZc1U1SFBGM1ZKWVlEV3FiRVV0dmI5LUJFZ2RPcXJybjZPdjJtS0VBV1doNlN1dTZLOHJmNUVXQl8?oc=5",
+      "description": "Puravankara Launches Residential Project in Bengaluru; Shares Trade Flat &nbsp;&nbsp; HDFC Sky",
+      "source": "HDFC Sky",
+      "publishedAt": "2026-12-24T08:24:11.000Z",
+      "city": "Bengaluru",
+      "category": "Projects & launches",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [
+        "Puravankara Limited"
+      ],
+      "stream": "projects"
+    },
+    {
+      "id": "c2f39a42",
+      "title": "Puravankara launches Purva Hallmark in South Bengaluru - Construction Week India",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTXJTN04tdVM0dXVzbkptRnQybDQzN1NmbU14VVRQeGx3clJSeWhBcmpCdVcydjMzV0JXYVVVdTA2dGJsSzF1SVlYMUZ0RTZ5MWppd0IySk11RjRwemtneEg2TlB3ZDBFRnRIczJlbG80Um4tcHFSelA5NHp1Tjlya0wxTHV6ZUp6RFJ3V1RpMmt5MUM2ak1OT2plc1E0S3JjM1J0WmhkX1BhZ2twNUE?oc=5",
+      "description": "Puravankara launches Purva Hallmark in South Bengaluru &nbsp;&nbsp; Construction Week India",
+      "source": "Construction Week India",
+      "publishedAt": "2026-12-24T06:01:46.000Z",
+      "city": "Bengaluru",
+      "category": "Projects & launches",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [
+        "Puravankara Limited"
+      ],
+      "stream": "projects"
+    },
+    {
+      "id": "c98813e0",
+      "title": "Keystone Realtors ties up with Marubeni: What's on the table for the real estate developer? - Dailyhunt",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUlZzWTB6OWJDbVFuVlY0M0h2RU5vUHNrN0ttZGFqVzIwV3gxd0hOV1hodm5Pa2h5TEVJUGREQS1zbkJ3aTJCYjlWQVRsUWs1VTl0SmRIaUxFVVBSYmx3QkQ1REtMdHY0TkgyX19zSGcwTUtMMU10a3pJdmxTNDdnRTBoR2EwTWtIblVKemFUeU1NVG0wVjRmcXRJZW5Gam5vZnB0am5kbGpPWHlRWkR5RE04aGxqUTZPdzNWclVCR3ZTc2ZZWnZFRVJhNGdxRlctQUJja3BGSTBXRktmZGNRdWhyZDVEYk9kdWgzc25sOWd1S0ZnU2Y3akxxaFQwUQ?oc=5",
+      "description": "Keystone Realtors ties up with Marubeni: What's on the table for the real estate developer? &nbsp;&nbsp; Dailyhunt",
+      "source": "Dailyhunt",
+      "publishedAt": "2026-12-24T05:08:02.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Keystone Realtors"
+      ],
+      "stream": "reit"
+    },
+    {
+      "id": "f8168f8d",
+      "title": "Puravankara launches ₹800 crore Bengaluru project, homes from ₹2.99 crore - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUlB0NWJBSUtraUVjWUVOaW1mbUFIZUNMYnBaT19UZlpaUGtfRmJ1OVBBYnh6TS1fQVpWS1ZoQ0Fual85QXpHMUdrVmRNVUpkTi1QNk94NmdSYW5lOXVOc3dhNDB3dDV3X3VzeFVlWXpCeTdzZDJVRnlsMzd3aUo3RUh3cVNXU2JMbHlBOWdHUDhQNng4emJuRVNwU3Bsa0NKQUtOaWwyVzVEeUJDbkVRVEhsSWpOZHlPd3hFX3I4MDh4YTY5VlZXWHUwTkNCNC1zVUlqT3JLZjFleUx3b0JScmh4cWVGZ1dv0gHuAUFVX3lxTE9NdHNWWjROTU5XeHgwUDFKVURNWlRFTUpWMGxPVzl1X3l3TjdteEhoOWIzSzBEUTFyU1FLMmxLaFNmcktFQ0poTnFMMkN4RTJIcXhzMlFRWU1INGZHLUdzVEV1NDdFc1BDc3Z5M21KZURaei1fTE9rMi1hSzR0X2FXNUFKRDBBOVVmZ3hIaGVlWjU2Q3VTUlB3LWZ4NUJKaGJ0WEt5WEczbDNvOHdQRTNpUXNaSE53MEZMNjM4VDAwY0dhSm4zWFY0WmxoN3c4YkdKSnBYbHRPZXdtN1U3LXZzSXdRSk9fUFBjRGg0R1E?oc=5",
+      "description": "Puravankara launches ₹800 crore Bengaluru project, homes from ₹2.99 crore &nbsp;&nbsp; Business Standard",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-24T05:04:29.000Z",
+      "city": "Bengaluru",
+      "category": "Projects & launches",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [
+        "Puravankara Limited"
+      ],
+      "stream": "projects"
+    },
+    {
+      "id": "d6bebb4a",
+      "title": "Institutional Investment in India: Commercial vs Residential Real Estate - The Realty Today",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcml4cklxVXNzVlBNOTVHUlRoZG5BV2pXOVpSODd1UFp5SExCbTIwSTR6ZmxqSXdKR3N0Qk4tbEQtODYwVmdVcHZ2QW9pbWlXMFR3ZkhIYW1SVzhXVjVZY0pIT0RLRlZQNlc5N0pSdERsbXRkaEpucDYwUXkxZWhpLW5CU3dCZHZrTndFNjJjOEl6LUhjaW1Yenp4d1BmbzR0cWUweF9LZG8xVUQydG9jbkZZTGQ2ZzJXdkE?oc=5",
+      "description": "Institutional Investment in India: Commercial vs Residential Real Estate &nbsp;&nbsp; The Realty Today",
+      "source": "The Realty Today",
+      "publishedAt": "2026-12-23T18:54:59.000Z",
+      "city": "India",
+      "category": "Capital & lending",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "funds"
+    },
+    {
+      "id": "c998f7ce",
+      "title": "Keystone Realtors Partners With Marubeni to Explore Real Estate Investments Across Residential and Office Projects - Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRUgxM3Vtd3plR1pmSXZ1cFVsalVWVDF2NUNlSnM1ZktTaDdWWS12VHJkVlBDMWkxRTJrTEp5cE1aXy1sYzJpbVdSTEZ1N1Fhb3dpLW90WE9PX2lFYU1wQkd0VmgxMDNITXg2MjY4OW5DNEhma3UzenZUbzF4dnBsZExkaUVEMGlqTDM1Qi1FV2VoMVVMU3Y5SFdELXVQWC1VLWZ0RFY2QmtPNnhRWl94cDl6SG1kRld2ZkZoN1lLM0VaV1NVenEtTzJRamlSSzN3aEZ6ZWdCeGFESkk5cy1Gb2RmbVpoQWs?oc=5",
+      "description": "Keystone Realtors Partners With Marubeni to Explore Real Estate Investments Across Residential and Office Projects &nbsp;&nbsp; Kotak Neo",
+      "source": "Kotak Neo",
+      "publishedAt": "2026-12-23T14:45:40.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [
+        "Keystone Realtors"
+      ],
+      "stream": "reit"
+    },
+    {
+      "id": "b0368fc1",
+      "title": "Keystone Realtors Ltd and Marubeni Corporation Join Hands to Shape the Next Phase of India’s Real Estate Growth - Howl.link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1zRm93UFRGTGhmMTJtUWREZEpYWE5tZGZiSFdzSFNsenMwNEp6SmVaMXpKMFdkdWFUWkZj?oc=5",
+      "description": "Keystone Realtors Ltd and Marubeni Corporation Join Hands to Shape the Next Phase of India’s Real Estate Growth &nbsp;&nbsp; Howl.link",
+      "source": "Howl.link",
+      "publishedAt": "2026-12-23T10:38:30.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [
+        "Keystone Realtors"
+      ],
+      "stream": "reit"
+    },
     {
       "id": "3969363c",
       "title": "SEBI, Bank of Baroda Bag BKC Residential Plots for ₹1,163 Crore - The Realty Today",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUUlBb3BjTHRvbU5fclJUR2QwQUNkTWxBcnBEUHhhaFc5ODlPUFl6MzJUMTFaRTJOQWhwbTRCU0hqMjg5ZjFHVlpNTW5ydHVYRU55QnpSMGxycGJtQUtOMVd1VEpYQ09GSkJxOUE2SnZ4TDlzS2xMbk00MmM5NVFncWNzaWJ4eWxPWTJUejNQR2x1WjIzd2xFUmM5QlJPWm04eHpxVF9BWQ?oc=5",
       "description": "SEBI, Bank of Baroda Bag BKC Residential Plots for ₹1,163 Crore &nbsp;&nbsp; The Realty Today",
       "source": "The Realty Today",
-      "publishedAt": "2026-12-23T06:10:21.000Z",
+      "publishedAt": "2026-12-23T06:10:10.000Z",
       "city": "Mumbai",
-      "category": "Approvals & regulation",
+      "category": "Land & acquisitions",
       "tone": "neutral",
       "priority": "normal",
       "entities": [],
-      "stream": "policy"
+      "stream": "land"
     },
     {
       "id": "4e96b2aa",
@@ -209,6 +319,20 @@
       "stream": "land"
     },
     {
+      "id": "3427794c",
+      "title": "NCLT directs D S Kulkarni, wife and son to pay ₹206.53 crore in fund diversion case - ET Realty",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSXBLMUhUdDZyTXlOOTFXc2IzVDF1c09aeWF6MDJZQ2ZYN3ZReEgzaGozUTNodnVESS1qdlY4cXA5aWtONFZrdmFWN0xZTFo1aUk3Q0Z4cmVMM1lkNkdKX1ZzMjVZZ1c4NmFWUTU5VExGdm5VRWg2OEZPWUowdkQwdXc0eFRySUlsQUV0UEt1QXVjVlVEdHpXdjNtbzhjXzhPa09fS0swUWViU1ZZbkpieUo3eVVoQ1RabXd3RTJlNDZULWhuazdVQWJUbElxY1M4a1ZXRlVObFBsblg2cFRjbzZueGZXTDQwdjBF0gHrAUFVX3lxTE5JcEsxSFR0NnJNeU45MVdzYjNUMXVzT1p5YXowMllDZlg3dlF4SDNoajNRM2h2dURJLWp2VjhxcDlpa040Vmt2YVY3TFlMWjVpSTdDRnhyZUwzWWQ2R0pfVnMyNVlnVzg2YVZRNTlUTEZ2blVFaDY4Rk9ZSjB2RDB1dzR4VHJJSWxBRXRQS3VBdWNWVUR0eld2M21vOGNfOE9rT19LSzBRZWJTVlluSmJ5Sjd5VWhDVFptd3dFMmU0NlQtaG5rN1VBYlRsSXFjUzhrVldGVU5sUGxuWDZwVGNvNm54ZldMNDB2MEU?oc=5",
+      "description": "NCLT directs D S Kulkarni, wife and son to pay ₹206.53 crore in fund diversion case &nbsp;&nbsp; ET Realty",
+      "source": "ET Realty",
+      "publishedAt": "2026-12-23T04:39:34.000Z",
+      "city": "India",
+      "category": "Capital & lending",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "funds"
+    },
+    {
       "id": "e98838ef",
       "title": "Mayfair Housing Sells 1,566 Homes Across Andheri and Virar - megaproject.com",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbkxjSDM4dWUtUGR5ZjZESXdqWjlOaEhIeHFiVldNUHlhb09CVk9XVk9aVGpydEVHbDhqNEtpYTRBRkJFd1hZc0RsVjc4bFo1dERaaTliZ0pSTTVQN0lJalF6UVBjV2kyakJRWDFKa2xVVEQ2OWdfWkFDeldybVF6eUp4U2o5QUZnYXhzVmdMNXJRNHUxMVU2eVVnMEI?oc=5",
@@ -221,6 +345,34 @@
       "priority": "normal",
       "entities": [],
       "stream": "projects"
+    },
+    {
+      "id": "3a117882",
+      "title": "Mumbai start-up OwnersLane launches flat-fee property platform to replace percentage brokerage on rentals and sales - PropNewsTime",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNVEFhYkx4RmlzLU52R3lkcGNsVE9UNGFHZ3pOQ2Q2QWg4T1BfRUh1X1U2WUdaTUZlY1NodVNUTGQyYVVxQTdfTnRib09FYTFXYXM4bVZPM1JFV2NXU2lTR3VLT1hHLWhPY3dWVDZma1FyN2oyOXZUYkxibHBrTUpVaWZHTGVlaG4tWXUyV0pMMFdzZ1N2MUs4VmtxendDX19VaXZ1aEZSejNXVW9PdW9RUkRUeFE2RGFaeTRpcVVrNWkteEcyZ0I3LTZYOWVVcUFTM0hGbWctZ1dWbU8xckN0TWp6TDdzYk1TV053d194eG42TG5rbjQ2eUxLRQ?oc=5",
+      "description": "Mumbai start-up OwnersLane launches flat-fee property platform to replace percentage brokerage on rentals and sales &nbsp;&nbsp; PropNewsTime",
+      "source": "PropNewsTime",
+      "publishedAt": "2026-12-22T18:30:00.000Z",
+      "city": "Mumbai",
+      "category": "Projects & launches",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "projects"
+    },
+    {
+      "id": "548399e4",
+      "title": "Income Tax: Sale of flats in own rental project taxed as capital gains, not business income - Bombay HC - CAclubindia",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcjZCX1dmVXMwSjdqYXBvbnJqellGS20tR3lIRnVLd1pWTmxiVG9xNWNxV1BHVkg0M200aUdaNTlfM3BLVms4b242d0JwclRId1l3SE00Nk9YUnhSUHIwNFlqZ2FPSS1jUXAwTUlyWTVFY2ozOWdHLTcxV0lPMnA5VGVEWjdJbnFhUnUtQ05LdGZDY0YyZ1g2NlYzMTNha0xZVEszV0U5X3Nyb3RjSEVmSGhGQk0tZDNpajY1d2lvME8zUEpfc2Q0VDQ0bnl4RXN6ejZWQ2I1U2NmT1dVRWRUeA?oc=5",
+      "description": "Income Tax: Sale of flats in own rental project taxed as capital gains, not business income - Bombay HC &nbsp;&nbsp; CAclubindia",
+      "source": "CAclubindia",
+      "publishedAt": "2026-12-22T18:12:00.000Z",
+      "city": "Mumbai",
+      "category": "Land & acquisitions",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "land"
     },
     {
       "id": "ff7ae4f0",
@@ -235,130 +387,48 @@
       "priority": "normal",
       "entities": [],
       "stream": "reit"
-    },
+    }
+  ],
+  "items": [
     {
-      "id": "1743e6c1",
-      "title": "SEBI Warns Against Fractional Real Estate Investment Platforms: 6 Safeguards Investors Should Know - Dalal Street Investment Journal",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRG15aUQ1enJMVDltNXZrV1dsWUdJcnJZNGlXN2FPTHZ0cnBSaExWdkxKbTVnQm5ERGFaM09NemMwN3MyQ3BxRXppNnI0aUtpbVpXSlI3U3VWMnFlcnNTMld4aXhYdWFXbktTSnBQcG5zd1k5bEVrbHpZWUg0U3dZZWhNUmpLNTRjaDZ3R05LdkFyWkRSV0VDMHR2TXN6eC1mM1NMMmdnbXhMMWFvUEQ4VS1jTGJxZ1NneTF2M2V3emZBWUQzTjJUcmxhUWw4b0RCTkJ0NGQxVkJ2Q1JHVHpB?oc=5",
-      "description": "SEBI Warns Against Fractional Real Estate Investment Platforms: 6 Safeguards Investors Should Know &nbsp;&nbsp; Dalal Street Investment Journal",
-      "source": "Dalal Street Investment Journal",
-      "publishedAt": "2026-12-22T09:15:14.000Z",
-      "city": "India",
-      "category": "Market & policy",
+      "id": "2722c968",
+      "title": "Puravankara Launches Residential Project in Bengaluru; Shares Trade Flat - HDFC Sky",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdnpxQjctck9obV9yOGtaYmZpbm9pdkQ0b0wtNHEzTzBMdURuZE9taTU5R0g0R29uY0E3U1pwNVlzVEswYlYwb25zZWJGY0dOM2x0U1Y2TmxmNk1hcy1sVk95dTZZc1U1SFBGM1ZKWVlEV3FiRVV0dmI5LUJFZ2RPcXJybjZPdjJtS0VBV1doNlN1dTZLOHJmNUVXQl8?oc=5",
+      "description": "Puravankara Launches Residential Project in Bengaluru; Shares Trade Flat &nbsp;&nbsp; HDFC Sky",
+      "source": "HDFC Sky",
+      "publishedAt": "2026-12-24T08:24:11.000Z",
+      "city": "Bengaluru",
+      "category": "Projects & launches",
       "tone": "positive",
       "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "f983d511",
-      "title": "Actress Bhumi Pednekar buys ₹5-cr apartment in DLF's The Westpark in Mumbai - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdC1DYTlfbnlOWUJuZ0VwY0xjdUxFN1hzRGhPLVEtQjNObm9CWFloQ3dvbjRSYXZRMmltcm4tUzJGWVdBWXJncHJJMl9sYksxNkxDeFpPbG5WRUMyYlZGS2RlTUNneGYweS1GdWxmcXU5UExrOTBwVmItazZFMV91MTNyZkhtY3QzdWkwb2F0ek5UX1ZaU0hCanp4Q1FJc1FZcmRYbWprOFF5a2FLZi1GUXdRekU0R1o5bm5JZUdId21tU1ltOWt2ZmxON3ZHMGNheXRZd0ZrREFGOHhWNEo1d19aTHNDZmRQ0gHuAUFVX3lxTE9fQkU1aTRoR0wxdXM5WlJKc3hYRUNUQmE5ZWhOTm4wYmlkbVhuNW1KUURreGNCMnJfbzl2aERjUVFvZVV5UGZ2Q3BYMUI5b3ByYWlkc3BLcVdFb2p6ckotOHpmTG0weS1DTW15NkpvN3hoMGpDRm55RXdkdkdHelhfaTF1VG1XSlYyYk9WbnZnMUNoRTV1R25Cd05obmhrSVczamloZWRiRmpDeVNyZzZ1cFVCMEs3Zkd6TkJfZFc1T0N0OFpQRmlYcFVHV3JTVzBkcFZYTWREeWZacXhpZTNCNkkyNm9DRFFKRXZKTWc?oc=5",
-      "description": "Actress Bhumi Pednekar buys ₹5-cr apartment in DLF's The Westpark in Mumbai &nbsp;&nbsp; Business Standard",
-      "source": "Business Standard",
-      "publishedAt": "2026-12-22T08:59:15.000Z",
-      "city": "Mumbai",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
       "entities": [
-        "DLF Limited"
+        "Puravankara Limited"
       ],
       "stream": "projects"
     },
     {
-      "id": "63f89e9b",
-      "title": "Brookfield India REIT approves schemes to set off accumulated losses - scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOY0ptUzd3UXl5eThWaFZDUFpjV3NBVkNMUVQwNXRwLTM3U1lnYmZFcG11ZE5iNktYNW5GeDBBVlFJTEUxcFhGVmVaWnBtRTRTc1gxemtCZ3dwZ2d4NTQ0aWFZU09aaDlxWDRzcHBGVkFiZW1BNElmUzh2U1V3QUN2R1YycHN6Qm1JV25rNWVZX3hDMkFjanRGWXR1c2hkN295YTJYMkUySW0yU3BrLTBCUVdOdXZCY1VFRURLdEdLMTA?oc=5",
-      "description": "Brookfield India REIT approves schemes to set off accumulated losses &nbsp;&nbsp; scanx.trade",
-      "source": "scanx.trade",
-      "publishedAt": "2026-12-22T08:22:29.000Z",
-      "city": "India",
-      "category": "Market & policy",
+      "id": "c2f39a42",
+      "title": "Puravankara launches Purva Hallmark in South Bengaluru - Construction Week India",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTXJTN04tdVM0dXVzbkptRnQybDQzN1NmbU14VVRQeGx3clJSeWhBcmpCdVcydjMzV0JXYVVVdTA2dGJsSzF1SVlYMUZ0RTZ5MWppd0IySk11RjRwemtneEg2TlB3ZDBFRnRIczJlbG80Um4tcHFSelA5NHp1Tjlya0wxTHV6ZUp6RFJ3V1RpMmt5MUM2ak1OT2plc1E0S3JjM1J0WmhkX1BhZ2twNUE?oc=5",
+      "description": "Puravankara launches Purva Hallmark in South Bengaluru &nbsp;&nbsp; Construction Week India",
+      "source": "Construction Week India",
+      "publishedAt": "2026-12-24T06:01:46.000Z",
+      "city": "Bengaluru",
+      "category": "Projects & launches",
       "tone": "positive",
       "priority": "normal",
       "entities": [
-        "Brookfield India Real Estate Trust"
+        "Puravankara Limited"
       ],
-      "stream": "reit"
+      "stream": "projects"
     },
     {
-      "id": "33925f80",
-      "title": "Mt K Kapital, Japan's Marubeni to set up $450 mn India housing fund - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVFBNVU9oNVlWd211TS1YOG80OEc4ZXZjeDVZLW9ET1JZSXdKLS1GQllPYTItS0VGYjNSeVpkRjNBYU00SGNGYnoyNVhZQUdUanVWNFdWc2loM0g0MVBsMzRWaWE1X2U0dzA1X1N4VFBOMkdJWFFCakFjV1EzSW9QdnNGM1NrOTJiZXVsZmgxbUdxYWtXNjZqdXNKN1hDWkhmNGVtUjJwWm1jdzVLd1BlNW8xcTVOQ1dpSXlUdVBOUjhnT0otT2pqX1JKREJZd9IB0wFBVV95cUxPUWhSUkF5aVdNbUVYVkNmSTNpVXBFcE9EZjI3ekVVTnNNQWMzVjNfelh4akZaQUxBZ2FxTjREYzk5VWR5U29ZZVY2U0Y2N2NTRldzUE5kby1qX29obWZxX1NnU2dZTWU4TmZleVM3OVlKWFdiNlR1YWtBTTFxeC1TR2JadTN1eUo4cjN1UnpVSjJGZ1psSnRYaG43UFdqRjVZQVBRN2ZHLWtSeWd2OVpkVkFsWlhDVExRSTFtZDJQYUd0QU0xXzlKa1NqNVp5RVR3ZTdF?oc=5",
-      "description": "Mt K Kapital, Japan's Marubeni to set up $450 mn India housing fund &nbsp;&nbsp; Business Standard",
-      "source": "Business Standard",
-      "publishedAt": "2026-12-22T06:03:23.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "db3620",
-      "title": "Investing in fractional property? Sebi has a warning for you - India Today",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS0RjV3BabEVZRmZZZkhabXk2N0h2TWNuaW1Lb2F4bDZoa0k5ekFVVlZ6RC1zS3ZNekwwVWlUZ3ZYVThBTnpwckFNdFAzampHX2I2YjRlWnQxRlFSaXlaUkNpQ001a0NJWDN3N3dMc18ySFd3RUFTeTY1REhsQzdxMmJQOUhSQXRJa1hyMXVHeUhwTldCUVZpUVNkdkk0WGlTYjN2Zk5RVmtqeDJMVHBjWXoxdGdNOTFNM0lN0gHAAUFVX3lxTE9pYnNrUDY1YXNLdXhITXVyWDdOMDUxa1NpWU9Ua2dVZFRnLTczNU8yNGNZNUE5RDBpanY1MjhTY1F1Z2NzRnhmY0U1ckEyTGJWS2phWWkwWjR6TUpQZjJMeGxFWHk0bEQ1LUwyUFZjdndwbms1LXhJY0ltRzJRNnNrT1lqRU5jeHNxanJHT3FiUGxDcUlXVzhPOHpDbzhCdTRCQ0gzcFgtNm5OX0dVUDRDWEo3UndwVnJuNnBQYlZYWA?oc=5",
-      "description": "Investing in fractional property? Sebi has a warning for you &nbsp;&nbsp; India Today",
-      "source": "India Today",
-      "publishedAt": "2026-12-22T05:39:59.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "a5ec3a1c",
-      "title": "SEBI Issues Cautionary Notice Against Unregulated Real Estate Fractional Ownership Platforms - Legal Wires",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNVdnU2VPN2tYRFBoS2JKRVo1dGptVm1PQXFoY3RwUlVkTTZ2THVOUFdUNUdMby1hWHc2NjVkN0tmeDlNcm5pU1I4S3I5bWV2YzVTUmhxSDhiR09TYVFVZGM0ZEhndVdZYnhLSlJiTy1YNE1VZU5wWFY5bG9FSUhqWEJQejA4S2h2d3JnMW5n?oc=5",
-      "description": "SEBI Issues Cautionary Notice Against Unregulated Real Estate Fractional Ownership Platforms &nbsp;&nbsp; Legal Wires",
-      "source": "Legal Wires",
-      "publishedAt": "2026-12-22T05:04:52.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "5e2bdbc0",
-      "title": "Sebi Warns Fractional Realty Investors of No Redressal Access - Multibagg AI",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNnJlVU5uTG1Hc2RGWGZSSERwWXUtMDdZSDNZTWZIRDR4QzNURnNKSjFvdjZORjdHMlA3T3pBQThQOW1xMTdaSUhIUlgwOWNxMFNOb2NveHQ2WTJYZTJ6SHZ1Rzlyc2hJV2hPSHpXSGlMVnVSRWJkNVRNU1l4cVlFaGlhSkR2UXI3NURDRW5uYw?oc=5",
-      "description": "Sebi Warns Fractional Realty Investors of No Redressal Access &nbsp;&nbsp; Multibagg AI",
-      "source": "Multibagg AI",
-      "publishedAt": "2026-12-22T05:00:39.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "418d967c",
-      "title": "Sebi warns investors against unregulated platforms offering fractional ownership in real estate - ETLegalWorld",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPNmtzdFEzcHcybk5IaFdfWHV4a2xoOUZkVnluc2hoU1ZhajFWVldpUVpDWXJWU0J0VU9CMUdWckExTWtRTWhxVHlMUHpIRFg5WWVfaXNtaHE5R25aeFhpRFY1aFBVLW5yeWlOMmVUWVZGUE1sZkJGT0FEVjVoMW9ldWdwa2tLU2tRUGNOdWh0Qk1xSTNFSnpoTGd0OUNfVV80SXJvdHdqczNkbG1wYW96OUk4aHpVVHVBU2ZFZFAwcmJIREc3REliMGk3cGR6Qm5nLUFpbzdtcU54UlhBU0I5V2s1OVptWkNON01nVlh6SU9LVENyTW5z0gH8AUFVX3lxTE9XRl9QcldETDZhX3lqTkNlVjlxZUhIcy1TRE5YRTBCYUlrRFdLVlZ4eEY5a3lwdHdsa2xvTzRvZkZza01lV0VURUI4VG1IbUxjYl80X3JjTTFGeFhoYXBBanctUnVFczhkRkRBNG1KTm13QVRoLU80bzJUZW5zam1YOGhyeUoyQVhITXlSeDJ6VmFheVRob01tUnBTN1J6bkE3MHBYM3dleEk5QTBfdmJ5S1Jha3VEZVNxMDFibTFObnlzQTc1SmZ1cDBMdW1MSkJRakNSN240XzhDUXM3X1JSTk85VGEzM20xaUhmYnU0dFpjMFM1VFh5N3NONQ?oc=5",
-      "description": "Sebi warns investors against unregulated platforms offering fractional ownership in real estate &nbsp;&nbsp; ETLegalWorld",
-      "source": "ETLegalWorld",
-      "publishedAt": "2026-12-22T04:04:12.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "c19e5ead",
-      "title": "Keystone Realtors signs MoU with Japan's Marubeni Corporation to explore real estate opportunities - ET Realty",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNZENOZlZ4TFkxRmZMMG9Cc1BNOTJPVHVwTlhVcXAzUDBNamY4b0V1NXc1QW92ZkRqWmZNemZFaHRfV2JJeTN1Z3lRcDR5MFJEMWNDaFVzc2d6VUhSUnMtWC01enZ0QlFPa3c0RWVESjRQdldPOFJzZHdjMVZjOXh5NjFaVkVUVVBzMW05UGRQcWJGcWgxRUV1SENSWUp3c2lXbXVTWjdUS2ZDNVZGQ3JaN2N3NHZGSWF0dVdraHp3YUpBVXhGWXl5UnRuX3ZiWkNWUnVlNDZ6QjllWFQtNzBtNzBGSFpyV1NlTmVFeHYwNkpwNk9QVy15SjkzLW5oZHZvQVAxelBhcXh2aDFY0gGMAkFVX3lxTE1kQ05mVnhMWTFGZkwwb0JzUE05Mk9UdXBOWFVxcDNQME1qZjhvRXU1dzVBb3ZmRGpaZk16ZkVodF9XYkl5M3VneVFwNHkwUkQxY0NoVXNzZ3pVSFJScy1YLTV6dnRCUU9rdzRFZURKNFB2V084UnNkd2MxVmM5eHk2MVpWRVRVUHMxbTlQZFBxYkZxaDFFRXVIQ1JZSndzaVdtdVNaN1RLZkM1VkZDclo3Y3c0dkZJYXR1V2toendhSkFVeEZZeXlSdG5fdmJaQ1ZSdWU0NnpCOWVYVC03MG03MEZIWnJXU2VOZUV4djA2SnA2T1BXLXlKOTMtbmhkdm9BUDF6UGFxeHZoMVg?oc=5",
-      "description": "Keystone Realtors signs MoU with Japan's Marubeni Corporation to explore real estate opportunities &nbsp;&nbsp; ET Realty",
-      "source": "ET Realty",
-      "publishedAt": "2026-12-22T03:33:56.000Z",
+      "id": "c98813e0",
+      "title": "Keystone Realtors ties up with Marubeni: What's on the table for the real estate developer? - Dailyhunt",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUlZzWTB6OWJDbVFuVlY0M0h2RU5vUHNrN0ttZGFqVzIwV3gxd0hOV1hodm5Pa2h5TEVJUGREQS1zbkJ3aTJCYjlWQVRsUWs1VTl0SmRIaUxFVVBSYmx3QkQ1REtMdHY0TkgyX19zSGcwTUtMMU10a3pJdmxTNDdnRTBoR2EwTWtIblVKemFUeU1NVG0wVjRmcXRJZW5Gam5vZnB0am5kbGpPWHlRWkR5RE04aGxqUTZPdzNWclVCR3ZTc2ZZWnZFRVJhNGdxRlctQUJja3BGSTBXRktmZGNRdWhyZDVEYk9kdWgzc25sOWd1S0ZnU2Y3akxxaFQwUQ?oc=5",
+      "description": "Keystone Realtors ties up with Marubeni: What's on the table for the real estate developer? &nbsp;&nbsp; Dailyhunt",
+      "source": "Dailyhunt",
+      "publishedAt": "2026-12-24T05:08:02.000Z",
       "city": "India",
       "category": "Market & policy",
       "tone": "neutral",
@@ -369,177 +439,67 @@
       "stream": "reit"
     },
     {
-      "id": "b36e3029",
-      "title": "MMRDA secures ₹1,163.35 crore in bids for two residential plots in Mumbai's BKC - ET Realty",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdFdWQm0zbTVZWHBOaTR3VXRqbS1paHBQdU9mY1Job1NETy1VcnlUaFJTMG9uVHlKOFNrdzBzREdRWlh4Vl8tOXlFU3M4Z3NkWEZlSEhzTWg2NnVnUWlHVkVodDRUamhXVklhdEs4ZjcxaUNxODBnbVhkTWVWTVF5X3dZak1lbkcxZ3B2dE5lX2pwbmdWMXdNNEotWlVtX2o5bEpMNHJTSGZhTktlelFOOEF6eTBkak5WZ1pENkx6b1ZZZThNZWlXdjJPYWdXZ3ZrU1pFVUlhaGYxZEFvVTU3YtIB5gFBVV95cUxQbHFSMms5elpleFV4ZVlUQWwtYWd0YUtSMmpZRTR1SjNEaWR1eEtxSXZIb2VtSGswalFaVUJ5NGJPWVhDRjU5Y0w5c0R3Vm12LVdCRU1BczR4eVBHbkxtY09maWZUOG5uaFcxSjlDV2VVaGphN2VSeGxuaGNhSndaQ2VjME4wck13M3R5SldsZExkT25Td0g5Wl9DeDI0UkF5YzhPcUNtUk9qNXp5b0NtVHJ3b2g0MG1HNVZzQWswMy1wZjBuekFNUklVQUt3dDFVOEhCLXVvQnlIYjdISGhFVThpYzlOUQ?oc=5",
-      "description": "MMRDA secures ₹1,163.35 crore in bids for two residential plots in Mumbai's BKC &nbsp;&nbsp; ET Realty",
-      "source": "ET Realty",
-      "publishedAt": "2026-12-22T03:19:47.000Z",
-      "city": "Mumbai",
-      "category": "Approvals & regulation",
-      "tone": "neutral",
+      "id": "f8168f8d",
+      "title": "Puravankara launches ₹800 crore Bengaluru project, homes from ₹2.99 crore - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUlB0NWJBSUtraUVjWUVOaW1mbUFIZUNMYnBaT19UZlpaUGtfRmJ1OVBBYnh6TS1fQVpWS1ZoQ0Fual85QXpHMUdrVmRNVUpkTi1QNk94NmdSYW5lOXVOc3dhNDB3dDV3X3VzeFVlWXpCeTdzZDJVRnlsMzd3aUo3RUh3cVNXU2JMbHlBOWdHUDhQNng4emJuRVNwU3Bsa0NKQUtOaWwyVzVEeUJDbkVRVEhsSWpOZHlPd3hFX3I4MDh4YTY5VlZXWHUwTkNCNC1zVUlqT3JLZjFleUx3b0JScmh4cWVGZ1dv0gHuAUFVX3lxTE9NdHNWWjROTU5XeHgwUDFKVURNWlRFTUpWMGxPVzl1X3l3TjdteEhoOWIzSzBEUTFyU1FLMmxLaFNmcktFQ0poTnFMMkN4RTJIcXhzMlFRWU1INGZHLUdzVEV1NDdFc1BDc3Z5M21KZURaei1fTE9rMi1hSzR0X2FXNUFKRDBBOVVmZ3hIaGVlWjU2Q3VTUlB3LWZ4NUJKaGJ0WEt5WEczbDNvOHdQRTNpUXNaSE53MEZMNjM4VDAwY0dhSm4zWFY0WmxoN3c4YkdKSnBYbHRPZXdtN1U3LXZzSXdRSk9fUFBjRGg0R1E?oc=5",
+      "description": "Puravankara launches ₹800 crore Bengaluru project, homes from ₹2.99 crore &nbsp;&nbsp; Business Standard",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-24T05:04:29.000Z",
+      "city": "Bengaluru",
+      "category": "Projects & launches",
+      "tone": "positive",
       "priority": "normal",
-      "entities": [],
-      "stream": "policy"
+      "entities": [
+        "Puravankara Limited"
+      ],
+      "stream": "projects"
     },
     {
-      "id": "e3bef868",
-      "title": "Marubeni Enters India’s Real Estate Asset Management Business Alongside MTK and Signs Memorandum of Understanding with KRL to Explore Broader Collaboration - Marubeni Corporation",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IWXNyb3VGY0o0MVhMNFpyN3lDV1ctSkhMZm5IdEVwOW5CNkxpRmF4TVBGclNqYXhGNXpNUi12UFQzeHdoVE1xb01oZUhGZHZxckJybWNOYmlLRnZFSjVZVkliNGJpazQ?oc=5",
-      "description": "Marubeni Enters India’s Real Estate Asset Management Business Alongside MTK and Signs Memorandum of Understanding with KRL to Explore Broader Collaboration &nbsp;&nbsp; Marubeni Corporation",
-      "source": "Marubeni Corporation",
-      "publishedAt": "2026-12-22T02:03:48.000Z",
+      "id": "d6bebb4a",
+      "title": "Institutional Investment in India: Commercial vs Residential Real Estate - The Realty Today",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcml4cklxVXNzVlBNOTVHUlRoZG5BV2pXOVpSODd1UFp5SExCbTIwSTR6ZmxqSXdKR3N0Qk4tbEQtODYwVmdVcHZ2QW9pbWlXMFR3ZkhIYW1SVzhXVjVZY0pIT0RLRlZQNlc5N0pSdERsbXRkaEpucDYwUXkxZWhpLW5CU3dCZHZrTndFNjJjOEl6LUhjaW1Yenp4d1BmbzR0cWUweF9LZG8xVUQydG9jbkZZTGQ2ZzJXdkE?oc=5",
+      "description": "Institutional Investment in India: Commercial vs Residential Real Estate &nbsp;&nbsp; The Realty Today",
+      "source": "The Realty Today",
+      "publishedAt": "2026-12-23T18:54:59.000Z",
       "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "10a69680",
-      "title": "India's Real Estate Investment Falls 29% To $7.5 Bn, Domestic Share Hits 57% - BW Businessworld",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcTV4MUdZNG1tdHZiMmhuSlF1N3ZGUXpMMmN0NkZBU2FJMnlaNnZIeTc1YmhDdTZDcmoxRk80a1h0S3V2aHZ0bWNIOGFLRTJOa2tISjF5LXBqQ2VDSGlwU2FKODdMZ0N0Y0ZJVzNKRlg0bnJqUUd4NTRQdDJhYm9zOUMtampfb2xFejhOS0ZKdnJRVkN4eGxHMDdsdXlILW5pREhQejlJelktc0dyNDZvb1ZDS2RGbzg?oc=5",
-      "description": "India's Real Estate Investment Falls 29% To $7.5 Bn, Domestic Share Hits 57% &nbsp;&nbsp; BW Businessworld",
-      "source": "BW Businessworld",
-      "publishedAt": "2026-12-21T20:24:34.000Z",
-      "city": "India",
-      "category": "Market & policy",
+      "category": "Capital & lending",
       "tone": "positive",
       "priority": "normal",
       "entities": [],
-      "stream": "reit"
+      "stream": "funds"
     },
     {
-      "id": "41072dd3",
-      "title": "Foce India subsidiary to acquire land in Mumbai's Goregaon West for hospital development - PropNewsTime",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPb1d2RHVGSkx6bU1iOGExM1VJWDZjUjlHY2dwenFPaEttRHdCaU94MFIxRU42Rk8xZTRtTzYyWmJmSk1VUlBKeUtYb0t5V3JmcFpsdmZQZkVIZ0lzbVJGSDRmbHVJNmJBWHFFWExGM3lpRk90RC1CdVR0Mk14U1lqX2xuWTFwUjM5dkVhZUlOb1ViRG05ODhyQ1R3d3ZKVENyeTN3RTkxanBfQmtkUUJaNWhZNDJDb3ZYV3FFUnFyVE5GN191QTZPWGtxVVhRQ2hvd2xSVC0xMA?oc=5",
-      "description": "Foce India subsidiary to acquire land in Mumbai's Goregaon West for hospital development &nbsp;&nbsp; PropNewsTime",
-      "source": "PropNewsTime",
-      "publishedAt": "2026-12-21T18:30:00.000Z",
-      "city": "Mumbai",
-      "category": "Land & acquisitions",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "land"
-    },
-    {
-      "id": "3b8b4be6",
-      "title": "SEBI warns investors against unregulated fractional real estate platforms: What you should know - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNTBpQk1wU3BoSDFGMU5PWWh4U2tWUEp6blhyYWR5OUpGUTNDbFdMVGZvemRuZFV4NDV2UjJ4NnBFbkdsUThtNTA0Yjg2ME5HU1dHcGZCTWtvZndDQ294cUtrdVVzNWs5Y2JRRGE4THQwYTJVUkxHa3Z1Z1k1RDZoNXpnZ3BvTld2WVdUZ0hmWnV4ZkNad2hxQmkweW1LV3JabEliVjJNS0x0am9qR2FncjllSDJaMnZkLUx2cDU4Q2dPVjRDNUh3M3NrYnN6UTl5d1lnS3RUMHdBaXNfTTBKYnJ3ZkF4SnFRR3pYaEc0VXp4UdIB9wFBVV95cUxNQWs3Uy12WDJERnRfYnZRNXZMYmhLM0UwaEhXbC1tVVFsOXJwMVg5ZDl1UGp0TFA5RnVvNTRFbWNIbzJFbEFia2dZZ242SC1rc01nanJUZEgxeDUtSmZ5WWFFckROYUZ0b2NFWndLOC1WVmNaYWhVM2tIOUpqYmlNZE9DNUxKSjZpaEp6dzdvMjM3YkdLNXBlakl2c0F6NVhlRllOT0JYMmZsVmJzTVJ5a2VyQkpnM1J6WF9YbjNtWFpRa0h1QkR0SnZfWGRaZVVsRERyOXF5eUFYeVhDd05POXNOMW4tYzdlTHctQ3ZoYXR0Z3FCT2p3?oc=5",
-      "description": "SEBI warns investors against unregulated fractional real estate platforms: What you should know &nbsp;&nbsp; Livemint",
-      "source": "Livemint",
-      "publishedAt": "2026-12-21T17:55:27.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "99f7a352",
-      "title": "SEBI warns investors against unregulated fractional real estate investment platforms - The Hawk",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZi1NejhBamllOWtBUW95U2Y2MnRfdHFKd3k3M2R6dE1zMG05OHYzTUNmTGNWREZnOEJLTlNJQUJaZUhpcFFRWHd0YVk1MVRCak9mOUV2dVJ2YXVmWGNXdk9vblFPZTEyRjE1U0lBYjliR2pLMlBsNWlSV3JwX2JHNzlWOXF1TjRkdW1jb096VUt1QVpfMEx4dEVZaTR6TUY1bGJILThzWlN0YXF5SEd1ek5ENEVWcGwwNm0yeHNOdU1JeDNpSDl2ZXBkMFBpc19GVjhxU0RlbmV3UQ?oc=5",
-      "description": "SEBI warns investors against unregulated fractional real estate investment platforms &nbsp;&nbsp; The Hawk",
-      "source": "The Hawk",
-      "publishedAt": "2026-12-21T15:29:19.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "dcf7d0c3",
-      "title": "Oberoi Realty to acquire remaining stakes in Homexchange, Moveup Real Estate - ET Realty",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaGFhcEJHa095Z05aaFh0dHEydkZDTkhlazdIcXBHZlpYTmJBTkZpOHFqSGRaaXpBbGdVMW5rMzUtZV8xTFBWcEN1M1JKNFRZQkFMNkxNQ0ZPR0lLZEtoMEk0MFN5bFp5ZDA4cTFBWW9SQWVQVmVzR1NfdVBhVW03bVM0cjJRUU9IQXZpSGFhSFg0U1pDZXIzaG1SVmNsVC1xRW8xcFFwRWlrRmZ1Z081VDBENTdoa21ZdTh4SlZtQ3ZRN0RzMGdKVVVRQXE3Wnp5X21NaU9IN2xNbEHSAeABQVVfeXFMT2RaV3o4eEZOeDdqdXJpNndpU1VIcS04M2tnTi1HM3AxcmlvS3c3blJxbldFYTBSX2x0NE1EUWxlX1VaNXhtVXo4UjdKNVR3NnhFbm5zVTZjZlphd2dkRDZVSExoR1c3NTRLR0hJSnlyWlhLVkE0eDlDV0R1OHc2aElDZXlUbzdOTGF3TDQ2Q2dWUUNSLUlQRUxxYzU0ME1zbFBMbi1yTlpRZ2lUTlNiRC1NNzhGS01FMVJzbWtWcU1FalJLXzVKZjgzWTUwSkI2Nk43X2JHcWp0eURQT1MtY3o?oc=5",
-      "description": "Oberoi Realty to acquire remaining stakes in Homexchange, Moveup Real Estate &nbsp;&nbsp; ET Realty",
-      "source": "ET Realty",
-      "publishedAt": "2026-12-21T15:00:00.000Z",
+      "id": "c998f7ce",
+      "title": "Keystone Realtors Partners With Marubeni to Explore Real Estate Investments Across Residential and Office Projects - Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRUgxM3Vtd3plR1pmSXZ1cFVsalVWVDF2NUNlSnM1ZktTaDdWWS12VHJkVlBDMWkxRTJrTEp5cE1aXy1sYzJpbVdSTEZ1N1Fhb3dpLW90WE9PX2lFYU1wQkd0VmgxMDNITXg2MjY4OW5DNEhma3UzenZUbzF4dnBsZExkaUVEMGlqTDM1Qi1FV2VoMVVMU3Y5SFdELXVQWC1VLWZ0RFY2QmtPNnhRWl94cDl6SG1kRld2ZkZoN1lLM0VaV1NVenEtTzJRamlSSzN3aEZ6ZWdCeGFESkk5cy1Gb2RmbVpoQWs?oc=5",
+      "description": "Keystone Realtors Partners With Marubeni to Explore Real Estate Investments Across Residential and Office Projects &nbsp;&nbsp; Kotak Neo",
+      "source": "Kotak Neo",
+      "publishedAt": "2026-12-23T14:45:40.000Z",
       "city": "India",
       "category": "Market & policy",
       "tone": "positive",
       "priority": "normal",
       "entities": [
-        "Oberoi Realty"
+        "Keystone Realtors"
       ],
       "stream": "reit"
     },
     {
-      "id": "73a609e4",
-      "title": "India’s $1.7 trillion property boom and the cities set to cash in - IntelliNews",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWV83WjdIU0tjQlloMlNJQkVyN1pDYTI0a0FYdDlzX1dmR0dPRFJsRTNQSW1PcWdjdWpUT2NSbndUU3ZMZU9mYlVEUUY0YVR5LUNrLS1zYkdrSGhxUWZlYThtS0w3bUE5czBKdTBMS3c5Mk8xOTdKWWhYQkpVdi1XRlVFZ01CMzlUM3RyMkQtYTA1Y0dQbjFnX0x0NW9VYzdY?oc=5",
-      "description": "India’s $1.7 trillion property boom and the cities set to cash in &nbsp;&nbsp; IntelliNews",
-      "source": "IntelliNews",
-      "publishedAt": "2026-12-21T14:24:17.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "bac11625",
-      "title": "SEBI cautions investors against unregulated fractional real estate investment platforms - Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSW1LVjloUjZmTUNwcnlZOXBMNFRaTEItdzI5Ymp1TVNORnM4OWgtemtoUXc0eVhGaWsydmQ2alJNUGRlMFZmOHlEYlVsN0lZRG93YnNlSmtUdEpXdzU2OEI0Tkl0dkxyeFZmSWhqa3hTd05ibldnUXR6elJwcmJUYXRQb2poOHFneDd3aHdoaUNtT1FsLVZ0TTRVWnY1WGh4QlNkb29YeDhkb2dGYUNQUTVsenV5bGNoSzl3MVNDdDZXR2JiU09taWp2YnJ5TFh5RDhBWjJSVTZGczFSYUVnbGhTcC05a3fSAewBQVVfeXFMUGQxVklkdl9JWHViM2Zkb0xiem50ZjFxQ0IzbjQzdEcxczM1TUhUbW83TlZvTk9JUWlXSFAteXZjVEM4aTZzSVZWTkFPRmZqLUNCOVI2cWRKSFZseEJVMWpYakxJRjBaSzVnLUs5aW9IVHZnV2xmRlhIX0ozUUVXTU0yZEcwQjBBOGYtR3o0UWd4eWE5OUs4YmZKQnl4YXkzcndvRUExczZlbnlFS0s2cWUzUmZ1NUJRN25OUWkyTEZ0aXRpeW9LYjR6Z0tHM0FZS29VZVpxZVV0bHIxeWROVUpiSTBwZGkzdS1xekU?oc=5",
-      "description": "SEBI cautions investors against unregulated fractional real estate investment platforms &nbsp;&nbsp; Moneycontrol.com",
-      "source": "Moneycontrol.com",
-      "publishedAt": "2026-12-21T13:40:56.000Z",
+      "id": "b0368fc1",
+      "title": "Keystone Realtors Ltd and Marubeni Corporation Join Hands to Shape the Next Phase of India’s Real Estate Growth - Howl.link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1zRm93UFRGTGhmMTJtUWREZEpYWE5tZGZiSFdzSFNsenMwNEp6SmVaMXpKMFdkdWFUWkZj?oc=5",
+      "description": "Keystone Realtors Ltd and Marubeni Corporation Join Hands to Shape the Next Phase of India’s Real Estate Growth &nbsp;&nbsp; Howl.link",
+      "source": "Howl.link",
+      "publishedAt": "2026-12-23T10:38:30.000Z",
       "city": "India",
       "category": "Market & policy",
       "tone": "positive",
       "priority": "normal",
-      "entities": [],
+      "entities": [
+        "Keystone Realtors"
+      ],
       "stream": "reit"
     },
-    {
-      "id": "fa3d4d74",
-      "title": "India Real Estate Investment Down 35% in 2026: JLL Report - Rediff Money",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYVBxcGlKckFIQ0U2bzUxRzl5cURLRk9ycWNsSjF0Y1JoU2pXdjVzcGpqX1A5TUdWOXhGUGZzUjkwZTN6RjNuYXlYS0ZxQnpYZ1NBM3RKdm1ia2lZdG9RckVTWnBpdm5obVRLemhsR3lwejRwcVpNRE91X1N4Z3ltQWFOSjlkNzdtMEVCcGlRRG1zeWFRdExmd3R1cXJkaXBTcmJHZnZLWU5sbS15LW54SNIBtgFBVV95cUxPVlA5dVd4QVdyYjU0QVRnNHBwakZqdWdSbDRTdEJWd09ZVHg4c1NWWmRQUGU1Nk1mUUllNkZFVGVoelN4dWsycC0tdnNUX216MUp4UVdzQWNuNXcwdV8zanprXzFLd1FGcVpzNG4wTDlQUTdzdVNnVjRCRm03a0ZVdW53Y082ZGVfNjJBdUFFczZZeHk0UDJKSXVGYWxrX2d2Q045MzY3M0VDVDJvMk84ZFZuYzFEUQ?oc=5",
-      "description": "India Real Estate Investment Down 35% in 2026: JLL Report &nbsp;&nbsp; Rediff Money",
-      "source": "Rediff Money",
-      "publishedAt": "2026-12-21T13:22:01.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "3260b809",
-      "title": "Sebi warns investors against unregulated fractional ownership platforms offering real estate returns - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOa2tXNUtDSkVsZUdMVjdkdU5pX09INmphSGVFWTIxRzFWdnhfYmh1UFNLUzhLUzdteW5NUHg4Yld5SlMyNU9JMHZLOVpvaFBTT2U4Zk85S3pRc3B3dlVjR1hFMmtldEJ4RExROHdlN1lCT19SX3hVdmI1TUpYNnNpLVc1UjVjejgzS3hpdHgtaEVJQktMOEhKRk43ZEZkWjVHRmxzLUpVNmZ6SzNxSU0za292TGNoWWIwUW1DVFdON3plTWtvVjRvZklEa0VyZWVJNXJaTDVWTnRaTHZ1LTJHSWtIZWdLelUxODJpQTI3cTNoSzFuQV92N1M3YU5kZnNDMU9CTtIBigJBVV95cUxOcDJLN211SlNCYUFkR2Y0QUVvcTIxeFBKS3dISjlMRGF5UVd3TmNQXzlVaWNUbVFObkJzZEFZMERJTFdnT2RTeXF6WUpKYjFNVEZ5M2JuNldCWFNFRmkxU3JxRjY2d1o5aFNuQTNNaDZtSlA1Y09HZzhtNTN0QnFqeGRVMW5tcFJnLWZKTXlEZk9NNXR6SnFXd2UyNWVnZURsaklaNHpENXFmaVRyb3lGd3oxODZSLUxYbUIzQlloQWhMbXdXaHAxNkNiNkV2R0VjLVNyelg4VGN0TEdEU3ZwUjBCNGhTRjA1WHhQcUR0eUthTUFUOWttQ3ZZaDlOVVlIOWRQLWszRDZjZw?oc=5",
-      "description": "Sebi warns investors against unregulated fractional ownership platforms offering real estate returns &nbsp;&nbsp; The Economic Times",
-      "source": "The Economic Times",
-      "publishedAt": "2026-12-21T11:48:43.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "3c9991b3",
-      "title": "SEBI cautions public against unregulated platforms offering fractional real estate ownership - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQc0FtU1YzZnhOTmh1eDVjRGRpSDVPWUE1c0NLR2dVTWVNYVZSZlRWT2dwRnVGQWVsVi0zamRzSzFhTDhxZktYM3FjdXhVSmZHUWpyYnAtLS1NSXlhNWYtQ0kyLW1VWW40eEZCdVRjZTNxSWRXd3JvS0hlNzRfT1VPMlphZUZlUlpjYzhKejJycUV0enFLalJtNFdudWthWDFtaVBmUEJlNHYwbHRNMjRtTExla2VoNTBYN0Q1S3AzTG50MENuQmR2N1AwN0htT3E2em4zdnUybU5QMnND?oc=5",
-      "description": "SEBI cautions public against unregulated platforms offering fractional real estate ownership &nbsp;&nbsp; ANI News",
-      "source": "ANI News",
-      "publishedAt": "2026-12-21T11:14:00.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    }
-  ],
-  "items": [
     {
       "id": "3969363c",
       "title": "SEBI, Bank of Baroda Bag BKC Residential Plots for ₹1,163 Crore - The Realty Today",
@@ -569,6 +529,20 @@
       "stream": "land"
     },
     {
+      "id": "3427794c",
+      "title": "NCLT directs D S Kulkarni, wife and son to pay ₹206.53 crore in fund diversion case - ET Realty",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSXBLMUhUdDZyTXlOOTFXc2IzVDF1c09aeWF6MDJZQ2ZYN3ZReEgzaGozUTNodnVESS1qdlY4cXA5aWtONFZrdmFWN0xZTFo1aUk3Q0Z4cmVMM1lkNkdKX1ZzMjVZZ1c4NmFWUTU5VExGdm5VRWg2OEZPWUowdkQwdXc0eFRySUlsQUV0UEt1QXVjVlVEdHpXdjNtbzhjXzhPa09fS0swUWViU1ZZbkpieUo3eVVoQ1RabXd3RTJlNDZULWhuazdVQWJUbElxY1M4a1ZXRlVObFBsblg2cFRjbzZueGZXTDQwdjBF0gHrAUFVX3lxTE5JcEsxSFR0NnJNeU45MVdzYjNUMXVzT1p5YXowMllDZlg3dlF4SDNoajNRM2h2dURJLWp2VjhxcDlpa040Vmt2YVY3TFlMWjVpSTdDRnhyZUwzWWQ2R0pfVnMyNVlnVzg2YVZRNTlUTEZ2blVFaDY4Rk9ZSjB2RDB1dzR4VHJJSWxBRXRQS3VBdWNWVUR0eld2M21vOGNfOE9rT19LSzBRZWJTVlluSmJ5Sjd5VWhDVFptd3dFMmU0NlQtaG5rN1VBYlRsSXFjUzhrVldGVU5sUGxuWDZwVGNvNm54ZldMNDB2MEU?oc=5",
+      "description": "NCLT directs D S Kulkarni, wife and son to pay ₹206.53 crore in fund diversion case &nbsp;&nbsp; ET Realty",
+      "source": "ET Realty",
+      "publishedAt": "2026-12-23T04:39:34.000Z",
+      "city": "India",
+      "category": "Capital & lending",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "funds"
+    },
+    {
       "id": "e98838ef",
       "title": "Mayfair Housing Sells 1,566 Homes Across Andheri and Virar - megaproject.com",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbkxjSDM4dWUtUGR5ZjZESXdqWjlOaEhIeHFiVldNUHlhb09CVk9XVk9aVGpydEVHbDhqNEtpYTRBRkJFd1hZc0RsVjc4bFo1dERaaTliZ0pSTTVQN0lJalF6UVBjV2kyakJRWDFKa2xVVEQ2OWdfWkFDeldybVF6eUp4U2o5QUZnYXhzVmdMNXJRNHUxMVU2eVVnMEI?oc=5",
@@ -581,6 +555,34 @@
       "priority": "normal",
       "entities": [],
       "stream": "projects"
+    },
+    {
+      "id": "3a117882",
+      "title": "Mumbai start-up OwnersLane launches flat-fee property platform to replace percentage brokerage on rentals and sales - PropNewsTime",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNVEFhYkx4RmlzLU52R3lkcGNsVE9UNGFHZ3pOQ2Q2QWg4T1BfRUh1X1U2WUdaTUZlY1NodVNUTGQyYVVxQTdfTnRib09FYTFXYXM4bVZPM1JFV2NXU2lTR3VLT1hHLWhPY3dWVDZma1FyN2oyOXZUYkxibHBrTUpVaWZHTGVlaG4tWXUyV0pMMFdzZ1N2MUs4VmtxendDX19VaXZ1aEZSejNXVW9PdW9RUkRUeFE2RGFaeTRpcVVrNWkteEcyZ0I3LTZYOWVVcUFTM0hGbWctZ1dWbU8xckN0TWp6TDdzYk1TV053d194eG42TG5rbjQ2eUxLRQ?oc=5",
+      "description": "Mumbai start-up OwnersLane launches flat-fee property platform to replace percentage brokerage on rentals and sales &nbsp;&nbsp; PropNewsTime",
+      "source": "PropNewsTime",
+      "publishedAt": "2026-12-22T18:30:00.000Z",
+      "city": "Mumbai",
+      "category": "Projects & launches",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "projects"
+    },
+    {
+      "id": "548399e4",
+      "title": "Income Tax: Sale of flats in own rental project taxed as capital gains, not business income - Bombay HC - CAclubindia",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcjZCX1dmVXMwSjdqYXBvbnJqellGS20tR3lIRnVLd1pWTmxiVG9xNWNxV1BHVkg0M200aUdaNTlfM3BLVms4b242d0JwclRId1l3SE00Nk9YUnhSUHIwNFlqZ2FPSS1jUXAwTUlyWTVFY2ozOWdHLTcxV0lPMnA5VGVEWjdJbnFhUnUtQ05LdGZDY0YyZ1g2NlYzMTNha0xZVEszV0U5X3Nyb3RjSEVmSGhGQk0tZDNpajY1d2lvME8zUEpfc2Q0VDQ0bnl4RXN6ejZWQ2I1U2NmT1dVRWRUeA?oc=5",
+      "description": "Income Tax: Sale of flats in own rental project taxed as capital gains, not business income - Bombay HC &nbsp;&nbsp; CAclubindia",
+      "source": "CAclubindia",
+      "publishedAt": "2026-12-22T18:12:00.000Z",
+      "city": "Mumbai",
+      "category": "Land & acquisitions",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "land"
     },
     {
       "id": "ff7ae4f0",
@@ -771,6 +773,20 @@
       "stream": "reit"
     },
     {
+      "id": "7ed8cf85",
+      "title": "SEBI Warns Against Unregulated Fractional Real Estate Investment Platforms - TaxGuru",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZUhNbmZzZzBHV3F3c3M3Q0tkSDRJaGNoWWtVV2NEZFQ0bVAwTWtDN3lrRnd3OTJBTkRrdjRmWV9KSi1FNFNKTkJiRHk2SVpYVnVjbzZlWXlmRUx3WktlRi1ZZ3A1ZHhmUE9laVBCUWdBY05waXc2Zk83UkxhWlQ2UDhWMWNRc1Y4SkF6YjJxWEJFVGNVWi05a1VNdUV2RWRjYTdnN2ZR?oc=5",
+      "description": "SEBI Warns Against Unregulated Fractional Real Estate Investment Platforms &nbsp;&nbsp; TaxGuru",
+      "source": "TaxGuru",
+      "publishedAt": "2026-12-22T00:58:45.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
       "id": "41072dd3",
       "title": "Foce India subsidiary to acquire land in Mumbai's Goregaon West for hospital development - PropNewsTime",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPb1d2RHVGSkx6bU1iOGExM1VJWDZjUjlHY2dwenFPaEttRHdCaU94MFIxRU42Rk8xZTRtTzYyWmJmSk1VUlBKeUtYb0t5V3JmcFpsdmZQZkVIZ0lzbVJGSDRmbHVJNmJBWHFFWExGM3lpRk90RC1CdVR0Mk14U1lqX2xuWTFwUjM5dkVhZUlOb1ViRG05ODhyQ1R3d3ZKVENyeTN3RTkxanBfQmtkUUJaNWhZNDJDb3ZYV3FFUnFyVE5GN191QTZPWGtxVVhRQ2hvd2xSVC0xMA?oc=5",
@@ -780,6 +796,36 @@
       "city": "Mumbai",
       "category": "Land & acquisitions",
       "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "land"
+    },
+    {
+      "id": "5e456108",
+      "title": "Casagrand launches campaign with actor Venkatesh for GS Infinity project in Attapur, Hyderabad - PropNewsTime",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSnFnbVpiZklrX2x5NTVnWGZqZWhZb1B4YjhadGNvOVg5ZFZhSkpXc2plX2tmdW9CdkhaRnZMdy1vaG5GcXlmODJqN0I0aDlDbC1tam9lQ2ZVSzktMWozNTd4MUdiU2ZKbWNMYkdZN0VOYTh0ZmlJaTZKVlM1emN1cFNldWtoWHBMal9ITVNuZUZRdGplWTBSSXVibDZONkFCSk1qdUMxb0ZmNkEzMFBDdi1iY2hYRFRSTHJBZzdkZkdzTnZKcnc3V25zZHVpNl9fRWtPOVR6aVdtZGNBcFE?oc=5",
+      "description": "Casagrand launches campaign with actor Venkatesh for GS Infinity project in Attapur, Hyderabad &nbsp;&nbsp; PropNewsTime",
+      "source": "PropNewsTime",
+      "publishedAt": "2026-12-21T18:30:00.000Z",
+      "city": "Hyderabad",
+      "category": "Projects & launches",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [
+        "Casagrand"
+      ],
+      "stream": "projects"
+    },
+    {
+      "id": "ec002f26",
+      "title": "Arkade Developers enters Mumbai office market with INR 1,000 crore Andheri East project - PropNewsTime",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSDhxWEtEZzdfNUtZRFJCTVBLajBRSjhvSkF1V3VOWVkyWExBOWNJWEZxNzl0WkZBWU9CTzlLZl9yM3hkUTdQVHp1Q3ltaWhPMzg3ZWNDN0VHeDBiS3dkb0ZKN3JnU2xZbnRGQ2I5UTRfNWZTbGVHaExXTGpQN0REbk45QWVBRGhsa3o3YmxwMjNnUy03Z0NEMER2eE0xT3ZkMGhLQjUzQnBhdmhXdjNDRVRfS1BsMnpVdXlEZkdxMWppMmtxd0VicGdwVjV6Rkc3bWFGNk1B?oc=5",
+      "description": "Arkade Developers enters Mumbai office market with INR 1,000 crore Andheri East project &nbsp;&nbsp; PropNewsTime",
+      "source": "PropNewsTime",
+      "publishedAt": "2026-12-21T18:30:00.000Z",
+      "city": "Mumbai",
+      "category": "Land & acquisitions",
+      "tone": "neutral",
       "priority": "normal",
       "entities": [],
       "stream": "land"
@@ -961,6 +1007,22 @@
       "stream": "funds"
     },
     {
+      "id": "25460551",
+      "title": "K Raheja Corp scales up Mumbai real estate bet - The Financial Express",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWTF1WGFlMnpYNWJmSXV0dkRiZzFFMFRHNnRPN0VoZFY2QmFpYlRXX3ZpTmFyeHRuTFU5aTN1OHFBRXBEaXp1MV9JdTZjZzU5SWQydVJfUEgzR042akY4M1RsUFJkX2FoZFZTUG15TXExMHZ3bV9aaVNac18zZUVadHBScXREUERQNkN3cXdWbnRaR29YQ1hBOGpUbDlWX0VKMVVvaNIBqwFBVV95cUxQdVAtZUJQNmdtRXB2X2l5bF8yNEVhZGVtWHZHXzFKWkdpWXdWVzJ1dzQ5czhJVGxyMTVDd3FQMVJwaXVnX0M3ZmZGanVIMUpNWFZRTTVGMEZPWktKRm9YUFhBdlpwMUNlM2tNak8xVHR2ZFFqbjFjY0VPZ0FEdGJydXRaZjJPU2drMFpOd3Q1cXdaSkQzQV95MlBaWHNsN2dpTXNOLWJ1aU02Tmc?oc=5",
+      "description": "K Raheja Corp scales up Mumbai real estate bet &nbsp;&nbsp; The Financial Express",
+      "source": "The Financial Express",
+      "publishedAt": "2026-12-20T19:50:38.000Z",
+      "city": "Mumbai",
+      "category": "Land & acquisitions",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "K Raheja Corp"
+      ],
+      "stream": "land"
+    },
+    {
       "id": "10a69680",
       "title": "India's Real Estate Investment Falls 29% To $7.5 Bn, Domestic Share Hits 57% - BW Businessworld",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcTV4MUdZNG1tdHZiMmhuSlF1N3ZGUXpMMmN0NkZBU2FJMnlaNnZIeTc1YmhDdTZDcmoxRk80a1h0S3V2aHZ0bWNIOGFLRTJOa2tISjF5LXBqQ2VDSGlwU2FKODdMZ0N0Y0ZJVzNKRlg0bnJqUUd4NTRQdDJhYm9zOUMtampfb2xFejhOS0ZKdnJRVkN4eGxHMDdsdXlILW5pREhQejlJelktc0dyNDZvb1ZDS2RGbzg?oc=5",
@@ -973,6 +1035,34 @@
       "priority": "normal",
       "entities": [],
       "stream": "reit"
+    },
+    {
+      "id": "7919ab70",
+      "title": "Bombay High Court Dismisses Writ Petition Challenging Part Occupation Certificate for Building Height Violation. Flat Purchasers Cannot Seek Revocation of Occupation Certificate as They Have Alternative Remedy Under RERA and No Vested Right to Chall - Lawtext",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qQ0xZR3RQRlJZbEtMc1VsZEY4NUhLZzF2YVA3RGxzMEZ5NVhjZTZaY0ZtcDFTc1YydFoya2pmTkVDbW5xdmZBaGprc19hdWhzUHM3emM0d2F1WkVQb3A0bUlYV3lZUQ?oc=5",
+      "description": "Bombay High Court Dismisses Writ Petition Challenging Part Occupation Certificate for Building Height Violation. Flat Purchasers Cannot Seek Revocation of Occupation Certificate as They Have Alternative Remedy Under RERA and No Vested Right to Chall &nbsp;&nbsp; Lawtext",
+      "source": "Lawtext",
+      "publishedAt": "2026-12-20T08:00:00.000Z",
+      "city": "Mumbai",
+      "category": "Approvals & regulation",
+      "tone": "negative",
+      "priority": "high",
+      "entities": [],
+      "stream": "policy"
+    },
+    {
+      "id": "d519c5ba",
+      "title": "Virat Kohli, Shubman Gill among cricketers who invested in Mumbai real estate in 2026 | Real Estate News - Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPclFBWUlGMzhTOGR3Y0dsM1VLUkRWYmZwWlo2OXJhd2o2NGY2VC1PNWJCQUEtdEZwQnc2RVpmVmdfUEZNRXFTNUxjNS1ldG5YSlU2MExMZE51eWFYdXhmTjE0eDNDOVRNbmhsd2ZkNE4tODJDb3ZsTXRJaHl1UkZQNkczWjRIX2hya2o5WGRNRTdMNk1mOTVDSlVCMmkyc0tScDM2WTJLeDhFaHlxcW9vWjlDVk1hWnAtcXVpSFNlVGRGLUFIZmNBVDZMOHhmS3VXZ05JM2pfRWNFcWVXeDJzUkR30gHnAUFVX3lxTFBYLWg2b0pPNXMybW83dVEtSnM0NzJMNTBTR0lBeU5fNHphVXlRZWJtSzhCSjBieXdQZG5ZWG56X0tiVVA3eGtmNmdKT2g5VHlWY2g1VUJQcFM5OU9PUE01ckRCTThkblZuV18zZklkVTgxdGhDZkxqdkRrUjJkMHJDRVg5Rkt1QkRONk1lUXhsWTZHS0NTZ0owNjBjMFhjZS1wa2dxa2lJaEJBajdGTmUwRC1kUHdWQlhITmlkR1FHM3dyVllyelVnSjdzZUNIZE1Kc0tJSW1vRTNKTzlacDRVMWJqa250VQ?oc=5",
+      "description": "Virat Kohli, Shubman Gill among cricketers who invested in Mumbai real estate in 2026 | Real Estate News &nbsp;&nbsp; Hindustan Times",
+      "source": "Hindustan Times",
+      "publishedAt": "2026-12-20T07:01:11.000Z",
+      "city": "Mumbai",
+      "category": "Land & acquisitions",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "land"
     },
     {
       "id": "1050f782",
@@ -1187,6 +1277,20 @@
       "priority": "normal",
       "entities": [],
       "stream": "projects"
+    },
+    {
+      "id": "86163070",
+      "title": "Sunteck Realty subsidiary acquires 1.5-acre land in Mumbai - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMkowMWlRWjVyeWlkcDkwLVFGV1BMN3B1UzFrdjRzZGhmeGRnbmFzM1hIcV9Ec2J0QmpmMVBKVTBjQ1VIdlZsT0FjTEVuZXpRemVRbm40bnBlUXA3X2hMU3pWcFJBRDJMbHRtanljQWZWVnBwb2p0OElNeGVPWXI1SVNvV3RJUTFJcnBPWTFVQjQ5UG00YmcwQTktRGI4YmgwbWxlN0pjSHIxT3M4SW5aa19rWW1PUQ?oc=5",
+      "description": "Sunteck Realty subsidiary acquires 1.5-acre land in Mumbai &nbsp;&nbsp; scanx.trade",
+      "source": "scanx.trade",
+      "publishedAt": "2026-12-17T13:13:23.000Z",
+      "city": "Mumbai",
+      "category": "Land & acquisitions",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "land"
     },
     {
       "id": "66e48383",
@@ -4691,34 +4795,6 @@
         "Lodha Developers"
       ],
       "stream": "land"
-    },
-    {
-      "id": "dbf62d93",
-      "title": "Aundh Pune: Locality Guide, Property Prices & Connectivity 2026 - Pune Mirror",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DSXZndlRLdmUwaF9US1VFUmNyVDR6bTNEZnpyaHhXU0kza1p2Y2xUSURybzdIN1ZIb19MR3AxbzJHUlNQMG80ZFpsNVNfNTRQS0M3VXNxcGU1RDk0SjdLbFQ4Qm5qWGFZRU9J?oc=5",
-      "description": "Aundh Pune: Locality Guide, Property Prices & Connectivity 2026 &nbsp;&nbsp; Pune Mirror",
-      "source": "Pune Mirror",
-      "publishedAt": "2026-11-24T05:58:12.000Z",
-      "city": "Pune",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "d52551ba",
-      "title": "NAREP Real Estate Summit 2026 to Convene India's Leading Regulatory and Industry Voices - https://www.indiagazette.com/",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcGFiQU85a0wzU01MX0I3VUFDV3hBajYyZk1OSzFHRWxUc3lIVEZOVW5kYTFsd3YyWjZNODlQOFVxMXVJSmdpLTMxUzJsYXprMGxIaDBUbWJ2NTQ1NnprV0Nla2RwSEM1N2RJeTJId1JmZzRBcjQtbHRtZm5nQXJPazlZVHFZRzdnRnR6RGRQTS00UHVOOGtSNDl3LS16MDNVeHZQS1FLWEJlOFNrNnNlRHk2ZEJyMlk4ZVNrUnFVYmI5bHAySk5DWg?oc=5",
-      "description": "NAREP Real Estate Summit 2026 to Convene India's Leading Regulatory and Industry Voices &nbsp;&nbsp; https://www.indiagazette.com/",
-      "source": "https://www.indiagazette.com/",
-      "publishedAt": "2026-11-24T04:46:00.000Z",
-      "city": "India",
-      "category": "Company & leadership",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "companies"
     }
   ]
 }
