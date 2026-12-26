@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-25T09:19:45.036Z",
+  "generatedAt": "2026-12-26T08:53:53.906Z",
   "timezone": "Asia/Kolkata",
   "provider": "Google News RSS public search feeds",
-  "itemCount": 295,
-  "todayCount": 13,
+  "itemCount": 294,
+  "todayCount": 10,
   "streamCount": 34,
   "successfulStreams": 34,
   "note": "Public web news discovery, not a complete record of all online or offline information. Tone and priority are keyword triage labels, not verified conclusions. Review original sources.",
@@ -11,7 +11,7 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 5
+      "items": 3
     },
     {
       "label": "undefined · undefined",
@@ -41,32 +41,32 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
       "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
     },
     {
       "label": "undefined · undefined",
@@ -132,6 +132,31 @@
       "label": "undefined · undefined",
       "status": "ok",
       "items": 3
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 7
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 2
     },
     {
       "label": "undefined · undefined",
@@ -151,35 +176,70 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 3
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 4
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 14
+      "items": 16
     }
   ],
   "todayItems": [
+    {
+      "id": "287a3d93",
+      "title": "Indian real estate in 2026: From premium housing to institutional capital, a year of changing priorities - Indian Television Dot Com",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORng2clQ5OWRST19OeHNSREJVUU4zdWd0N1QwemdldU1Lcmx1b3hnOTZKeFNmN3VWZkFZRXJEcmc0YVlkWHpfcEVIM2VFVUJPam9VSmR0QWxTMU5FVEhYbml6Yk80aG10REtjYmJLWmw0LVNWWVFNZk9xQmlkdDNFTVBDY1FqOUx1cXFiSlVueGNWaEVrSk04NnM5enBuUkJWM3NEVUR1MnhNTHVjb1JZUWdPd2s0bkpvVS1UUnVrSmk1Q1BVX04wVmN3TFlSZGdEenJPOV9URkM?oc=5",
+      "description": "Indian real estate in 2026: From premium housing to institutional capital, a year of changing priorities &nbsp;&nbsp; Indian Television Dot Com",
+      "source": "Indian Television Dot Com",
+      "publishedAt": "2026-12-26T08:48:31.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "e92009ee",
+      "title": "Mumbai real estate: Reliance, Adani, JSW, Godrej Properties expand presence through redevelopment and land deals in 2026 | Real Estate News - Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPTTI0YUNiZkZpT2htR2g5Q1dRRENWdnZWN3JfSTNmZnRTQ25BdVNHcVB6OW5jSk5VNnRjY0haLUxqU0M2cEtvbzBmWnc5SW14aEgxUXJ1SXJ2T0NTMFJjT0FRQUtLLTBtemVkQzBMVk9hN0FVNTM4aWpheWNKNU9CdzhDRGxtTVRBMVo5R3JndGZhTVZWUWVlWGF5ZE9jRm5pektjbVNobFRWSEFFTVFOZGNvZlYyWnVLODhNMGIwdHdQTnZyLU1xZUw5NUdBei1iWmhTTjlJcDh5VzlZejdjNlRpb0JXdmpxa29tSlRxaDBuR3VaM2JWT1F0UTE2QjhfUWd5d1U5Q09OVGxh0gGSAkFVX3lxTE8yOUtVUEd2Q2x0V09JdVhYb1o5M2ptZzFqcHltNmNBbmpHOVhhck1oQUczT2I0T2lNUUZpWEdoNVQ5M3pVWWU2dGdQZjVBdXdnamJvMG1xUU13UVNyUjNZV0tlT3FtVUR5TEV4VTR1enU5T3VHMWFUUzZ5SzVMeFFucGJtRlBlSXhKendkX0lKLTVXVEVBajhPSUVKMEN6dmVLemg3ZDZ5a3JyU2tfeXJOaFhRZ185Uzc2bDhxNHRUbmJydE01WVBMUXk3ZUlHMTVtdFNLYlZNWFB3OXhBd3E4RE96TFZ1RDF1cjJodWpTSGo4ZXVkdWFsMjFTSEVDM3RKRWpORHVZV0RzTjhYLUFFVFE?oc=5",
+      "description": "Mumbai real estate: Reliance, Adani, JSW, Godrej Properties expand presence through redevelopment and land deals in 2026 | Real Estate News &nbsp;&nbsp; Hindustan Times",
+      "source": "Hindustan Times",
+      "publishedAt": "2026-12-26T05:12:20.000Z",
+      "city": "Mumbai",
+      "category": "Land & acquisitions",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Godrej Properties"
+      ],
+      "stream": "land"
+    },
+    {
+      "id": "b622d7fc",
+      "title": "WeWork India inks ₹464 crore deal with Amgen Technology for 3.13 lakh sq ft in Hyderabad - ET Realty",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNGZkVG5haU0xTUIxMThJSVVpckthbWZRZjdNRUUwMkFsWWhGb1RmR0ZRaTBCWWdiM054S2pSSy1vTVV5LUt6ZG1Ia1FSNlJ4Y19jMWJyQ3gxUjBlbmpMSjFNVFktRWxrc3BBay03Q3l1N2RVdmQ3OTl4UG9yRzBKeWRFSUNVTWdjRzEyakExWEhaTzhRX2RPeEpfU3owUVJSQ3NIUHhQeXZtVDJDUzF6cENaajVMdnZBbzJGcEU2S0JpRWVqQTJoazItejJiaDFUdXVFRTJ5ZU5ZOGdyXzVvMl9ReF9aYnFXZGgyY3Zn0gHzAUFVX3lxTE0xZGhubWNWU2Q3THdHX2F1WmNaei1aWXpIbmpyN05xeGpyMk8teWhnQ2stZmI2eW5BNEFvSUZ4UFlIYzZpa1F6V3JFWE5DUC14MURNdm5vZ09WNG45MTZiTkxsbnJYSkNFZ0VuTXBZbzYzZkxNaW94cUlsNlRSM08ybE1vSVJXZ21kclNWNzBXTWtJOG53UF9oXzRFblVIN0U1RFRwc3ZJSVNONWJDQWFRLW11eUpHazV2azBsU0k2MUNrTnZ2SWdVbXZyWWVKSDlHbkpEVEMwd0RjUEJxVVA1bkt4ZXFnYk02V3JjaWluX0dQTQ?oc=5",
+      "description": "WeWork India inks ₹464 crore deal with Amgen Technology for 3.13 lakh sq ft in Hyderabad &nbsp;&nbsp; ET Realty",
+      "source": "ET Realty",
+      "publishedAt": "2026-12-26T03:38:20.000Z",
+      "city": "Hyderabad",
+      "category": "Approvals & regulation",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "policy"
+    },
+    {
+      "id": "b3098227",
+      "title": "Puravankara launches new residential project in Bengaluru - Biginfo",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWxHSkZoa3hYS1o0eTg3eUV4RjZVNFp3b1Q1ek15bllPRFdiVXgyUllUTnFoMWxTMmFOaGxQU0VEOGlOVjI3UlNwUHdMM3VzRWF1SUN5aENuQkVVZ0d6RVI5Q0xuQlJrb2hLcVdZdVRoVnJPZ201UlFBOHBqY0c1TWhVLWVCazFodWFhbGJYNTE0V00zZi1yMDdpYUVtaGti?oc=5",
+      "description": "Puravankara launches new residential project in Bengaluru &nbsp;&nbsp; Biginfo",
+      "source": "Biginfo",
+      "publishedAt": "2026-12-25T23:01:09.000Z",
+      "city": "Bengaluru",
+      "category": "Projects & launches",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [
+        "Puravankara Limited"
+      ],
+      "stream": "projects"
+    },
     {
       "id": "40cfc76f",
       "title": "Key facts: Marubeni agrees LNG deal; targets tenfold India growth; eyes Keystone property - TradingView",
@@ -192,6 +252,22 @@
       "tone": "positive",
       "priority": "normal",
       "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "d36e86bb",
+      "title": "Keystone Realtors signs MoU with Japan's Marubeni Corporation to explore real estate opportunities - ET Realty",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQaUVzcFFaOF9vSGRzWUNaaU40OGFZWUZyZDcxaTAtdnJHd0owaWtQcmFoVXVucjhlaWNNNWRyY0ptSWltcm9TUDBvZ3FQdzFjVlRLNFRURzhFNi1QaWw1aVJiVkFnQ2xZNjBLVlp0T1FBM1FvdTEzV2l0X09ocmFib3BicXRGVUVtWjd5YU1rQzk1bjhSSTNhNU1HZVJIWDgzelBfdFM2OXZzZjdRbFhvT29mblZQeWRwMlFXNjZ6TGRLMGJ0T2swVlM4c3hCc1VoRHRDSjBYWlBPYVR4Znc4M2VfLVdhcUNmV1RLMmY3blI3bTRIVmhra1h2THpuRXpZSkhsQUJaWdIBjAJBVV95cUxNZENOZlZ4TFkxRmZMMG9Cc1BNOTJPVHVwTlhVcXAzUDBNamY4b0V1NXc1QW92ZkRqWmZNemZFaHRfV2JJeTN1Z3lRcDR5MFJEMWNDaFVzc2d6VUhSUnMtWC01enZ0QlFPa3c0RWVESjRQdldPOFJzZHdjMVZjOXh5NjFaVkVUVVBzMW05UGRQcWJGcWgxRUV1SENSWUp3c2lXbXVTWjdUS2ZDNVZGQ3JaN2N3NHZGSWF0dVdraHp3YUpBVXhGWXl5UnRuX3ZiWkNWUnVlNDZ6QjllWFQtNzBtNzBGSFpyV1NlTmVFeHYwNkpwNk9QVy15SjkzLW5oZHZvQVAxelBhcXh2aDFY?oc=5",
+      "description": "Keystone Realtors signs MoU with Japan's Marubeni Corporation to explore real estate opportunities &nbsp;&nbsp; ET Realty",
+      "source": "ET Realty",
+      "publishedAt": "2026-12-24T19:50:23.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Keystone Realtors"
+      ],
       "stream": "reit"
     },
     {
@@ -209,20 +285,18 @@
       "stream": "projects"
     },
     {
-      "id": "80d4bf64",
-      "title": "Puravankara launches 3BHK South Bengaluru residential project: Check location, price, flat size and completion date - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQOHA1bGZkLXZnaDlKMFNnYVRULWVmeWxNQ0pQaEFZZHI5eGVqUnVXVWJ3LUFmRXByd1BwUmVaM0NBbkE4ZE9CdzRGdzBGczhQRkVtZ2I1eURORGx5Y19wR0loN0dvQTZMSW8zeWx3eV9VeVYyLTVMeml5aFhMTElZdUxsTUxMbk93SWZWS1ZJR3BWT3k2RFpIeGRqU3JWYVN4T01UdkozVUlONXBUMm14TWp0MnV2enhZNHBZVURDY1ZTeU02NEJlOER0b2UxYzF0c2FaTkdiREZRdEdIcG9jUkhwSzVVRTROcGN5bFF5ZDBxbG1Da1c5Q21rb0hTYUo5N2owTDMzcWFLZ9IBjwJBVV95cUxNUEhxeWVQc1puMU50NHJISU9VbXpTNWRfX0ZoY05jLXNKdzRhNUpmcG1JTm92ZXRhdjlMT1RmQ0RvMm1SWDJmeGVRY2xrcWt6MGQ3QjBKQkVZU1RxV21sZTZRSExrbk10T2N3TDJjVGRMQldyVHdfUWVkYUt1by03Z3FPSUhoUC1Ib0NkR2RtQmxtXy04Z1kwTzlva21DUkxDZFNEbE5FbDUxRHFPclZnSnllR0VGQjdKWEdQb24zRXljVTF3Y0psZnpHaTI4bHQ0NDF1bEdUQllsQ3pGS3pnMDZwamw0WHlFYVltel83UG9ELU5rUmJxa3hLbXZQRWtRQzdvVGZ3UzdHMmZzY3Q0?oc=5",
-      "description": "Puravankara launches 3BHK South Bengaluru residential project: Check location, price, flat size and completion date &nbsp;&nbsp; Livemint",
-      "source": "Livemint",
-      "publishedAt": "2026-12-24T16:28:48.000Z",
-      "city": "Bengaluru",
-      "category": "Projects & launches",
+      "id": "ba69bc0f",
+      "title": "Real estate leads AIF investment at INR 89,859 crore; developers and fund managers cite investor confidence - PropNewsTime",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNeDdIelBUV25oT3hMcG9vLUx6clZhR1h5MTEzN2RiaXkwaWRXWkNzaDYxenFIMXlpZjFHakc0M3MwV0EzVjR5cmtZXzB5cE9NUk9reVNxYUlFeEl0bUJLOGZoa1l3U0REaU5pcF9HYy01N0Z2WjNfcmtucHdxTVN0V3ZLRGpwSDlFbFRqaTJjLVI4by1LMThMbVFud01VaTQxOHJrVHhINVFpQ2NBV2otQV9aRHEzSDJCN2ZzMm9RZ3pWcWJ5aHJXeW9BOGgzQ0tmZ09sOWJpU2hFaDNrc1g3ZzFQejgxWkJtWDlncmpDRQ?oc=5",
+      "description": "Real estate leads AIF investment at INR 89,859 crore; developers and fund managers cite investor confidence &nbsp;&nbsp; PropNewsTime",
+      "source": "PropNewsTime",
+      "publishedAt": "2026-12-24T18:30:00.000Z",
+      "city": "India",
+      "category": "Capital & lending",
       "tone": "positive",
       "priority": "normal",
-      "entities": [
-        "Puravankara Limited"
-      ],
-      "stream": "projects"
+      "entities": [],
+      "stream": "funds"
     },
     {
       "id": "c98813e0",
@@ -241,22 +315,6 @@
       "stream": "reit"
     },
     {
-      "id": "3560d46d",
-      "title": "Keystone Realtors signs MoU with Japan's Marubeni Corporation to explore real estate opportunities - ET Realty",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVWVVcWhCaGR3bWR5emF1aGxja3lTMnpDbV9sVFVCMlpaOVl4cHRxR3ZtR0dBZnRmSFpGTWZGZWg1U1JET3NYTDZ1dGUzeFhPWDFoM0RsZ2dxTHQ4aW5aRDlHZDNoNUNhYXFKUmVqVWdueGdqUG91ekt3UzNEb0c1NUJYMEs1RUZ0cUdWNDBtRTNhSzZoRTNjZk9lT3pBejVxb0JIUE5KSm9nLXNydW5iZlRYcXdTOGh6dGRLUS1RNWNhZmdyYVk5S2hndE5GSnUwM2ZTSlhvMlNodzZCSmlRbk1sRVVOOGFiTzFXcS13STEtMU1Ray1JN9IBjAJBVV95cUxNZENOZlZ4TFkxRmZMMG9Cc1BNOTJPVHVwTlhVcXAzUDBNamY4b0V1NXc1QW92ZkRqWmZNemZFaHRfV2JJeTN1Z3lRcDR5MFJEMWNDaFVzc2d6VUhSUnMtWC01enZ0QlFPa3c0RWVESjRQdldPOFJzZHdjMVZjOXh5NjFaVkVUVVBzMW05UGRQcWJGcWgxRUV1SENSWUp3c2lXbXVTWjdUS2ZDNVZGQ3JaN2N3NHZGSWF0dVdraHp3YUpBVXhGWXl5UnRuX3ZiWkNWUnVlNDZ6QjllWFQtNzBtNzBGSFpyV1NlTmVFeHYwNkpwNk9QVy15SjkzLW5oZHZvQVAxelBhcXh2aDFY?oc=5",
-      "description": "Keystone Realtors signs MoU with Japan's Marubeni Corporation to explore real estate opportunities &nbsp;&nbsp; ET Realty",
-      "source": "ET Realty",
-      "publishedAt": "2026-12-24T09:57:55.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [
-        "Keystone Realtors"
-      ],
-      "stream": "reit"
-    },
-    {
       "id": "b29391b3",
       "title": "Rustomjee, Japan's Marubeni sign MoU to explore real estate investments - Business Standard",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOT19BNnZzVko3RGdBYVFEWF9qcW43eEtLcXVjUkJ4SEhlbGl2WU05X1c3ZGdDQ1VSTnVEbk1nZ2R3SlFOSzN1dmI2cVRuNmNUdFV3R2NxalVHYy0xNzd3SHUycTFmTUx2cWdDNy13eUdORmI2NFQ2UmdtcWRkTTNNZGYxcW5DUEVjN1AxMWpDdHppUkZZekstckxXaFBkYTNPdEFiX0JjOFNpb20yb0UyZk10aWcyblJKeXRZRnJvc2pocDJQNE9yalh1RTZNWlNtWlFVQUVTMGtuaGfSAeABQVVfeXFMUG1EdG55cTFsQ3MwZ0VSb0UwWkttZXdNREhOQ2F3c3JkOTVpcnFZXzcxdGJaVXllODZycGMwNTFFVUI4aTBxalZJeXpYanBmY3FCSFc5YjBOdmNocVJjekxYdXl5cTdDUFFKZXZSeHE5T3FTc2RTYUZ0YndVeUlKOHkzVDZYUTlXam56VExkZ2x2aEp5MGhWTlhjVVhvN212ZFJGblg0R3BjV2NNMzJuOWY2MjdQSWxxZXBqMmN6czlreEtMZFNFUy1zZVN3eFB2elAtLW1XZHVDTWlhZHY3OTk?oc=5",
@@ -271,117 +329,69 @@
         "Keystone Realtors"
       ],
       "stream": "reit"
-    },
-    {
-      "id": "2722c968",
-      "title": "Puravankara Launches Residential Project in Bengaluru; Shares Trade Flat - HDFC Sky",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdnpxQjctck9obV9yOGtaYmZpbm9pdkQ0b0wtNHEzTzBMdURuZE9taTU5R0g0R29uY0E3U1pwNVlzVEswYlYwb25zZWJGY0dOM2x0U1Y2TmxmNk1hcy1sVk95dTZZc1U1SFBGM1ZKWVlEV3FiRVV0dmI5LUJFZ2RPcXJybjZPdjJtS0VBV1doNlN1dTZLOHJmNUVXQl8?oc=5",
-      "description": "Puravankara Launches Residential Project in Bengaluru; Shares Trade Flat &nbsp;&nbsp; HDFC Sky",
-      "source": "HDFC Sky",
-      "publishedAt": "2026-12-24T08:24:11.000Z",
-      "city": "Bengaluru",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [
-        "Puravankara Limited"
-      ],
-      "stream": "projects"
-    },
-    {
-      "id": "c2f39a42",
-      "title": "Puravankara launches Purva Hallmark in South Bengaluru - Construction Week India",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTXJTN04tdVM0dXVzbkptRnQybDQzN1NmbU14VVRQeGx3clJSeWhBcmpCdVcydjMzV0JXYVVVdTA2dGJsSzF1SVlYMUZ0RTZ5MWppd0IySk11RjRwemtneEg2TlB3ZDBFRnRIczJlbG80Um4tcHFSelA5NHp1Tjlya0wxTHV6ZUp6RFJ3V1RpMmt5MUM2ak1OT2plc1E0S3JjM1J0WmhkX1BhZ2twNUE?oc=5",
-      "description": "Puravankara launches Purva Hallmark in South Bengaluru &nbsp;&nbsp; Construction Week India",
-      "source": "Construction Week India",
-      "publishedAt": "2026-12-24T06:01:46.000Z",
-      "city": "Bengaluru",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [
-        "Puravankara Limited"
-      ],
-      "stream": "projects"
-    },
-    {
-      "id": "f8168f8d",
-      "title": "Puravankara launches ₹800 crore Bengaluru project, homes from ₹2.99 crore - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUlB0NWJBSUtraUVjWUVOaW1mbUFIZUNMYnBaT19UZlpaUGtfRmJ1OVBBYnh6TS1fQVpWS1ZoQ0Fual85QXpHMUdrVmRNVUpkTi1QNk94NmdSYW5lOXVOc3dhNDB3dDV3X3VzeFVlWXpCeTdzZDJVRnlsMzd3aUo3RUh3cVNXU2JMbHlBOWdHUDhQNng4emJuRVNwU3Bsa0NKQUtOaWwyVzVEeUJDbkVRVEhsSWpOZHlPd3hFX3I4MDh4YTY5VlZXWHUwTkNCNC1zVUlqT3JLZjFleUx3b0JScmh4cWVGZ1dv0gHuAUFVX3lxTE9NdHNWWjROTU5XeHgwUDFKVURNWlRFTUpWMGxPVzl1X3l3TjdteEhoOWIzSzBEUTFyU1FLMmxLaFNmcktFQ0poTnFMMkN4RTJIcXhzMlFRWU1INGZHLUdzVEV1NDdFc1BDc3Z5M21KZURaei1fTE9rMi1hSzR0X2FXNUFKRDBBOVVmZ3hIaGVlWjU2Q3VTUlB3LWZ4NUJKaGJ0WEt5WEczbDNvOHdQRTNpUXNaSE53MEZMNjM4VDAwY0dhSm4zWFY0WmxoN3c4YkdKSnBYbHRPZXdtN1U3LXZzSXdRSk9fUFBjRGg0R1E?oc=5",
-      "description": "Puravankara launches ₹800 crore Bengaluru project, homes from ₹2.99 crore &nbsp;&nbsp; Business Standard",
-      "source": "Business Standard",
-      "publishedAt": "2026-12-24T05:04:29.000Z",
-      "city": "Bengaluru",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [
-        "Puravankara Limited"
-      ],
-      "stream": "projects"
-    },
-    {
-      "id": "d6bebb4a",
-      "title": "Institutional Investment in India: Commercial vs Residential Real Estate - The Realty Today",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcml4cklxVXNzVlBNOTVHUlRoZG5BV2pXOVpSODd1UFp5SExCbTIwSTR6ZmxqSXdKR3N0Qk4tbEQtODYwVmdVcHZ2QW9pbWlXMFR3ZkhIYW1SVzhXVjVZY0pIT0RLRlZQNlc5N0pSdERsbXRkaEpucDYwUXkxZWhpLW5CU3dCZHZrTndFNjJjOEl6LUhjaW1Yenp4d1BmbzR0cWUweF9LZG8xVUQydG9jbkZZTGQ2ZzJXdkE?oc=5",
-      "description": "Institutional Investment in India: Commercial vs Residential Real Estate &nbsp;&nbsp; The Realty Today",
-      "source": "The Realty Today",
-      "publishedAt": "2026-12-23T18:54:59.000Z",
-      "city": "India",
-      "category": "Capital & lending",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "funds"
-    },
-    {
-      "id": "c998f7ce",
-      "title": "Keystone Realtors Partners With Marubeni to Explore Real Estate Investments Across Residential and Office Projects - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRUgxM3Vtd3plR1pmSXZ1cFVsalVWVDF2NUNlSnM1ZktTaDdWWS12VHJkVlBDMWkxRTJrTEp5cE1aXy1sYzJpbVdSTEZ1N1Fhb3dpLW90WE9PX2lFYU1wQkd0VmgxMDNITXg2MjY4OW5DNEhma3UzenZUbzF4dnBsZExkaUVEMGlqTDM1Qi1FV2VoMVVMU3Y5SFdELXVQWC1VLWZ0RFY2QmtPNnhRWl94cDl6SG1kRld2ZkZoN1lLM0VaV1NVenEtTzJRamlSSzN3aEZ6ZWdCeGFESkk5cy1Gb2RmbVpoQWs?oc=5",
-      "description": "Keystone Realtors Partners With Marubeni to Explore Real Estate Investments Across Residential and Office Projects &nbsp;&nbsp; Kotak Neo",
-      "source": "Kotak Neo",
-      "publishedAt": "2026-12-23T14:45:40.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [
-        "Keystone Realtors"
-      ],
-      "stream": "reit"
-    },
-    {
-      "id": "b0368fc1",
-      "title": "Keystone Realtors Ltd and Marubeni Corporation Join Hands to Shape the Next Phase of India’s Real Estate Growth - Howl.link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1zRm93UFRGTGhmMTJtUWREZEpYWE5tZGZiSFdzSFNsenMwNEp6SmVaMXpKMFdkdWFUWkZj?oc=5",
-      "description": "Keystone Realtors Ltd and Marubeni Corporation Join Hands to Shape the Next Phase of India’s Real Estate Growth &nbsp;&nbsp; Howl.link",
-      "source": "Howl.link",
-      "publishedAt": "2026-12-23T10:38:30.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [
-        "Keystone Realtors"
-      ],
-      "stream": "reit"
-    },
-    {
-      "id": "ac5150fc",
-      "title": "Harresh Mehta, Rohan Developers And The ₹280 Crore SBI Case: How Did A Real Estate Transaction Become A Bank-Fraud Investigation? - Inventiva",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPSXVzclBwaHhSdlQxTzNmeDRBckdRWEFMUHhfN3QzVTdiQXJCSXFnZEFpUDBaUlpoZzd1VUVIbHdFTE1sa3l6Ujd2d3lZQ3hUUzJrRjNYak5oY1Fpdnp1a3A1MU1Iejk1QlVBQi1yNllFMFJSa2NIWVhVNnJ1RncwVzMzYVhMUVAxVG1BTHdxM3IyWHJyODRxd1Y1aXczOWhhZkRRUWJhOHc3NGFUeU9rOTJ6dFFiRTEwV0RDZUVvbzZaaXBMbElreEJtXzVWRE1NeGtBZXUxTzVWaURSNEJSQnBYdzk4OVh2bURSekxOS2h2cDF1c05BWXN3YVIyNkdw?oc=5",
-      "description": "Harresh Mehta, Rohan Developers And The ₹280 Crore SBI Case: How Did A Real Estate Transaction Become A Bank-Fraud Investigation? &nbsp;&nbsp; Inventiva",
-      "source": "Inventiva",
-      "publishedAt": "2026-12-23T10:32:12.000Z",
-      "city": "India",
-      "category": "Capital & lending",
-      "tone": "negative",
-      "priority": "high",
-      "entities": [],
-      "stream": "funds"
     }
   ],
   "items": [
+    {
+      "id": "287a3d93",
+      "title": "Indian real estate in 2026: From premium housing to institutional capital, a year of changing priorities - Indian Television Dot Com",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORng2clQ5OWRST19OeHNSREJVUU4zdWd0N1QwemdldU1Lcmx1b3hnOTZKeFNmN3VWZkFZRXJEcmc0YVlkWHpfcEVIM2VFVUJPam9VSmR0QWxTMU5FVEhYbml6Yk80aG10REtjYmJLWmw0LVNWWVFNZk9xQmlkdDNFTVBDY1FqOUx1cXFiSlVueGNWaEVrSk04NnM5enBuUkJWM3NEVUR1MnhNTHVjb1JZUWdPd2s0bkpvVS1UUnVrSmk1Q1BVX04wVmN3TFlSZGdEenJPOV9URkM?oc=5",
+      "description": "Indian real estate in 2026: From premium housing to institutional capital, a year of changing priorities &nbsp;&nbsp; Indian Television Dot Com",
+      "source": "Indian Television Dot Com",
+      "publishedAt": "2026-12-26T08:48:31.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "e92009ee",
+      "title": "Mumbai real estate: Reliance, Adani, JSW, Godrej Properties expand presence through redevelopment and land deals in 2026 | Real Estate News - Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPTTI0YUNiZkZpT2htR2g5Q1dRRENWdnZWN3JfSTNmZnRTQ25BdVNHcVB6OW5jSk5VNnRjY0haLUxqU0M2cEtvbzBmWnc5SW14aEgxUXJ1SXJ2T0NTMFJjT0FRQUtLLTBtemVkQzBMVk9hN0FVNTM4aWpheWNKNU9CdzhDRGxtTVRBMVo5R3JndGZhTVZWUWVlWGF5ZE9jRm5pektjbVNobFRWSEFFTVFOZGNvZlYyWnVLODhNMGIwdHdQTnZyLU1xZUw5NUdBei1iWmhTTjlJcDh5VzlZejdjNlRpb0JXdmpxa29tSlRxaDBuR3VaM2JWT1F0UTE2QjhfUWd5d1U5Q09OVGxh0gGSAkFVX3lxTE8yOUtVUEd2Q2x0V09JdVhYb1o5M2ptZzFqcHltNmNBbmpHOVhhck1oQUczT2I0T2lNUUZpWEdoNVQ5M3pVWWU2dGdQZjVBdXdnamJvMG1xUU13UVNyUjNZV0tlT3FtVUR5TEV4VTR1enU5T3VHMWFUUzZ5SzVMeFFucGJtRlBlSXhKendkX0lKLTVXVEVBajhPSUVKMEN6dmVLemg3ZDZ5a3JyU2tfeXJOaFhRZ185Uzc2bDhxNHRUbmJydE01WVBMUXk3ZUlHMTVtdFNLYlZNWFB3OXhBd3E4RE96TFZ1RDF1cjJodWpTSGo4ZXVkdWFsMjFTSEVDM3RKRWpORHVZV0RzTjhYLUFFVFE?oc=5",
+      "description": "Mumbai real estate: Reliance, Adani, JSW, Godrej Properties expand presence through redevelopment and land deals in 2026 | Real Estate News &nbsp;&nbsp; Hindustan Times",
+      "source": "Hindustan Times",
+      "publishedAt": "2026-12-26T05:12:20.000Z",
+      "city": "Mumbai",
+      "category": "Land & acquisitions",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Godrej Properties"
+      ],
+      "stream": "land"
+    },
+    {
+      "id": "b622d7fc",
+      "title": "WeWork India inks ₹464 crore deal with Amgen Technology for 3.13 lakh sq ft in Hyderabad - ET Realty",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNGZkVG5haU0xTUIxMThJSVVpckthbWZRZjdNRUUwMkFsWWhGb1RmR0ZRaTBCWWdiM054S2pSSy1vTVV5LUt6ZG1Ia1FSNlJ4Y19jMWJyQ3gxUjBlbmpMSjFNVFktRWxrc3BBay03Q3l1N2RVdmQ3OTl4UG9yRzBKeWRFSUNVTWdjRzEyakExWEhaTzhRX2RPeEpfU3owUVJSQ3NIUHhQeXZtVDJDUzF6cENaajVMdnZBbzJGcEU2S0JpRWVqQTJoazItejJiaDFUdXVFRTJ5ZU5ZOGdyXzVvMl9ReF9aYnFXZGgyY3Zn0gHzAUFVX3lxTE0xZGhubWNWU2Q3THdHX2F1WmNaei1aWXpIbmpyN05xeGpyMk8teWhnQ2stZmI2eW5BNEFvSUZ4UFlIYzZpa1F6V3JFWE5DUC14MURNdm5vZ09WNG45MTZiTkxsbnJYSkNFZ0VuTXBZbzYzZkxNaW94cUlsNlRSM08ybE1vSVJXZ21kclNWNzBXTWtJOG53UF9oXzRFblVIN0U1RFRwc3ZJSVNONWJDQWFRLW11eUpHazV2azBsU0k2MUNrTnZ2SWdVbXZyWWVKSDlHbkpEVEMwd0RjUEJxVVA1bkt4ZXFnYk02V3JjaWluX0dQTQ?oc=5",
+      "description": "WeWork India inks ₹464 crore deal with Amgen Technology for 3.13 lakh sq ft in Hyderabad &nbsp;&nbsp; ET Realty",
+      "source": "ET Realty",
+      "publishedAt": "2026-12-26T03:38:20.000Z",
+      "city": "Hyderabad",
+      "category": "Approvals & regulation",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "policy"
+    },
+    {
+      "id": "b3098227",
+      "title": "Puravankara launches new residential project in Bengaluru - Biginfo",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWxHSkZoa3hYS1o0eTg3eUV4RjZVNFp3b1Q1ek15bllPRFdiVXgyUllUTnFoMWxTMmFOaGxQU0VEOGlOVjI3UlNwUHdMM3VzRWF1SUN5aENuQkVVZ0d6RVI5Q0xuQlJrb2hLcVdZdVRoVnJPZ201UlFBOHBqY0c1TWhVLWVCazFodWFhbGJYNTE0V00zZi1yMDdpYUVtaGti?oc=5",
+      "description": "Puravankara launches new residential project in Bengaluru &nbsp;&nbsp; Biginfo",
+      "source": "Biginfo",
+      "publishedAt": "2026-12-25T23:01:09.000Z",
+      "city": "Bengaluru",
+      "category": "Projects & launches",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [
+        "Puravankara Limited"
+      ],
+      "stream": "projects"
+    },
     {
       "id": "40cfc76f",
       "title": "Key facts: Marubeni agrees LNG deal; targets tenfold India growth; eyes Keystone property - TradingView",
@@ -397,6 +407,22 @@
       "stream": "reit"
     },
     {
+      "id": "d36e86bb",
+      "title": "Keystone Realtors signs MoU with Japan's Marubeni Corporation to explore real estate opportunities - ET Realty",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQaUVzcFFaOF9vSGRzWUNaaU40OGFZWUZyZDcxaTAtdnJHd0owaWtQcmFoVXVucjhlaWNNNWRyY0ptSWltcm9TUDBvZ3FQdzFjVlRLNFRURzhFNi1QaWw1aVJiVkFnQ2xZNjBLVlp0T1FBM1FvdTEzV2l0X09ocmFib3BicXRGVUVtWjd5YU1rQzk1bjhSSTNhNU1HZVJIWDgzelBfdFM2OXZzZjdRbFhvT29mblZQeWRwMlFXNjZ6TGRLMGJ0T2swVlM4c3hCc1VoRHRDSjBYWlBPYVR4Znc4M2VfLVdhcUNmV1RLMmY3blI3bTRIVmhra1h2THpuRXpZSkhsQUJaWdIBjAJBVV95cUxNZENOZlZ4TFkxRmZMMG9Cc1BNOTJPVHVwTlhVcXAzUDBNamY4b0V1NXc1QW92ZkRqWmZNemZFaHRfV2JJeTN1Z3lRcDR5MFJEMWNDaFVzc2d6VUhSUnMtWC01enZ0QlFPa3c0RWVESjRQdldPOFJzZHdjMVZjOXh5NjFaVkVUVVBzMW05UGRQcWJGcWgxRUV1SENSWUp3c2lXbXVTWjdUS2ZDNVZGQ3JaN2N3NHZGSWF0dVdraHp3YUpBVXhGWXl5UnRuX3ZiWkNWUnVlNDZ6QjllWFQtNzBtNzBGSFpyV1NlTmVFeHYwNkpwNk9QVy15SjkzLW5oZHZvQVAxelBhcXh2aDFY?oc=5",
+      "description": "Keystone Realtors signs MoU with Japan's Marubeni Corporation to explore real estate opportunities &nbsp;&nbsp; ET Realty",
+      "source": "ET Realty",
+      "publishedAt": "2026-12-24T19:50:23.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Keystone Realtors"
+      ],
+      "stream": "reit"
+    },
+    {
       "id": "cbb21503",
       "title": "Chennai builder Harinarayanan Developers enters housing with 48-unit Infinipark near Tambaram, targets 1,000 apartments in five years - PropNewsTime",
       "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNanFEM2ctR21SbjROMWVBbVlzTDUwd19rZDd4M28xYVFBdU53U0tjSk5WTE9zRUxWcnVBZHVCNXc1Z2NYNlRleEtoa1B4ZS1EZjdSX01TdjF1ekVRSkZTdXg2X29IMnJzdWlEdVh0aS1LeEF6MlZQblpDRUNHXzcwUG9MZkhDOGJ2UUN5MmJyUERxVUxrcDQtQVNzSGQ1ekszRkRNQjZZMlAtcms5UFlzSnlBcm9tdVB5aVJ2eHZEZ0JQOVFhNEY2ZnJORnl4WEM1OE9XQWMxR3dTOGF1UlBmRkRld01ObUJZUGdJNHg4eG1PQ3pQN2p1aUh5eHVCblk0Y3FSTUJnVF9LQWVFMlkxQmhn?oc=5",
@@ -409,6 +435,20 @@
       "priority": "normal",
       "entities": [],
       "stream": "projects"
+    },
+    {
+      "id": "ba69bc0f",
+      "title": "Real estate leads AIF investment at INR 89,859 crore; developers and fund managers cite investor confidence - PropNewsTime",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNeDdIelBUV25oT3hMcG9vLUx6clZhR1h5MTEzN2RiaXkwaWRXWkNzaDYxenFIMXlpZjFHakc0M3MwV0EzVjR5cmtZXzB5cE9NUk9reVNxYUlFeEl0bUJLOGZoa1l3U0REaU5pcF9HYy01N0Z2WjNfcmtucHdxTVN0V3ZLRGpwSDlFbFRqaTJjLVI4by1LMThMbVFud01VaTQxOHJrVHhINVFpQ2NBV2otQV9aRHEzSDJCN2ZzMm9RZ3pWcWJ5aHJXeW9BOGgzQ0tmZ09sOWJpU2hFaDNrc1g3ZzFQejgxWkJtWDlncmpDRQ?oc=5",
+      "description": "Real estate leads AIF investment at INR 89,859 crore; developers and fund managers cite investor confidence &nbsp;&nbsp; PropNewsTime",
+      "source": "PropNewsTime",
+      "publishedAt": "2026-12-24T18:30:00.000Z",
+      "city": "India",
+      "category": "Capital & lending",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "funds"
     },
     {
       "id": "80d4bf64",
@@ -473,6 +513,20 @@
         "Puravankara Limited"
       ],
       "stream": "projects"
+    },
+    {
+      "id": "8f671ed2",
+      "title": "VB Group obtains ₹125 crore construction finance from AU Small Finance Bank - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTEc3dTlUYUNTdFEwcm0zV211bEhobThZX21UQ1JRMnNHdzJHUWRGbzJpeFBqLU9FcjIzeGVUT0FEY09kbnlqYjNfMDB1RnhxdjBkVDFCcGlLSGRkY3dDVDZpMk1mT2t0aUlhVmgxRURDOFdabFptX2tpanZKLTlIMWZiY0Q4MWctdkx1UERUQ3pWbThIWDNINjI5aVJxYWxKUEJSMHpfTGdWdnpaRWpYc1V2MjgyWnMyYVVVVVUwU0ptcFJpQTU3c3VlM3F5RE9reURWcmpGTGZ2MGhzdkpEVmlMQ29PNkRPVThUSXlhUnlSTkxUdzl2d05qOVbSAYICQVVfeXFMTW5KeFo4bXNKMTF0WEgza0E3cVFwaEdKcFB1VTBJYllSSXF4TC1HSF9VQ1hvay1ReHNhVjlRTzk1TUNlTUFrRVhnSVdZaEhnWlBlNnhHZ01QWXZTaVBKVFZEOXRrMXRKQ1hRMWNLVzJwN2REUEdxUW5aZFRwZ0lzXzJIQmp5OGpyWE9ZWXVxWHNvdFN3Q25QVEpybmtyQWZwX2J5UXl2Uk4tZlFhN2Z1cjg2M0c2aDFmNzZnSlNUWFgtZ3IxVGVGQ1BQTDY1cGdZTy1ZRkhfRWRyUW9sbkhiSXo4cUt1M0VKOUoyNnFkOGdaMlZHQmhCM0NEQkoxSFhGYWFn?oc=5",
+      "description": "VB Group obtains ₹125 crore construction finance from AU Small Finance Bank &nbsp;&nbsp; The Economic Times",
+      "source": "The Economic Times",
+      "publishedAt": "2026-12-24T06:44:13.000Z",
+      "city": "India",
+      "category": "Capital & lending",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "funds"
     },
     {
       "id": "c2f39a42",
@@ -581,6 +635,20 @@
       "priority": "high",
       "entities": [],
       "stream": "funds"
+    },
+    {
+      "id": "37c315cf",
+      "title": "Institutional investments in Indian real estate likely to decline 29% to $7.5 billion in 2026: Report - ET Realty",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOGhpZl9vUFBsZ19SMndoa3NKcHo2SURwTmNkRm9BTjhLRW5DQWFGVWRZUS1GNnRXd1lRMDdrTE84cFQ0ZkpIQjc3TVFDSDltUzJtZDZ0bmhpWkhSa2NORVA0Ym9XUTRuMmpNa3REVHZzbFJoMkFsYjRBYlk3RFZjRTZwRm1BZEY4Q0RNTEtNQXlaZUFERk02MmF0SDZuRFQ4bG0xb0l1NlRzcFdZN2pEOU9SX1FmYXdHRlUtczY0QzhKUHVSWm1NWlVjMHhjeEY0T2ktU1FuRWZmTlZpZVFvXzBxbDVQbVRBOU5WZjVEZjg1VURpOTB1dUR30gH_AUFVX3lxTE1idmpFc2xQMWtidkZuZzlDTmowb1d5dUs4ZTRJZURZRDFtaEtxb2FiaENkdFJYODU1cTRsdnlheDNfV1pQank3ZkNUUFZWOEZfckZZWFg1Y0JkNnhQMFJYYWtYb3JBdGkycVVqU1F1TVM2MUdXT1RZUGdDb2RfbnJLWnR1Z1hOcVNsWGM0a1Q5eVlRYWVUOHFwZURfbnk4eUdxLUg1LTZMZGhmbENCYjNaaHJBQ01wWTM1ZU5HdUpKbzJ5aFNkc3RGRHhIdGY3TmxCU1N0RDBybFdad2ZqMlJkb21XZVdhMGlWLXd2YUI3MFVHbXRkRWszYldOWnhLRQ?oc=5",
+      "description": "Institutional investments in Indian real estate likely to decline 29% to $7.5 billion in 2026: Report &nbsp;&nbsp; ET Realty",
+      "source": "ET Realty",
+      "publishedAt": "2026-12-23T08:38:02.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
     },
     {
       "id": "3969363c",
@@ -1085,6 +1153,20 @@
         "Keystone Realtors"
       ],
       "stream": "land"
+    },
+    {
+      "id": "36d483ca",
+      "title": "Japan's Marubeni to launch real estate fund in India - Nikkei Asia",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV3Rpb1RIQWprdGNlYzBYQlBydEFJR2tFLUFfaHJfd3NSejhKajdDOXF2T1dqeXNpd0N2bU1rSENJUVVOQmpXcFFHR296Y3NRb1B4Z0VqYm5sdXhPdTFlY1dSaGVqMEdrRzk0TUV5ZC0yRzRpUTVrMFdCblFpVTBtdjRnSjFlcVNXRFlGdXlXUXNPMmw1Snc3OXhITlRod1lQRVVrQQ?oc=5",
+      "description": "Japan's Marubeni to launch real estate fund in India &nbsp;&nbsp; Nikkei Asia",
+      "source": "Nikkei Asia",
+      "publishedAt": "2026-12-21T04:36:00.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
     },
     {
       "id": "27ef779d",
@@ -4564,150 +4646,6 @@
       "city": "India",
       "category": "Market & policy",
       "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "7868ab9b",
-      "title": "Punawale Pune: Locality Guide, Property Prices & Connectivity 2026 - Pune Mirror",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRjBkUjlXZ09jZHNWTFY2YkRGbEx4SlowWDJhUUpkWU44NXFDYkFiNDgzWXFiUi1ldGRSMU8wMWJ3X3ZrN21XbFJ2NTlyYU9LVThlZzhzQU1yZWM4NjBQaWJqNjNSQm1yZ0ticnk3MUNTZHFIOTBBN0dqV0preXl6SUN6V003SXZ0TzlNU3RuUWp1OGwzeXlLZGtJTXpqX09ZemFUZWtxV2pDMjJCOXJCcQ?oc=5",
-      "description": "Punawale Pune: Locality Guide, Property Prices & Connectivity 2026 &nbsp;&nbsp; Pune Mirror",
-      "source": "Pune Mirror",
-      "publishedAt": "2026-11-26T06:54:03.000Z",
-      "city": "Pune",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "4af2a3eb",
-      "title": "GCCs to Drive Half of India’s Office Space Demand in 2027-28 - Realty Plus Magazine",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRW5YRkxRV0ppZ1Z4NVp3eURKRUVWRF9wa21XV3lIV2RybFlYZkhMQmtFOTRyaWpEVDVDMVZMZVFpWGQySmtMTEFHMHc3bWRKSTNXZm5SNTF2Y1NSeWdwcFhlN3lOYnRLTTd3eU5QaXdRN0NobXFpRWt0ZTlwQTZxYWVUOEJlal9lOXNTYU9vVGtnZTJkTXBIVkhvdEtsbFFrbjFUV1FQRWk5Y214Q3Jubg?oc=5",
-      "description": "GCCs to Drive Half of India’s Office Space Demand in 2027-28 &nbsp;&nbsp; Realty Plus Magazine",
-      "source": "Realty Plus Magazine",
-      "publishedAt": "2026-11-26T03:18:47.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "c68ca0c2",
-      "title": "Aparna Constructions targets 100 million sq ft residential portfolio by 2030 - AP7AM",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV2E3WmxobUUtNkNxZ0hLS2tCRFp1Z2JsMERFMG9GSVJiSlEzX1kyZE1JS3NZQ2JITlJlUFY3VEo5N3Awd29jQ2E2cEl1RkJ1eHhGc19URHpvdndmVlJFTTFOajcwajBsTE1kQ2V5MndRMXRBbjFLWUVyRU4tX1g5U0h5T1JSdDg4U3NIanF4eFEzQzBiVmtZZTNyUjVYYVF3aUlzTUgyS3RMcEZt0gGyAUFVX3lxTE1VVWp6WVM3YmpYRmlTcTZNbG1yaDloMC0xcmM1NklYRllJQjNJaGtmaWJ5bVRNd0ZLU2JfVFhaMXFHbHk5NXpwazB0STYtcG5GUHgzZXJ0S1VmUjE4OVpIQVV3VEtWWkhEbkNCZzVsTmRONnNsaFl4UDkwemhTSmpYRlhuMzBfUDZqM0phSVA3SlRjNWdKaDRvZnhWcmJGT0JVb21IdExRZjVtUVFteERicWc?oc=5",
-      "description": "Aparna Constructions targets 100 million sq ft residential portfolio by 2030 &nbsp;&nbsp; AP7AM",
-      "source": "AP7AM",
-      "publishedAt": "2026-11-26T01:13:02.000Z",
-      "city": "Hyderabad",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [
-        "Aparna Constructions"
-      ],
-      "stream": "projects"
-    },
-    {
-      "id": "d8febf57",
-      "title": "Aparna Constructions targets 100 million sq ft residential portfolio by 2030 - AP7AM",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV2E3WmxobUUtNkNxZ0hLS2tCRFp1Z2JsMERFMG9GSVJiSlEzX1kyZE1JS3NZQ2JITlJlUFY3VEo5N3Awd29jQ2E2cEl1RkJ1eHhGc19URHpvdndmVlJFTTFOajcwajBsTE1kQ2V5MndRMXRBbjFLWUVyRU4tX1g5U0h5T1JSdDg4U3NIanF4eFEzQzBiVmtZZTNyUjVYYVF3aUlzTUgyS3RMcEZt?oc=5",
-      "description": "Aparna Constructions targets 100 million sq ft residential portfolio by 2030 &nbsp;&nbsp; AP7AM",
-      "source": "AP7AM",
-      "publishedAt": "2026-11-26T01:13:02.000Z",
-      "city": "Hyderabad",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [
-        "Aparna Constructions"
-      ],
-      "stream": "projects"
-    },
-    {
-      "id": "b65327f",
-      "title": "Land acquisition completed for 29.9-km Nashik Phata-Khed elevated corridor in Pune - PropNewsTime",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNakgtVTJNMTMyV2o1M0xWbXlRVG1HZF9GNXZoWmpjVHJ1VkdYMUhpMjhibDZNQVZQc0FIUmE1dlVJZWxmVDNGX3hLa0hIV2xaMzY4Z015TTlsR1U2cFpzREdlVlBsNG9XTVVuQ3gzY240WFR4WWo1NURkT0RmdTduQmtVYzdTck1UenhTbmVJNUZrSnpUcTVodU5Sak9NN2t4LWVycXFRTjN1aS0zaDJQQmVsbVgybXJIejV6cDhHVnJ5eGtmZ1Ruc3BXOVd6ZVE?oc=5",
-      "description": "Land acquisition completed for 29.9-km Nashik Phata-Khed elevated corridor in Pune &nbsp;&nbsp; PropNewsTime",
-      "source": "PropNewsTime",
-      "publishedAt": "2026-11-25T23:47:37.000Z",
-      "city": "Pune",
-      "category": "Land & acquisitions",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "land"
-    },
-    {
-      "id": "91d49018",
-      "title": "National Infrastructure Fund explores NSE D-REIT vehicle for local capital - Mjengo Hub",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSFlpUXFGNDJ3ZVY2SVhoUVgwTDU3OU5qTWhBdVhuUWlaRHRDZlZDYXQ0aDJFdzJRVFhJWU9fT2dla0M2NFhCTkZEMEU2UTk0MndQbGxzMFJubXZMT3RhZnhaVWJ2X3RxTUdxZDNabnhYNGRnM3JHZm9hN2Z0Uk53ZHFrY3lubFlzOUQ3TVRkSHh2bG5leENLRHlMNGt0c0ljcERaLUZMZnFSZEpoS3M2a0Nn?oc=5",
-      "description": "National Infrastructure Fund explores NSE D-REIT vehicle for local capital &nbsp;&nbsp; Mjengo Hub",
-      "source": "Mjengo Hub",
-      "publishedAt": "2026-11-25T18:29:50.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "d84f120b",
-      "title": "Mori Trust Joins $22M Mumbai Housing Deal in India Debut and More APAC Real Estate Headlines - Mingtiandi",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU2xTTWRYbkM2dFo3aUFoNVpxZkVMS3BGbFI4N0NXbmhleUhYc2g1SmlfdGZHdW9yYkNfejJlS3VmUU9vWEN1bHdKclFrandCTHJSc0lPOXUyVl9QOGlCY3p0S0w5aWNPbzVDYUotaFR6YWFIc2JveGtrU2Z4M3dsUF9iUGdCcnFHVmozaDl2d1NZcmJKY1E3ODQxSFJZdFZKcWROTTBGZmVJMm5LSDBDZXN2WmJHSk5iOU9GVXRoU0x2eDg4YjNmdTR4YTF3eVhLUV9TcDJn?oc=5",
-      "description": "Mori Trust Joins $22M Mumbai Housing Deal in India Debut and More APAC Real Estate Headlines &nbsp;&nbsp; Mingtiandi",
-      "source": "Mingtiandi",
-      "publishedAt": "2026-11-25T12:53:41.000Z",
-      "city": "Mumbai",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "b79c0d2c",
-      "title": "Indian Singer and Music Producer Pritam Chakraborty Along With His Mother Anuradha Chakraborty Sell an Apartment in Mumbai for Rs. 2.30 Crore: Square Yards - The Realty Today",
-      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNUjJzSG96U1d3d3h6RXd6ZkVXWGJ5a2FtclU5X0hScWw3cFplQ05JeXRrM29Idk5uM00wbDBYN1EzNU9FWkFKVEFlREpmdXYtbGEwWnA1YS12TFhZeDZkUjVQSUJvUF83WjV5UUQ3TVpjbnNzaTVLc2lndThXMlgyR1hUd2p4dWh6Zm9GYU1iT3JKY2draW0zVW91LXMtY0VrVzFOblR3QXE0bnJrNkVZWk1CbDdHOXZpOG9XZ1hNODRzYXhVa0NWd3FoUlg2M0hmb3B2R2V2RE96TGtEcHV0TWZKem82WldFSnFSTjRuSERMdHZTQUhTRk5WUUExWnlSQ0dEaTNJblJTQUdCTzZFNFJIQVk5bmYwcjhRS1FycEpyZw?oc=5",
-      "description": "Indian Singer and Music Producer Pritam Chakraborty Along With His Mother Anuradha Chakraborty Sell an Apartment in Mumbai for Rs. 2.30 Crore: Square Yards &nbsp;&nbsp; The Realty Today",
-      "source": "The Realty Today",
-      "publishedAt": "2026-11-25T12:42:46.000Z",
-      "city": "Mumbai",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "4ad42888",
-      "title": "Global Capability Centres to Fuel Nearly Half of India's Office Space Demand by 2027-28: ICRA - Lokmat Times",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNV1l1NWJTRV9tME1rODh5SnNzOS0tS2J5OEtCNTVmc21QMElWdi1OZkE4ZmlUdEVac1JGUWU0aW1oUUZxZV9EMkVIQ2ktYVBGNU0xaUVsbG1nUGhOcUVXTXR1dFpQSHNmZGFleTNpXzVKNTdFeGxNLU5jSVFQMUM5N2tBekRyeGpramRscWgyX1FXQlBQcFd4cjZ0d1ZTRkNaOUtTWGFRLXR1TExEbU5KS2dHQWZ5aFN6TktGV2FkdF9Qc2JZTkRnLWdwNzFFX1htZGZ4dtIB2gFBVV95cUxNUlBVT2pZYjR6MHFqXzhSc0w0YzhJaTlPZEx4SGFTT2VMNHV6MlJKakJUSEcyUGJhSjVBQUlhVTZzXy14UkVudllDZndVOUh0c0NJTjVxN0lSbktwRU1IN2p1SkllTzB6a1B1MWp6ckFLUU05OTM1Vko3R1VNb2M4YjlHTWw2MkNBekI5M0t6Tk9rY0txQ2gzbEU4QzRJMTNCZ2dIZ2dDMWJoQ09WNGhiTnZtVkYxMWg4aWwzUmNXTEZHcXJjMVVWNHFTN3h1M0RMNmxvcXdOVmd2QQ?oc=5",
-      "description": "Global Capability Centres to Fuel Nearly Half of India's Office Space Demand by 2027-28: ICRA &nbsp;&nbsp; Lokmat Times",
-      "source": "Lokmat Times",
-      "publishedAt": "2026-11-25T10:32:41.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "b8e618f9",
-      "title": "GCCs to drive nearly half of India's office space demand in 2027-28 as occupancy nears 90%: ICRA - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMEl4dEstdm44Y0lqSkpnS3FOZ0ZlWk5CRjN3eGhmOHFMQXZ5T0FnN0pCQ1RCOGxnY055RHcyWHpvWmtfcHRXdG1PZm9QUXNRRzlsd0V2a0lYYlRCbm5kU1oxdmNGUFRkcUljYmtuYWtLU0dhcjdreVhEbTlHZHU5Vm1xbmd2UklNWWwyMzhjUzhpUzQ0b2xmSVZDUjZIN0l1SGt5MjB0TnpWaFJPbDFYTk9kbmo0NGp3ejlHVTk3cUlWRG1jN21ianZsc1kxT3h0SmJIT2hUS1piWExC?oc=5",
-      "description": "GCCs to drive nearly half of India's office space demand in 2027-28 as occupancy nears 90%: ICRA &nbsp;&nbsp; ANI News",
-      "source": "ANI News",
-      "publishedAt": "2026-11-25T10:14:00.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
       "priority": "normal",
       "entities": [],
       "stream": "reit"
