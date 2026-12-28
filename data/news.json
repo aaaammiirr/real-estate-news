@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-27T09:11:52.516Z",
+  "generatedAt": "2026-12-28T10:07:08.117Z",
   "timezone": "Asia/Kolkata",
   "provider": "Google News RSS public search feeds",
-  "itemCount": 281,
-  "todayCount": 4,
+  "itemCount": 278,
+  "todayCount": 6,
   "streamCount": 34,
-  "successfulStreams": 34,
+  "successfulStreams": 31,
   "note": "Public web news discovery, not a complete record of all online or offline information. Tone and priority are keyword triage labels, not verified conclusions. Review original sources.",
   "streams": [
     {
@@ -16,6 +16,67 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "failed",
+      "items": 0,
+      "error": "HTTP 429"
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
       "items": 1
     },
     {
@@ -45,68 +106,9 @@
     },
     {
       "label": "undefined · undefined",
-      "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
+      "status": "failed",
+      "items": 0,
+      "error": "HTTP 429"
     },
     {
       "label": "undefined · undefined",
@@ -136,7 +138,7 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 5
+      "items": 4
     },
     {
       "label": "undefined · undefined",
@@ -160,8 +162,9 @@
     },
     {
       "label": "undefined · undefined",
-      "status": "ok",
-      "items": 3
+      "status": "failed",
+      "items": 0,
+      "error": "HTTP 429"
     },
     {
       "label": "undefined · undefined",
@@ -176,10 +179,80 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 17
+      "items": 16
     }
   ],
   "todayItems": [
+    {
+      "id": "a3dc44a3",
+      "title": "Private equity investment in Indian real estate declines 20% to $2.82 billion in 2026: Report - ET Realty",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOR3hyQjF4NG00eFl0RXJMYlFkdE1oa09OeWxxMjZUZ1lEaEtaelExYlliZlpzTXRhdEZ3c3R4QWJpUnl3cHlaMlk2bU1hVWo2SkFPN1FNbU42MFVnc3ZVSG91bzF3Y3dtTGpUbEhCN2xaVFJlRks5dl9xUlc5TW81Q0M2MlNmbWl1TmRlZVg2S1p4YXFWd25JZHItMkh3TzdlSlV4cWJGcTd4MTlSMDJHaDZJTmpnMUR6SmFvX1J2UGZmTTltMERuamxBQmtuWWx4OTdWNTdkVGoyckVqZkpzd2o1SWVGT19hSWdnTkFkTdIB9AFBVV95cUxOWDFsUVc5WG1OVWFqeDRoeVNLR3I5dHhuSHBjcW9EZFU0Q1NBc1pmdHVpNEFyRjhXYk9uOEp1MnlNS1FmUHBpLUYycGhpbl9pTEZ6YVBXd010YkFkdTI1VllVV0ViTEYzbE5vZHBDUG42cm96OWQ1NXpBRXFVYUdTamczWFBjc2tJQk4xS25Xck53dzlmWk9nTXNUYzFScDVuVjFBWjdkdTUyTXZGQVVnaWVlakZ3SFNRYWpJVEU4aHdIbjliamZFQnFINkZ0UjhSekZ2b3lzUEFXb3d1UEpBU29MYndDNC1mMy1XRU1ORDFqaC0t?oc=5",
+      "description": "Private equity investment in Indian real estate declines 20% to $2.82 billion in 2026: Report &nbsp;&nbsp; ET Realty",
+      "source": "ET Realty",
+      "publishedAt": "2026-12-28T08:44:36.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "a36a6227",
+      "title": "Private Equity Investment In Indian Real Estate Falls To 12-Year Low In 2026 - Outlook Money",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUmtmc05RN2tROWlKSk1QNkx2QjNJdVpYYWdHMmo1QWpsXzRyUWpyd2FueEtONHg3NEMxWEF0amhQblhmTXEtX0pMWlBfSDVjZFJLVWpvYmFVV183Qk1Pelg0elJoempubHNpX1ZzNk94Q1lCV0QxSjUta1BrbE00NXdGRmkzT3JTMXpncFVkQVBFVG1IdVJNeVRBZ3dGSHJXSjhHbFZmdEV6Z0JxMEFRbFRiWWVZeUFyMFpoQlF6RdIBzAFBVV95cUxPNDREa3VJMHNac2ROeGtFME5oaDdGVVRNS25RV2FCUkFhQmV1YlpLdWc1QWpWUkxnMW1uOHVsdTRQN3FsdHVlWnJ6UjZWZzlVX2g0OUZCRGcyUGlOUk1NYUFzWjFZc0Q1Qm1ES1ZsOERja0NjczJsVHpSVWRvaWNoY19BaDhBb0U2WjZwVGtLV1NqTlBMdWpXU3N5MEdRaUtFLXk3ZUlmRUlFY0JLdnV3S2p1bkhCWktUdUZWZ2JwWllrVURHQjJKM1Vaazg?oc=5",
+      "description": "Private Equity Investment In Indian Real Estate Falls To 12-Year Low In 2026 &nbsp;&nbsp; Outlook Money",
+      "source": "Outlook Money",
+      "publishedAt": "2026-12-28T08:39:51.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "13f41af4",
+      "title": "India's Real Estate PE Inflows Hit 12-Year Low At $2.8 Bn In 2026, Domestic Share 77% - BW Businessworld",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUVU4cEdaOUpDekR1ellwU19GalJBZWFocHJhT1NsaGtYQ2NtNWNTRlItUDBMZFdvVnh5aXkyM0NZTVprOHhfRG9mWXhPZWo0eU1POGExVmJxamRzRjlZYU0tS2FtQzlVZ0hsMUNIMUNKVDFQb2FZMTJyRHE3NVM2SzEwNDEzUnpvUWxCN2k5MkRIZEZtekxrMFp1LUpGSmNyVFJ5ZHREaXVSSG9lUnRpS1h6M3p6NjZsdzlDdHF5ZzBlLS1K?oc=5",
+      "description": "India's Real Estate PE Inflows Hit 12-Year Low At $2.8 Bn In 2026, Domestic Share 77% &nbsp;&nbsp; BW Businessworld",
+      "source": "BW Businessworld",
+      "publishedAt": "2026-12-28T07:47:23.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "eede45f4",
+      "title": "Princeton Digital Group leases Navi Mumbai data centre site at ₹7.6 crore a month - The Realty Today",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTlpRQVk1dDZFc1IxOXVuNUxHendYM3dQVUtYN0thd3Z0ekpNV2tKOElQTDZBbFFVNXIyZHpLSFl3SnphTWczWEVBWDdWbThNb19hTnhPU0N3bWozOVNWaDFYamNwTWh4OHItN1lsQXNPbHJwblNmdlctNTRsSlJqdzA0aGFockZFT3M0Nlo1aWw5Vk9zU3V5MU5uSTJvOVFKMjhTTDdxc2lJVTNqd2EwNjBaRU5ZVWlmeUdPcVNEVQ?oc=5",
+      "description": "Princeton Digital Group leases Navi Mumbai data centre site at ₹7.6 crore a month &nbsp;&nbsp; The Realty Today",
+      "source": "The Realty Today",
+      "publishedAt": "2026-12-28T05:27:42.000Z",
+      "city": "Mumbai",
+      "category": "Land & acquisitions",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "land"
+    },
+    {
+      "id": "f1333d00",
+      "title": "Top 10 Best Real Estate Developers In Mumbai In 2027 - Inventiva",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaFhZazc5Mi15N19tUHhFWVdDZTJZcExGNFV4bDk4ZU5BNW5CY245Y1B0Yklwbll6dW5lLXVDcjh0VmdCNXFIcU9nQUJ6a3ZZa05QNGpXdUw1SXdLYlJ6aEtVckd3RHphUWRfTWc0d3laQWYxRTh6TkZLQUZkUzRDQUY1cVBrNkJ3bnZpbWJ6c3F6dw?oc=5",
+      "description": "Top 10 Best Real Estate Developers In Mumbai In 2027 &nbsp;&nbsp; Inventiva",
+      "source": "Inventiva",
+      "publishedAt": "2026-12-28T05:00:10.000Z",
+      "city": "Mumbai",
+      "category": "Land & acquisitions",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "land"
+    },
     {
       "id": "4854a460",
       "title": "Affordability clouds housing demand for 2027 | Mint Hyderabad - newspaper - Magzter",
@@ -193,14 +266,44 @@
       "priority": "normal",
       "entities": [],
       "stream": "land"
+    }
+  ],
+  "items": [
+    {
+      "id": "a3dc44a3",
+      "title": "Private equity investment in Indian real estate declines 20% to $2.82 billion in 2026: Report - ET Realty",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOR3hyQjF4NG00eFl0RXJMYlFkdE1oa09OeWxxMjZUZ1lEaEtaelExYlliZlpzTXRhdEZ3c3R4QWJpUnl3cHlaMlk2bU1hVWo2SkFPN1FNbU42MFVnc3ZVSG91bzF3Y3dtTGpUbEhCN2xaVFJlRks5dl9xUlc5TW81Q0M2MlNmbWl1TmRlZVg2S1p4YXFWd25JZHItMkh3TzdlSlV4cWJGcTd4MTlSMDJHaDZJTmpnMUR6SmFvX1J2UGZmTTltMERuamxBQmtuWWx4OTdWNTdkVGoyckVqZkpzd2o1SWVGT19hSWdnTkFkTdIB9AFBVV95cUxOWDFsUVc5WG1OVWFqeDRoeVNLR3I5dHhuSHBjcW9EZFU0Q1NBc1pmdHVpNEFyRjhXYk9uOEp1MnlNS1FmUHBpLUYycGhpbl9pTEZ6YVBXd010YkFkdTI1VllVV0ViTEYzbE5vZHBDUG42cm96OWQ1NXpBRXFVYUdTamczWFBjc2tJQk4xS25Xck53dzlmWk9nTXNUYzFScDVuVjFBWjdkdTUyTXZGQVVnaWVlakZ3SFNRYWpJVEU4aHdIbjliamZFQnFINkZ0UjhSekZ2b3lzUEFXb3d1UEpBU29MYndDNC1mMy1XRU1ORDFqaC0t?oc=5",
+      "description": "Private equity investment in Indian real estate declines 20% to $2.82 billion in 2026: Report &nbsp;&nbsp; ET Realty",
+      "source": "ET Realty",
+      "publishedAt": "2026-12-28T08:44:36.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
     },
     {
-      "id": "287a3d93",
-      "title": "Indian real estate in 2026: From premium housing to institutional capital, a year of changing priorities - Indian Television Dot Com",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORng2clQ5OWRST19OeHNSREJVUU4zdWd0N1QwemdldU1Lcmx1b3hnOTZKeFNmN3VWZkFZRXJEcmc0YVlkWHpfcEVIM2VFVUJPam9VSmR0QWxTMU5FVEhYbml6Yk80aG10REtjYmJLWmw0LVNWWVFNZk9xQmlkdDNFTVBDY1FqOUx1cXFiSlVueGNWaEVrSk04NnM5enBuUkJWM3NEVUR1MnhNTHVjb1JZUWdPd2s0bkpvVS1UUnVrSmk1Q1BVX04wVmN3TFlSZGdEenJPOV9URkM?oc=5",
-      "description": "Indian real estate in 2026: From premium housing to institutional capital, a year of changing priorities &nbsp;&nbsp; Indian Television Dot Com",
-      "source": "Indian Television Dot Com",
-      "publishedAt": "2026-12-26T08:48:31.000Z",
+      "id": "a36a6227",
+      "title": "Private Equity Investment In Indian Real Estate Falls To 12-Year Low In 2026 - Outlook Money",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUmtmc05RN2tROWlKSk1QNkx2QjNJdVpYYWdHMmo1QWpsXzRyUWpyd2FueEtONHg3NEMxWEF0amhQblhmTXEtX0pMWlBfSDVjZFJLVWpvYmFVV183Qk1Pelg0elJoempubHNpX1ZzNk94Q1lCV0QxSjUta1BrbE00NXdGRmkzT3JTMXpncFVkQVBFVG1IdVJNeVRBZ3dGSHJXSjhHbFZmdEV6Z0JxMEFRbFRiWWVZeUFyMFpoQlF6RdIBzAFBVV95cUxPNDREa3VJMHNac2ROeGtFME5oaDdGVVRNS25RV2FCUkFhQmV1YlpLdWc1QWpWUkxnMW1uOHVsdTRQN3FsdHVlWnJ6UjZWZzlVX2g0OUZCRGcyUGlOUk1NYUFzWjFZc0Q1Qm1ES1ZsOERja0NjczJsVHpSVWRvaWNoY19BaDhBb0U2WjZwVGtLV1NqTlBMdWpXU3N5MEdRaUtFLXk3ZUlmRUlFY0JLdnV3S2p1bkhCWktUdUZWZ2JwWllrVURHQjJKM1Vaazg?oc=5",
+      "description": "Private Equity Investment In Indian Real Estate Falls To 12-Year Low In 2026 &nbsp;&nbsp; Outlook Money",
+      "source": "Outlook Money",
+      "publishedAt": "2026-12-28T08:39:51.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "13f41af4",
+      "title": "India's Real Estate PE Inflows Hit 12-Year Low At $2.8 Bn In 2026, Domestic Share 77% - BW Businessworld",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUVU4cEdaOUpDekR1ellwU19GalJBZWFocHJhT1NsaGtYQ2NtNWNTRlItUDBMZFdvVnh5aXkyM0NZTVprOHhfRG9mWXhPZWo0eU1POGExVmJxamRzRjlZYU0tS2FtQzlVZ0hsMUNIMUNKVDFQb2FZMTJyRHE3NVM2SzEwNDEzUnpvUWxCN2k5MkRIZEZtekxrMFp1LUpGSmNyVFJ5ZHREaXVSSG9lUnRpS1h6M3p6NjZsdzlDdHF5ZzBlLS1K?oc=5",
+      "description": "India's Real Estate PE Inflows Hit 12-Year Low At $2.8 Bn In 2026, Domestic Share 77% &nbsp;&nbsp; BW Businessworld",
+      "source": "BW Businessworld",
+      "publishedAt": "2026-12-28T07:47:23.000Z",
       "city": "India",
       "category": "Market & policy",
       "tone": "neutral",
@@ -209,37 +312,33 @@
       "stream": "reit"
     },
     {
-      "id": "b622d7fc",
-      "title": "WeWork India inks ₹464 crore deal with Amgen Technology for 3.13 lakh sq ft in Hyderabad - ET Realty",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNGZkVG5haU0xTUIxMThJSVVpckthbWZRZjdNRUUwMkFsWWhGb1RmR0ZRaTBCWWdiM054S2pSSy1vTVV5LUt6ZG1Ia1FSNlJ4Y19jMWJyQ3gxUjBlbmpMSjFNVFktRWxrc3BBay03Q3l1N2RVdmQ3OTl4UG9yRzBKeWRFSUNVTWdjRzEyakExWEhaTzhRX2RPeEpfU3owUVJSQ3NIUHhQeXZtVDJDUzF6cENaajVMdnZBbzJGcEU2S0JpRWVqQTJoazItejJiaDFUdXVFRTJ5ZU5ZOGdyXzVvMl9ReF9aYnFXZGgyY3Zn0gHzAUFVX3lxTE0xZGhubWNWU2Q3THdHX2F1WmNaei1aWXpIbmpyN05xeGpyMk8teWhnQ2stZmI2eW5BNEFvSUZ4UFlIYzZpa1F6V3JFWE5DUC14MURNdm5vZ09WNG45MTZiTkxsbnJYSkNFZ0VuTXBZbzYzZkxNaW94cUlsNlRSM08ybE1vSVJXZ21kclNWNzBXTWtJOG53UF9oXzRFblVIN0U1RFRwc3ZJSVNONWJDQWFRLW11eUpHazV2azBsU0k2MUNrTnZ2SWdVbXZyWWVKSDlHbkpEVEMwd0RjUEJxVVA1bkt4ZXFnYk02V3JjaWluX0dQTQ?oc=5",
-      "description": "WeWork India inks ₹464 crore deal with Amgen Technology for 3.13 lakh sq ft in Hyderabad &nbsp;&nbsp; ET Realty",
-      "source": "ET Realty",
-      "publishedAt": "2026-12-26T03:38:20.000Z",
-      "city": "Hyderabad",
-      "category": "Approvals & regulation",
+      "id": "eede45f4",
+      "title": "Princeton Digital Group leases Navi Mumbai data centre site at ₹7.6 crore a month - The Realty Today",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTlpRQVk1dDZFc1IxOXVuNUxHendYM3dQVUtYN0thd3Z0ekpNV2tKOElQTDZBbFFVNXIyZHpLSFl3SnphTWczWEVBWDdWbThNb19hTnhPU0N3bWozOVNWaDFYamNwTWh4OHItN1lsQXNPbHJwblNmdlctNTRsSlJqdzA0aGFockZFT3M0Nlo1aWw5Vk9zU3V5MU5uSTJvOVFKMjhTTDdxc2lJVTNqd2EwNjBaRU5ZVWlmeUdPcVNEVQ?oc=5",
+      "description": "Princeton Digital Group leases Navi Mumbai data centre site at ₹7.6 crore a month &nbsp;&nbsp; The Realty Today",
+      "source": "The Realty Today",
+      "publishedAt": "2026-12-28T05:27:42.000Z",
+      "city": "Mumbai",
+      "category": "Land & acquisitions",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "land"
+    },
+    {
+      "id": "f1333d00",
+      "title": "Top 10 Best Real Estate Developers In Mumbai In 2027 - Inventiva",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaFhZazc5Mi15N19tUHhFWVdDZTJZcExGNFV4bDk4ZU5BNW5CY245Y1B0Yklwbll6dW5lLXVDcjh0VmdCNXFIcU9nQUJ6a3ZZa05QNGpXdUw1SXdLYlJ6aEtVckd3RHphUWRfTWc0d3laQWYxRTh6TkZLQUZkUzRDQUY1cVBrNkJ3bnZpbWJ6c3F6dw?oc=5",
+      "description": "Top 10 Best Real Estate Developers In Mumbai In 2027 &nbsp;&nbsp; Inventiva",
+      "source": "Inventiva",
+      "publishedAt": "2026-12-28T05:00:10.000Z",
+      "city": "Mumbai",
+      "category": "Land & acquisitions",
       "tone": "neutral",
       "priority": "normal",
       "entities": [],
-      "stream": "policy"
+      "stream": "land"
     },
-    {
-      "id": "b3098227",
-      "title": "Puravankara launches new residential project in Bengaluru - Biginfo",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWxHSkZoa3hYS1o0eTg3eUV4RjZVNFp3b1Q1ek15bllPRFdiVXgyUllUTnFoMWxTMmFOaGxQU0VEOGlOVjI3UlNwUHdMM3VzRWF1SUN5aENuQkVVZ0d6RVI5Q0xuQlJrb2hLcVdZdVRoVnJPZ201UlFBOHBqY0c1TWhVLWVCazFodWFhbGJYNTE0V00zZi1yMDdpYUVtaGti?oc=5",
-      "description": "Puravankara launches new residential project in Bengaluru &nbsp;&nbsp; Biginfo",
-      "source": "Biginfo",
-      "publishedAt": "2026-12-25T23:01:09.000Z",
-      "city": "Bengaluru",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [
-        "Puravankara Limited"
-      ],
-      "stream": "projects"
-    }
-  ],
-  "items": [
     {
       "id": "4854a460",
       "title": "Affordability clouds housing demand for 2027 | Mint Hyderabad - newspaper - Magzter",
@@ -4265,118 +4364,6 @@
       "priority": "normal",
       "entities": [],
       "stream": "reit"
-    },
-    {
-      "id": "c635f01a",
-      "title": "ASBL Legacy records INR 800 crore in launch-day sales at Hyderabad project - PropNewsTime",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRW9nUDVkd09WbEpkLXR1STRLdnpVd19uRU5HbFlaWUFPSHJCUGl6ZkNYSmhrZWVFQjkwNjIzSS1STk5aQ2lVLU9Pc09uQks5TkVKVzEzX0p5eElVaG5HU2Nka2V3V2gxY1BlYWZVelAxNUp6eGtlZDlZSHhYZEwtOFI3ZE03VlZuMWpYb0NmLVJsOXZ3Z043RF92NzBHWG9EWEFqUDQ5MGVobkFBSGdUWWdxc1hibWZOU09TQWtYWXBQU0Et?oc=5",
-      "description": "ASBL Legacy records INR 800 crore in launch-day sales at Hyderabad project &nbsp;&nbsp; PropNewsTime",
-      "source": "PropNewsTime",
-      "publishedAt": "2026-11-28T03:47:36.000Z",
-      "city": "Hyderabad",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "e33e73aa",
-      "title": "The Changing Face of Real Estate Financing: Why Private Credit Is Becoming Critical to India’s Growth Story - PropNewsTime",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYVVQMWJBN1JGVVFDV3lZcGxza0tJU19mSlF0R1JCR0hKc1RuTXBlMlpobzB0TWdnM3ZVRmNtTjlTbHdSdWhnb3VXVHRCRVNnOXl5aG1aS2I1WW5sNGRqRkpCMzBOdFltSDZYMGcyaWoxNS1zaFlUeFFxM1BrWE4yNkRhaExKN2ZtWTFTSV9ycGxBR1hrSG9hYkk5TDFIREc3WGVvS1M0cmNnRXJYOTFjZjJ6bEJjMU12blZmVzF3M085RUJQSEpJRUlZSVVRVGNLcFdiSE1MZjVVUmRVZVB1T28zY255dGwwcVRjdGhpQQ?oc=5",
-      "description": "The Changing Face of Real Estate Financing: Why Private Credit Is Becoming Critical to India’s Growth Story &nbsp;&nbsp; PropNewsTime",
-      "source": "PropNewsTime",
-      "publishedAt": "2026-11-27T22:23:53.000Z",
-      "city": "India",
-      "category": "Capital & lending",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "funds"
-    },
-    {
-      "id": "989afa77",
-      "title": "REIT Stocks in India 2026 - HDFC Sky",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwbHNhMXp1ODN5Yjg1eS1sNUhQTzdzV1pFMVdOT214T2RSRHkzS2xPN3kzVmJLOTRmdXB0WDVLc1JWSkdCVjdHR0JLaVppTTBKS2ZQR2VqbFMwZw?oc=5",
-      "description": "REIT Stocks in India 2026 &nbsp;&nbsp; HDFC Sky",
-      "source": "HDFC Sky",
-      "publishedAt": "2026-11-27T17:46:19.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "9618292a",
-      "title": "Rs 500 Crore AIF to Fund Indian Housing Projects - Urban Acres",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeWo2NXZsby03RDg4eFhmVDktTEl0WGlzZ2JCdENKeEhuYkctRUZNa0g2UjRScTl0WWRIbFlHU2VvMEcyV1R5RFZDUkJzZDFRYmVzR19DMVFzUU1penIxcGJHN3BYbDdBTHVOTFJ1SXh4dkNseE5Rc2VFQ28xVHZnVkhEV004V2NOSWl1MVgyaDZPZkJUWU9wZE1GYTYycmxnVjhnZlhoemtuUQ?oc=5",
-      "description": "Rs 500 Crore AIF to Fund Indian Housing Projects &nbsp;&nbsp; Urban Acres",
-      "source": "Urban Acres",
-      "publishedAt": "2026-11-27T11:05:12.000Z",
-      "city": "India",
-      "category": "Capital & lending",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "funds"
-    },
-    {
-      "id": "3c35136e",
-      "title": "Ashiana Housing Chennai Senior Living Land Acquisition - Kalkine India",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTmxRU1FEcTlXNV9ubUZRQXo4N1FncndGYWIzNTN4TGplcjcwd0dmV0p1MEkwYnNWbTVfTHNQUlVSZmhqbXhsT2ZQZ3lJUWZPaWFHVmpBcnh0WVJlWDZMLW9BTGhGUmpaUjNnNW5aOWw5ZmkwVnN4cnJwcy0zaGdVYUkwZWFFU1FfMFdvNjRHY1g0QWo3VkQwM2hIZlh1ZUFvbEUwWHU4NUJpRE9BNGF5Z05JZEE5RFR4bGwxRkUzOA?oc=5",
-      "description": "Ashiana Housing Chennai Senior Living Land Acquisition &nbsp;&nbsp; Kalkine India",
-      "source": "Kalkine India",
-      "publishedAt": "2026-11-27T11:01:00.000Z",
-      "city": "Chennai",
-      "category": "Land & acquisitions",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "land"
-    },
-    {
-      "id": "7a7ba603",
-      "title": "Ashiana Housing: Chennai senior living land purchase - Kalkine India",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRUxTdl9fZkNIUGdKb0ZtSmxlSmhOaXpFdE13blc0VnkxWGYzWm9nanRmZ2F2NkJ3SS01TmZvTEUwRXZTN3hseGVjSHZzR0FnOGJXRGxfQjI3bE5vdXR6c3FQV0xnWVNGSWFWamQ2cldFX2hRZFlCTFRNZ1U1QzN5MnBreWo2Z0Zvc2VHMXR1ek9PV1pCUmZtWF9MaWVleU9USC14LWJkMW0wZmgzemRvNzJBRWdIdnRfRG1FdXFJOVFidw?oc=5",
-      "description": "Ashiana Housing: Chennai senior living land purchase &nbsp;&nbsp; Kalkine India",
-      "source": "Kalkine India",
-      "publishedAt": "2026-11-27T11:01:00.000Z",
-      "city": "Chennai",
-      "category": "Land & acquisitions",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "land"
-    },
-    {
-      "id": "7ccae5df",
-      "title": "SEBI plans to cut REIT, InvIT listing timeline to three days: Chairman - ET Realty",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeUoyNUZydG8yWVJuOFN2Zk9XWDRvc3NOZnYyZDdwQVBDQkhTeS1PQm95ZHBxck5kUHgwNE5UbVFTaFphcnM0R3dLVW1iVkJxRDhjejhNcHJKQ2xvU05tbUlxODFHSE1RSXFQcHlhdXFEUEh2TzN1UldqaXp5RzF3VE1IVW1uUG9Vd29HM3YwWDBhdGhIcG11M244T2J6NkVRM2ZpUXV4WC1zM0pWM1FsQ3NiZ2R2eTdCWTFsLWJtRnBzV2pvSUxSTFZFS3J5WHRJSkJncTJzVdIB1wFBVV95cUxPeUoyNUZydG8yWVJuOFN2Zk9XWDRvc3NOZnYyZDdwQVBDQkhTeS1PQm95ZHBxck5kUHgwNE5UbVFTaFphcnM0R3dLVW1iVkJxRDhjejhNcHJKQ2xvU05tbUlxODFHSE1RSXFQcHlhdXFEUEh2TzN1UldqaXp5RzF3VE1IVW1uUG9Vd29HM3YwWDBhdGhIcG11M244T2J6NkVRM2ZpUXV4WC1zM0pWM1FsQ3NiZ2R2eTdCWTFsLWJtRnBzV2pvSUxSTFZFS3J5WHRJSkJncTJzVQ?oc=5",
-      "description": "SEBI plans to cut REIT, InvIT listing timeline to three days: Chairman &nbsp;&nbsp; ET Realty",
-      "source": "ET Realty",
-      "publishedAt": "2026-11-27T10:49:15.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "bb59d9e9",
-      "title": "ASBL’s Central Hyderabad residential project records INR 800 crore in launch-day sales - PropNewsTime",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNU2t6WUxSRXd4WXVfUVJwQTkyRXN5dGozX1NuUklTSXliT3VvakVEUVNZaWVzcW9JLXpDQ1VCZzROWUFZREN1VVFja1ZEN0NmT2lvS01lSm0wQ1pDc3h1c1VHM1dGWkd0S05HdlZUeWRpR1c4T1dFWlZxSV9PQjFBRU1ZdU04dl93MjBWNnBWZXk1d0dlR2pmOE84eEczZGJVQ2oyU2Fra0hudDFwb09HNS1fNEJOWTdDdy1SUlRsV3hTaTlpVWk0SVBfbldxazdUVVhwTA?oc=5",
-      "description": "ASBL’s Central Hyderabad residential project records INR 800 crore in launch-day sales &nbsp;&nbsp; PropNewsTime",
-      "source": "PropNewsTime",
-      "publishedAt": "2026-11-27T09:47:04.000Z",
-      "city": "Hyderabad",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
     }
   ]
 }
