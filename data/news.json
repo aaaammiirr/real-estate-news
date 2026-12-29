@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-28T10:07:08.117Z",
+  "generatedAt": "2026-12-29T09:51:38.441Z",
   "timezone": "Asia/Kolkata",
   "provider": "Google News RSS public search feeds",
   "itemCount": 278,
-  "todayCount": 6,
+  "todayCount": 8,
   "streamCount": 34,
-  "successfulStreams": 31,
+  "successfulStreams": 34,
   "note": "Public web news discovery, not a complete record of all online or offline information. Tone and priority are keyword triage labels, not verified conclusions. Review original sources.",
   "streams": [
     {
@@ -20,14 +20,33 @@
     },
     {
       "label": "undefined · undefined",
-      "status": "failed",
-      "items": 0,
-      "error": "HTTP 429"
+      "status": "ok",
+      "items": 0
     },
     {
       "label": "undefined · undefined",
       "status": "ok",
       "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 2
     },
     {
       "label": "undefined · undefined",
@@ -67,48 +86,27 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
       "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "failed",
-      "items": 0,
-      "error": "HTTP 429"
     },
     {
       "label": "undefined · undefined",
@@ -138,7 +136,7 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 4
+      "items": 3
     },
     {
       "label": "undefined · undefined",
@@ -162,9 +160,8 @@
     },
     {
       "label": "undefined · undefined",
-      "status": "failed",
-      "items": 0,
-      "error": "HTTP 429"
+      "status": "ok",
+      "items": 3
     },
     {
       "label": "undefined · undefined",
@@ -179,10 +176,66 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 16
+      "items": 14
     }
   ],
   "todayItems": [
+    {
+      "id": "b7d2a73",
+      "title": "India's Bad Loan Ratio Falls to 1.5%, Lowest in Decades; Rising Real Estate Lending Emerges as New Challenge - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LYTZGN21ZTE1hRW5yX1NpeDlNcHBveG5iR0xES2FJaG00V0JBVmUzS3lvYkozeGhPcEdWQ3dibmZTVENIRWtnM3ROUVhpM0JBOWIwX01vQ0gwSloyUXdSWXhpRURCRUFZTkNTTnVIcXVfekJHZ0E?oc=5",
+      "description": "India's Bad Loan Ratio Falls to 1.5%, Lowest in Decades; Rising Real Estate Lending Emerges as New Challenge &nbsp;&nbsp; BigGo Finance",
+      "source": "BigGo Finance",
+      "publishedAt": "2026-12-29T04:05:00.000Z",
+      "city": "India",
+      "category": "Capital & lending",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "funds"
+    },
+    {
+      "id": "13f41af4",
+      "title": "India's Real Estate PE Inflows Hit 12-Year Low At $2.8 Bn In 2026, Domestic Share 77% - BW Businessworld",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUVU4cEdaOUpDekR1ellwU19GalJBZWFocHJhT1NsaGtYQ2NtNWNTRlItUDBMZFdvVnh5aXkyM0NZTVprOHhfRG9mWXhPZWo0eU1POGExVmJxamRzRjlZYU0tS2FtQzlVZ0hsMUNIMUNKVDFQb2FZMTJyRHE3NVM2SzEwNDEzUnpvUWxCN2k5MkRIZEZtekxrMFp1LUpGSmNyVFJ5ZHREaXVSSG9lUnRpS1h6M3p6NjZsdzlDdHF5ZzBlLS1K?oc=5",
+      "description": "India's Real Estate PE Inflows Hit 12-Year Low At $2.8 Bn In 2026, Domestic Share 77% &nbsp;&nbsp; BW Businessworld",
+      "source": "BW Businessworld",
+      "publishedAt": "2026-12-28T19:46:05.000Z",
+      "city": "India",
+      "category": "Capital & lending",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "funds"
+    },
+    {
+      "id": "f8ddc9d6",
+      "title": "Hyderabad real estate market needs price correction, consolidation: G. Ram Reddy - ET Realty",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQX0VwbEFxYThhWTFJdThwMXJ4RDJEMkxzWXREMlFhcjFuZTRtWUtET01oSnRuVVhQMlJiVWxUMkF4NW9JTFlzY1A4TFljeVdNZEtmdHg1R0lyYzB1RlBkMmx4dDRfR3hMb0xJTnNGM1R1TmF6dDY3ME1yTjV6Y3Rac3VmTUt0YzFZNGNQUVlKNW9vQ1pwMVBMT1N0cXNPZ0VnOWk3Yi1fQ1BDQzVfYzQtOG1BWmZrajUxUWNNbzMwV0g0dERtZVVkcldvNmt0MTFzLWtQa9IB2gFBVV95cUxNQUlfa1N3bVBMUVR0VzdhVjZkUDJJUDI2Q0dHRUtjaFc3V3c2MVp3MkowMC1KX2FYQnVISlpFMTZWNmhYNHBRTnVDTjJPenNkNmhPR1BMUVhENVJHMThNOTdVRUowR2dseWg2LU9lN191X1d5c3NwX0REWmhOZUFYS29sMmRSNUhtSXN6cFJUdk1vWkNadHhMR0dTRk5xNFJET1YzQXlaSVhNNDc3S2w0SlZFTGtuSE5CR1NrLVlSNE94WElxdk5GcnFTUEJZb3Z2UmdHVHFTS3JJZw?oc=5",
+      "description": "Hyderabad real estate market needs price correction, consolidation: G. Ram Reddy &nbsp;&nbsp; ET Realty",
+      "source": "ET Realty",
+      "publishedAt": "2026-12-28T11:12:59.000Z",
+      "city": "Hyderabad",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "projects"
+    },
+    {
+      "id": "eede45f4",
+      "title": "Princeton Digital Group leases Navi Mumbai data centre site at ₹7.6 crore a month - The Realty Today",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTlpRQVk1dDZFc1IxOXVuNUxHendYM3dQVUtYN0thd3Z0ekpNV2tKOElQTDZBbFFVNXIyZHpLSFl3SnphTWczWEVBWDdWbThNb19hTnhPU0N3bWozOVNWaDFYamNwTWh4OHItN1lsQXNPbHJwblNmdlctNTRsSlJqdzA0aGFockZFT3M0Nlo1aWw5Vk9zU3V5MU5uSTJvOVFKMjhTTDdxc2lJVTNqd2EwNjBaRU5ZVWlmeUdPcVNEVQ?oc=5",
+      "description": "Princeton Digital Group leases Navi Mumbai data centre site at ₹7.6 crore a month &nbsp;&nbsp; The Realty Today",
+      "source": "The Realty Today",
+      "publishedAt": "2026-12-28T10:36:06.000Z",
+      "city": "Mumbai",
+      "category": "Projects & launches",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "projects"
+    },
     {
       "id": "a3dc44a3",
       "title": "Private equity investment in Indian real estate declines 20% to $2.82 billion in 2026: Report - ET Realty",
@@ -212,29 +265,15 @@
       "stream": "reit"
     },
     {
-      "id": "13f41af4",
-      "title": "India's Real Estate PE Inflows Hit 12-Year Low At $2.8 Bn In 2026, Domestic Share 77% - BW Businessworld",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUVU4cEdaOUpDekR1ellwU19GalJBZWFocHJhT1NsaGtYQ2NtNWNTRlItUDBMZFdvVnh5aXkyM0NZTVprOHhfRG9mWXhPZWo0eU1POGExVmJxamRzRjlZYU0tS2FtQzlVZ0hsMUNIMUNKVDFQb2FZMTJyRHE3NVM2SzEwNDEzUnpvUWxCN2k5MkRIZEZtekxrMFp1LUpGSmNyVFJ5ZHREaXVSSG9lUnRpS1h6M3p6NjZsdzlDdHF5ZzBlLS1K?oc=5",
-      "description": "India's Real Estate PE Inflows Hit 12-Year Low At $2.8 Bn In 2026, Domestic Share 77% &nbsp;&nbsp; BW Businessworld",
-      "source": "BW Businessworld",
-      "publishedAt": "2026-12-28T07:47:23.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "eede45f4",
-      "title": "Princeton Digital Group leases Navi Mumbai data centre site at ₹7.6 crore a month - The Realty Today",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTlpRQVk1dDZFc1IxOXVuNUxHendYM3dQVUtYN0thd3Z0ekpNV2tKOElQTDZBbFFVNXIyZHpLSFl3SnphTWczWEVBWDdWbThNb19hTnhPU0N3bWozOVNWaDFYamNwTWh4OHItN1lsQXNPbHJwblNmdlctNTRsSlJqdzA0aGFockZFT3M0Nlo1aWw5Vk9zU3V5MU5uSTJvOVFKMjhTTDdxc2lJVTNqd2EwNjBaRU5ZVWlmeUdPcVNEVQ?oc=5",
-      "description": "Princeton Digital Group leases Navi Mumbai data centre site at ₹7.6 crore a month &nbsp;&nbsp; The Realty Today",
-      "source": "The Realty Today",
-      "publishedAt": "2026-12-28T05:27:42.000Z",
-      "city": "Mumbai",
+      "id": "95f0d1ca",
+      "title": "Top 10 Best Real Estate Developers In Pune In 2027 - Inventiva",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYVZVdmMyVUdTWFdYY3lCdzRkdTFERWJUMEZQX09falppOFQtT2ZrUWp4bms2NnNmMURaS3pFdkJrNTAwNk5DRGc2UmowbWVUWERpZklzX05yQmZ1dGFzbmdFc2k2TWh5VTNwOGY1Umc0WDQ1ZVh6M0JFN1pLVTVNdFVqMUhxN1J5OWh2ZzZoYw?oc=5",
+      "description": "Top 10 Best Real Estate Developers In Pune In 2027 &nbsp;&nbsp; Inventiva",
+      "source": "Inventiva",
+      "publishedAt": "2026-12-28T05:02:45.000Z",
+      "city": "Pune",
       "category": "Land & acquisitions",
-      "tone": "positive",
+      "tone": "neutral",
       "priority": "normal",
       "entities": [],
       "stream": "land"
@@ -252,23 +291,37 @@
       "priority": "normal",
       "entities": [],
       "stream": "land"
-    },
-    {
-      "id": "4854a460",
-      "title": "Affordability clouds housing demand for 2027 | Mint Hyderabad - newspaper - Magzter",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUGhmMDdLUW0xb05fWDkwS05lQWU5REtNMTRMeE8yWkRsLUlJSUJoN2pDWHVNd0RqczVqRXo5b1pxQUY2aW1Lam40TURjUTlObm9TbmtKY3RLOW91by1tdUpPRFRkbU1GM2xYNjN4MGl3QnQwcGlCWFl1REltVFprSXA2Zi11dWkyZkhUbDl4WlZvakpIb0pIdVFVV1RVdVRnVHl3?oc=5",
-      "description": "Affordability clouds housing demand for 2027 | Mint Hyderabad - newspaper &nbsp;&nbsp; Magzter",
-      "source": "Magzter",
-      "publishedAt": "2026-12-26T10:14:48.000Z",
-      "city": "Hyderabad",
-      "category": "Land & acquisitions",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "land"
     }
   ],
   "items": [
+    {
+      "id": "b7d2a73",
+      "title": "India's Bad Loan Ratio Falls to 1.5%, Lowest in Decades; Rising Real Estate Lending Emerges as New Challenge - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LYTZGN21ZTE1hRW5yX1NpeDlNcHBveG5iR0xES2FJaG00V0JBVmUzS3lvYkozeGhPcEdWQ3dibmZTVENIRWtnM3ROUVhpM0JBOWIwX01vQ0gwSloyUXdSWXhpRURCRUFZTkNTTnVIcXVfekJHZ0E?oc=5",
+      "description": "India's Bad Loan Ratio Falls to 1.5%, Lowest in Decades; Rising Real Estate Lending Emerges as New Challenge &nbsp;&nbsp; BigGo Finance",
+      "source": "BigGo Finance",
+      "publishedAt": "2026-12-29T04:05:00.000Z",
+      "city": "India",
+      "category": "Capital & lending",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "funds"
+    },
+    {
+      "id": "f8ddc9d6",
+      "title": "Hyderabad real estate market needs price correction, consolidation: G. Ram Reddy - ET Realty",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQX0VwbEFxYThhWTFJdThwMXJ4RDJEMkxzWXREMlFhcjFuZTRtWUtET01oSnRuVVhQMlJiVWxUMkF4NW9JTFlzY1A4TFljeVdNZEtmdHg1R0lyYzB1RlBkMmx4dDRfR3hMb0xJTnNGM1R1TmF6dDY3ME1yTjV6Y3Rac3VmTUt0YzFZNGNQUVlKNW9vQ1pwMVBMT1N0cXNPZ0VnOWk3Yi1fQ1BDQzVfYzQtOG1BWmZrajUxUWNNbzMwV0g0dERtZVVkcldvNmt0MTFzLWtQa9IB2gFBVV95cUxNQUlfa1N3bVBMUVR0VzdhVjZkUDJJUDI2Q0dHRUtjaFc3V3c2MVp3MkowMC1KX2FYQnVISlpFMTZWNmhYNHBRTnVDTjJPenNkNmhPR1BMUVhENVJHMThNOTdVRUowR2dseWg2LU9lN191X1d5c3NwX0REWmhOZUFYS29sMmRSNUhtSXN6cFJUdk1vWkNadHhMR0dTRk5xNFJET1YzQXlaSVhNNDc3S2w0SlZFTGtuSE5CR1NrLVlSNE94WElxdk5GcnFTUEJZb3Z2UmdHVHFTS3JJZw?oc=5",
+      "description": "Hyderabad real estate market needs price correction, consolidation: G. Ram Reddy &nbsp;&nbsp; ET Realty",
+      "source": "ET Realty",
+      "publishedAt": "2026-12-28T11:12:59.000Z",
+      "city": "Hyderabad",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "projects"
+    },
     {
       "id": "a3dc44a3",
       "title": "Private equity investment in Indian real estate declines 20% to $2.82 billion in 2026: Report - ET Realty",
@@ -321,6 +374,20 @@
       "city": "Mumbai",
       "category": "Land & acquisitions",
       "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "land"
+    },
+    {
+      "id": "95f0d1ca",
+      "title": "Top 10 Best Real Estate Developers In Pune In 2027 - Inventiva",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYVZVdmMyVUdTWFdYY3lCdzRkdTFERWJUMEZQX09falppOFQtT2ZrUWp4bms2NnNmMURaS3pFdkJrNTAwNk5DRGc2UmowbWVUWERpZklzX05yQmZ1dGFzbmdFc2k2TWh5VTNwOGY1Umc0WDQ1ZVh6M0JFN1pLVTVNdFVqMUhxN1J5OWh2ZzZoYw?oc=5",
+      "description": "Top 10 Best Real Estate Developers In Pune In 2027 &nbsp;&nbsp; Inventiva",
+      "source": "Inventiva",
+      "publishedAt": "2026-12-28T05:02:45.000Z",
+      "city": "Pune",
+      "category": "Land & acquisitions",
+      "tone": "neutral",
       "priority": "normal",
       "entities": [],
       "stream": "land"
@@ -412,6 +479,20 @@
         "Puravankara Limited"
       ],
       "stream": "projects"
+    },
+    {
+      "id": "cae66f0a",
+      "title": "Foreign money cools, realty investment tumbles 35% - The Hans India",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcHRzQUVqNVFlN09nSUNENGtsMVloSW4wd2xmbVFVYU1tRHBscEtHR1lrRWxWUE1ycGNKU1MwdHJNR25BUkJzQVF0RzFTYlczUTBjTnI0d3ZONjZ4RHNWR0xMMmZfS0hSYWlXUHg4a216NThULTdJb0JOQmg2X3Byam41NHdwM0FNUW5sT0wwbnhvWU5RbE9yVVl30gGfAUFVX3lxTE9mWm5CdjNxaHdKUkhXWUwyNTktMlVWRnZRTy1ON1U3MHZkZzlVcG9FelZxc2tIa1BTWXB0eWhVRE0xZURDdkFqTjNCR0x0SVJMd3B2aDhhM0Vwbml3emtTb2xzcnFUQUUyU19oeTcxRGlEeVJYeW1qNUJzaGY4SFpXSFZWcVpHRzBuTG55SVZvaEVaZVpfRVh1SkhyYXNINA?oc=5",
+      "description": "Foreign money cools, realty investment tumbles 35% &nbsp;&nbsp; The Hans India",
+      "source": "The Hans India",
+      "publishedAt": "2026-12-25T22:17:38.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
     },
     {
       "id": "40cfc76f",
@@ -598,6 +679,22 @@
       "stream": "projects"
     },
     {
+      "id": "377dab83",
+      "title": "Keystone Realtors Signs Non-Binding MoU With Marubeni For Realty Development And REIT Opportunities - Sahi",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVEFUSi1FY1dHUUQxSDN1dWdCNVpqVmtVTHBsR1R5cnVTQnNPTnNzaHVHMjhwcGlyRDhXX3l1c3lLOGUyeUdZZ0VVWV9DczBkVzFvTklXUjhDci05ZzFLSXBHUllBN1lNd0Z0RXNxZWM5N05qV1R1QVdERnp5V0tNT3VhNUN0U2ZMQjg4alJvd29xa1plYW96VktuWXVfM19iVVpJSldCWExXRnd4RHhVRHMwMWY1MGpDX1lBeVlCTGVHODg?oc=5",
+      "description": "Keystone Realtors Signs Non-Binding MoU With Marubeni For Realty Development And REIT Opportunities &nbsp;&nbsp; Sahi",
+      "source": "Sahi",
+      "publishedAt": "2026-12-24T01:00:27.000Z",
+      "city": "Mumbai",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Keystone Realtors"
+      ],
+      "stream": "projects"
+    },
+    {
       "id": "e4cdb188",
       "title": "Key facts: Marubeni explores property with Keystone Realtors and projects with Rustomjee - TradingView",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUVgzOU5ZejJYSi1vSWxiTzFyXzh1NllnNmN1UW5Hd0dFWEw1U05EZXhvNmRySldrTHE1TTFmaEJVR1lKU3FVdmxLN00yTUdRYURWUExVYl9jalJkeFlRaGJiQm43bzNhSHdEbUpNYVRhYWpHcWU1bUUwazFsNHN6cUdHWldPbjVPUmFYYjNwc2RLVWoyQUcxMFgwSUYtSzJFMHJUV2JuYjgxSWQ3Wk1McEwwTnBvSk0ydEFWWXdFQ1JILW5BQlFGNzRqUC1pX1B4cWtDdXIyc3hGaWIxVEIzMnVZWQ?oc=5",
@@ -611,6 +708,20 @@
       "entities": [
         "Keystone Realtors"
       ],
+      "stream": "reit"
+    },
+    {
+      "id": "69e3d1f5",
+      "title": "Form 8K Wheeler Real Estate Investment Trust Inc For: 23 December By Investing.com - Investing.com India",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWjBOU3pqM3NXMkdkWTBEcFowUG5aUnV4Q2Y0YTk2NGk2NVg5RHkwVVE2UTg0bkg5TjY2bjY3Y0FYRG1BdUxlcm1ZZGZvTm1fU2I3amY1Q1JJRGZoMlA2RHdDMlRQLWZUOWFaLUhGOFV3ZUtPM1JBd3U1S0plQUtNdTUzNGpUbVJjVTlpQXdCMl9KOWFDS3RPOWJXOFZOUDRZbGxqa3FkbkUyVVBXVTExd3BoTThHSkM2SWctaUYyVTJLcVU?oc=5",
+      "description": "Form 8K Wheeler Real Estate Investment Trust Inc For: 23 December By Investing.com &nbsp;&nbsp; Investing.com India",
+      "source": "Investing.com India",
+      "publishedAt": "2026-12-23T21:28:27.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
       "stream": "reit"
     },
     {
@@ -4278,92 +4389,6 @@
       "priority": "normal",
       "entities": [],
       "stream": "projects"
-    },
-    {
-      "id": "ee729d52",
-      "title": "Land scarcity fuels joint development boom in Pune - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPM1Y4R3RYMl9zRWhKQTZIX1JoNUZhaWZHNDBBWTg3MkJyOEVXbnliQ19jVXpWc1VZQzJJbmFIVFJ2WXV4OGVUUDBsZ2hMekJMUFVTRGluVHFNQTM4djE4d2pSVjZSUEFiMmtqYmYzUEFQaTIxM3BCaVJsX1FzcEZQSTBzVUhnV0doSmxCRUlNLWZxUGtja2RVS0J0Z1pBQzhVekl3X2h4aHBsZ1JJRnlFN01uMXNudW9kVDljRllsQdIBxAFBVV95cUxQY3gxSzdDTFl3RlJTajk2R3dsRnFHVnpvUnpKR0JTTl9rbU9ZSWNLUm5PQkx3dmpxYU1zYnZiYnN2S1VxdnZzTHQ3WVhBXzJOZlBYWXJMQ2JjcEE4RGJ2UVhSNUZSYVNDQXF4M2Q5Qk9FMm9LOXNKRS1wT0p4eUFYdkp5MVdmR3hOTTRzcEp1QV9ucXJyQXFuMjVVcFBZT0h2a0p5REJPRDBNNVc2aDVsT2M0Y3gtNEpjV2w3RnF0RFlHVkh3?oc=5",
-      "description": "Land scarcity fuels joint development boom in Pune &nbsp;&nbsp; The Times of India",
-      "source": "The Times of India",
-      "publishedAt": "2026-11-29T02:21:00.000Z",
-      "city": "Pune",
-      "category": "Land & acquisitions",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "land"
-    },
-    {
-      "id": "8d63b86d",
-      "title": "Chandak Group secures INR 200 crore investment from Mori Trust and Route78°-advised fund for Chembur project - PropNewsTime",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMFRKeEFVUTRaejhLUU1TZ25icWtsZ1ZWaUt5RFhNRWU1TUhNYlFYb2ZyLW9MbjZjYWhkSHdvaFFTQ2ZnYThDT1RISmtWSW5tdFpQTHh5LXkxcDZoeVRxbUw5eHJZZFZITGRvRkxodl94bWluTGtPZ2pfMTlYcjlMempNdkhUakExZjQweUcyaFJZNDc1Q3NiSmRwbjJEMU1mckNpUG5wWm9KZ0R4TEoybGpKTDgwTXkxYkY3eDdLOER5aGZFeVlYNlk1UFlmWFlMLTNReV9DVVExcUpLTEFCNUpDX01QcmZTZF9aX0dMdjA?oc=5",
-      "description": "Chandak Group secures INR 200 crore investment from Mori Trust and Route78°-advised fund for Chembur project &nbsp;&nbsp; PropNewsTime",
-      "source": "PropNewsTime",
-      "publishedAt": "2026-11-29T00:48:54.000Z",
-      "city": "Mumbai",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "956ae34c",
-      "title": "Mumbai: NCLT Admits Insolvency Plea Against Mirador Construction Over ₹6.58 Crore Default To 15 Investors - Free Press Journal",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZS1BZ29EOTRuNjJMV2IwYnpNQWlzT2dZRENzZ3V2aVVEeEdyamlFOWwtZFZva0NadkM4ZTBOTGFSTVAzYnZ3Y1JTclFac1FCVlZiSWZ4cmRDemtjV09aajl5X1FMZ3ZVRmM4WndZV2dBMXptWEp5aV9RazhMbjRWa25BX0MzZlU2ZlJGLUJrb3ptUmNyREQxQngxYnpXdmg5cWZSdzMyeDNEaUQyZ284ai05U2V5ZkVfMGR6MXBpeFR0d2lwekViYlFkLWQwRTNONk14eGJEZkjSAd4BQVVfeXFMT0tFUjVLRGlHWFlRZTRTUndmZkpPWllYLWNZZVRUei1CT2RsRXVnLUpyVG5rWXpUcEp2eS1qaGlObTF3ZzFoUzhKN3MtcldVU2dBdEwyNEp6MUJnTVBVWU1JTXpkcEl4dk9MUG56QVJvelBRSnNjUVA4WTBUY1pCY2dlVjZPOUw3VV9tWkpuTGF0XzA0NE1wVjNPVnFkZXRXeFl5U0ZmQmdQQ1NWbmhWajlVcTR4WTk4cENDbm5HN3pUaUxmcHRGWWZ6dGNsbUljUEZ6b25ENlFpZUgwNFZR?oc=5",
-      "description": "Mumbai: NCLT Admits Insolvency Plea Against Mirador Construction Over ₹6.58 Crore Default To 15 Investors &nbsp;&nbsp; Free Press Journal",
-      "source": "Free Press Journal",
-      "publishedAt": "2026-11-28T23:17:26.000Z",
-      "city": "Mumbai",
-      "category": "Legal & risk",
-      "tone": "negative",
-      "priority": "high",
-      "entities": [],
-      "stream": "risk"
-    },
-    {
-      "id": "73eab64a",
-      "title": "Mumbai: MahaRERA Orders Developer To Refund Borivali Homebuyer ₹1.26 Crore With Interest For Delayed - Free Press Journal",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQjZ1TW1pQkk1VngtRHpsSWJHdlNVSDAyTHVfT1dfTzREb0s4cEk4VHRCZm91Z3dOUUxUQ1ZsWmpBdVctV0tKSlJHOGtNX2tWdXVaVVlqcTh3amQ4U3RXM0NlNDdnUGdTNk13Z3RWS2ZSNDEwYlI0SnF0Q19SMzhNcU1MVkR2ZEVBSlZRZkpKZWU0ZUxZdlBULVR0TVFxeFpnZVExUFZSZldmTXBNVW1neTJWeUhEdEdjSEdJR0pfZV9ETHJlVXJ5a3ZPQ0JHTlQzZ0pXMVEwMzZBTTktVVVQX9IB5gFBVV95cUxQVUstS3k3dVA2cFF3a0o5eE44blJHdXprZzhobGVEUThkVi1YN1p2M3k3OVhKSXVJUERtN0xHa09EeU5sWVh2MnJaV3I1cXl0dm54WjBlUUNhclhTTFExV2dZVkYwRTFQY1ZIeUdrd3NxQ25XSVNqRXFKYTdyMU8xT2VybzFjeTluZVNYQVRvN1BzcXB2MHJScW5kSG9xQ1puY0xHdmQtMTNRODI3R2NJbHpnb0dvaHZnZ0dtQUZwZW5qRFMwdXJ1NXpKN2kxSXpOdkd6U2c0alZjUlZvVWJ0T0RSMmdEQQ?oc=5",
-      "description": "Mumbai: MahaRERA Orders Developer To Refund Borivali Homebuyer ₹1.26 Crore With Interest For Delayed &nbsp;&nbsp; Free Press Journal",
-      "source": "Free Press Journal",
-      "publishedAt": "2026-11-28T22:39:21.000Z",
-      "city": "Mumbai",
-      "category": "Approvals & regulation",
-      "tone": "negative",
-      "priority": "watch",
-      "entities": [],
-      "stream": "policy"
-    },
-    {
-      "id": "890acfa8",
-      "title": "Lodha Developers to Reduce Land Acquisition with Rs. 2 tn Inventory - Construction World",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNDhENy0tVHQ5dWt4azZNZjhfLUR0dndJeGlpTXpFUnRIQXhOOEdtcXZfZmhZd2xaZk9PbUJIdnhCRlYtSWxqbGVZRC1Ed25hNGRZTEVkU2ZfaWZubk1EOEpXU2RvdUVCa21JZmJ4SzUyNzE1anAxUXlDUm9jbldsemRQc1ZOa092V1NLbXZEN0tTd0hKMHJkVWxSZjJFelBYMmdud3RNZkQ1OWRrZkJCckhKLVlUUHVUT0RES0VERkIxaHRCRk9ITTllZ19HMVUxbW9pbUtGZEJNRG1kbjMwcFdLMA?oc=5",
-      "description": "Lodha Developers to Reduce Land Acquisition with Rs. 2 tn Inventory &nbsp;&nbsp; Construction World",
-      "source": "Construction World",
-      "publishedAt": "2026-11-28T16:03:35.000Z",
-      "city": "Mumbai",
-      "category": "Land & acquisitions",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [
-        "Lodha Developers"
-      ],
-      "stream": "land"
-    },
-    {
-      "id": "878ee3cc",
-      "title": "India's Office Occupancy Seen at 90% by March 2028 - Construction World",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQWpkQjhBT3g3R3JCVUtabFZYWnVYOVN4ZDRoeTFvTjlETXJIUi1VaVZ0MU90NTVQTzU5NnpxR3NrTjlrTjlmNWZnWm92emY3bWoxMlpRRFVvOExXdHB4ZW5kTTRZR1FCNkxqUk12YzVldDM5THkxdUhnMFdVS2NqdlJLMjN5dXkyeU9TMDRRSnJwd1dfczJodlJqVXJTd0YzTWQtSGswMmhtcHJYdDJWdWdrTXduQUloRklJMDdIUjU5Wk1tSFVSSFh3?oc=5",
-      "description": "India's Office Occupancy Seen at 90% by March 2028 &nbsp;&nbsp; Construction World",
-      "source": "Construction World",
-      "publishedAt": "2026-11-28T16:03:35.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
     }
   ]
 }
