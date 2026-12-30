@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-29T09:51:38.441Z",
+  "generatedAt": "2026-12-30T09:41:44.991Z",
   "timezone": "Asia/Kolkata",
   "provider": "Google News RSS public search feeds",
   "itemCount": 278,
-  "todayCount": 8,
+  "todayCount": 9,
   "streamCount": 34,
   "successfulStreams": 34,
   "note": "Public web news discovery, not a complete record of all online or offline information. Tone and priority are keyword triage labels, not verified conclusions. Review original sources.",
@@ -131,16 +131,41 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
+      "items": 2
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
       "items": 3
     },
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 3
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
       "items": 0
     },
     {
@@ -151,35 +176,80 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 3
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 14
+      "items": 16
     }
   ],
   "todayItems": [
+    {
+      "id": "56dddee6",
+      "title": "2026 Changed the Rules, 2027 Will Test India’s Real Estate Resilience - Realty Plus Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa3RzX1l0blNOeW9pTzZnMzcxeXoxVndvMGtzMTNVd2tJMTA2b3pSUUJPdTJidm1VcXZfNFphV2tiN3pSbk5xdHgzYm1ybFE4a2tiRUIwUE5TaFZ5ZEZ2a1doMnVJam12WUU2ZXc4ZGo2M20yQmNvbGd2Nkg1TERleFMtcHNHY0doTjlqOWlGTlIydy1SSHN6T2N0bDVyaENRQ09JenNRa09NY21QMm5rRGNaQmo2ckM4Ni1j?oc=5",
+      "description": "2026 Changed the Rules, 2027 Will Test India’s Real Estate Resilience &nbsp;&nbsp; Realty Plus Magazine",
+      "source": "Realty Plus Magazine",
+      "publishedAt": "2026-12-30T03:42:11.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "6459d00c",
+      "title": "Private equity investment in Indian real estate falls 20 per cent to USD 2.82 billion in 2026, lowest since 2014; foreign PE drops nearly three-fourths: Knight Frank - PropNewsTime",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOZHRwNzRzMnZ4ckZvZ2h1X0dwc2Nfal9LRmVSa0NjM3ZTdDRXUzVOdm9FcnhZSXpQbTFtcDlsR1h4TFlNMnBJNl9mandhaTc2VUEzVFgyNWlZTC1GUF8zZ2k4OC1TS2ZlMTMtb2JxMk96NS1yY2lnaENJR3dEVUQ5dkNUYnBVSzV4eDFOdnVDUnFPUDZfTFd3VnJoSFBsSGdKY09sYWM4Yk1BenMwSUdPSWxMcU1kTFRLWHRxcHo0YlpHMTNLQkc1QjhsYmdvTHhJeE11TmlRUkZnZVhXMVBlOVpha0RleVExdXFydUduMVlCWmFLUnVubjhzMHVETFE5Vlp5S1ExYXZ6WXVrRU95Wkwwa1RJQ0RyTE5PdHFLMWxROFlVcFJkS09FRW1SVDZaVEh1Rms4V1luUQ?oc=5",
+      "description": "Private equity investment in Indian real estate falls 20 per cent to USD 2.82 billion in 2026, lowest since 2014; foreign PE drops nearly three-fourths: Knight Frank &nbsp;&nbsp; PropNewsTime",
+      "source": "PropNewsTime",
+      "publishedAt": "2026-12-29T18:30:00.000Z",
+      "city": "India",
+      "category": "Capital & lending",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "funds"
+    },
+    {
+      "id": "81fd05c",
+      "title": "SEBI REIT Regulations: Rules, Structure & 2026 Changes - HDFC Sky",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5yY0NybkRyNmstdGctVnlWSnhTX1B3bGNHamstMDY4dE1QLXR2WHYtR1FqT3pNZWFoTkQ3dHdVakNFV2ZheE9BaFhiN3lZQ1Z4eUlnX282V2RZYUJmcHVNSlUwRmVnLUlzc0gwTXJzVm1KT285SFp3?oc=5",
+      "description": "SEBI REIT Regulations: Rules, Structure & 2026 Changes &nbsp;&nbsp; HDFC Sky",
+      "source": "HDFC Sky",
+      "publishedAt": "2026-12-29T10:39:31.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "a3dc44a3",
+      "title": "Private equity investment in Indian real estate declines 20% to $2.82 billion in 2026: Report - ET Realty",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOR3hyQjF4NG00eFl0RXJMYlFkdE1oa09OeWxxMjZUZ1lEaEtaelExYlliZlpzTXRhdEZ3c3R4QWJpUnl3cHlaMlk2bU1hVWo2SkFPN1FNbU42MFVnc3ZVSG91bzF3Y3dtTGpUbEhCN2xaVFJlRks5dl9xUlc5TW81Q0M2MlNmbWl1TmRlZVg2S1p4YXFWd25JZHItMkh3TzdlSlV4cWJGcTd4MTlSMDJHaDZJTmpnMUR6SmFvX1J2UGZmTTltMERuamxBQmtuWWx4OTdWNTdkVGoyckVqZkpzd2o1SWVGT19hSWdnTkFkTdIB9AFBVV95cUxOWDFsUVc5WG1OVWFqeDRoeVNLR3I5dHhuSHBjcW9EZFU0Q1NBc1pmdHVpNEFyRjhXYk9uOEp1MnlNS1FmUHBpLUYycGhpbl9pTEZ6YVBXd010YkFkdTI1VllVV0ViTEYzbE5vZHBDUG42cm96OWQ1NXpBRXFVYUdTamczWFBjc2tJQk4xS25Xck53dzlmWk9nTXNUYzFScDVuVjFBWjdkdTUyTXZGQVVnaWVlakZ3SFNRYWpJVEU4aHdIbjliamZFQnFINkZ0UjhSekZ2b3lzUEFXb3d1UEpBU29MYndDNC1mMy1XRU1ORDFqaC0t?oc=5",
+      "description": "Private equity investment in Indian real estate declines 20% to $2.82 billion in 2026: Report &nbsp;&nbsp; ET Realty",
+      "source": "ET Realty",
+      "publishedAt": "2026-12-29T06:21:21.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "f2a322a4",
+      "title": "SEBI Circular No. HO/17/11/17(8)2026-DDHS-POD2/I/7048/2026 - REIT sponsor change exit offer rules revised - CAclubindia",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTmR1VEc5bTd6SC1qUS11LVVGRHlwclNmOEVIOGNGYVVZSlFjeGl3SEc4SE1ObUFRbDFZeGs1QWJmY1ZsTnRrczg3V0hTdUVKNkc3UHlwZzVJYlVmTjdKMXl6eTBpbFpkRXNLejQ5eDR4dEJLdDJEcEl5eG03RVVOMDlBenRGLVVmbU4wYm5CTm40VENvWEJVemlyR2NuNGZEcVQyUFpJNzRvTkpNc2xNSkNkVUd0eDVfTjZWamxyR09DVDhoMm5ySXdYUG5zemxUY2E3dEVYU1paZTVtaVpITHNBc0Z2NTNRUll0TGpR?oc=5",
+      "description": "SEBI Circular No. HO/17/11/17(8)2026-DDHS-POD2/I/7048/2026 - REIT sponsor change exit offer rules revised &nbsp;&nbsp; CAclubindia",
+      "source": "CAclubindia",
+      "publishedAt": "2026-12-29T05:42:00.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
     {
       "id": "b7d2a73",
       "title": "India's Bad Loan Ratio Falls to 1.5%, Lowest in Decades; Rising Real Estate Lending Emerges as New Challenge - BigGo Finance",
@@ -235,65 +305,65 @@
       "priority": "normal",
       "entities": [],
       "stream": "projects"
-    },
-    {
-      "id": "a3dc44a3",
-      "title": "Private equity investment in Indian real estate declines 20% to $2.82 billion in 2026: Report - ET Realty",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOR3hyQjF4NG00eFl0RXJMYlFkdE1oa09OeWxxMjZUZ1lEaEtaelExYlliZlpzTXRhdEZ3c3R4QWJpUnl3cHlaMlk2bU1hVWo2SkFPN1FNbU42MFVnc3ZVSG91bzF3Y3dtTGpUbEhCN2xaVFJlRks5dl9xUlc5TW81Q0M2MlNmbWl1TmRlZVg2S1p4YXFWd25JZHItMkh3TzdlSlV4cWJGcTd4MTlSMDJHaDZJTmpnMUR6SmFvX1J2UGZmTTltMERuamxBQmtuWWx4OTdWNTdkVGoyckVqZkpzd2o1SWVGT19hSWdnTkFkTdIB9AFBVV95cUxOWDFsUVc5WG1OVWFqeDRoeVNLR3I5dHhuSHBjcW9EZFU0Q1NBc1pmdHVpNEFyRjhXYk9uOEp1MnlNS1FmUHBpLUYycGhpbl9pTEZ6YVBXd010YkFkdTI1VllVV0ViTEYzbE5vZHBDUG42cm96OWQ1NXpBRXFVYUdTamczWFBjc2tJQk4xS25Xck53dzlmWk9nTXNUYzFScDVuVjFBWjdkdTUyTXZGQVVnaWVlakZ3SFNRYWpJVEU4aHdIbjliamZFQnFINkZ0UjhSekZ2b3lzUEFXb3d1UEpBU29MYndDNC1mMy1XRU1ORDFqaC0t?oc=5",
-      "description": "Private equity investment in Indian real estate declines 20% to $2.82 billion in 2026: Report &nbsp;&nbsp; ET Realty",
-      "source": "ET Realty",
-      "publishedAt": "2026-12-28T08:44:36.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "a36a6227",
-      "title": "Private Equity Investment In Indian Real Estate Falls To 12-Year Low In 2026 - Outlook Money",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUmtmc05RN2tROWlKSk1QNkx2QjNJdVpYYWdHMmo1QWpsXzRyUWpyd2FueEtONHg3NEMxWEF0amhQblhmTXEtX0pMWlBfSDVjZFJLVWpvYmFVV183Qk1Pelg0elJoempubHNpX1ZzNk94Q1lCV0QxSjUta1BrbE00NXdGRmkzT3JTMXpncFVkQVBFVG1IdVJNeVRBZ3dGSHJXSjhHbFZmdEV6Z0JxMEFRbFRiWWVZeUFyMFpoQlF6RdIBzAFBVV95cUxPNDREa3VJMHNac2ROeGtFME5oaDdGVVRNS25RV2FCUkFhQmV1YlpLdWc1QWpWUkxnMW1uOHVsdTRQN3FsdHVlWnJ6UjZWZzlVX2g0OUZCRGcyUGlOUk1NYUFzWjFZc0Q1Qm1ES1ZsOERja0NjczJsVHpSVWRvaWNoY19BaDhBb0U2WjZwVGtLV1NqTlBMdWpXU3N5MEdRaUtFLXk3ZUlmRUlFY0JLdnV3S2p1bkhCWktUdUZWZ2JwWllrVURHQjJKM1Vaazg?oc=5",
-      "description": "Private Equity Investment In Indian Real Estate Falls To 12-Year Low In 2026 &nbsp;&nbsp; Outlook Money",
-      "source": "Outlook Money",
-      "publishedAt": "2026-12-28T08:39:51.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "95f0d1ca",
-      "title": "Top 10 Best Real Estate Developers In Pune In 2027 - Inventiva",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYVZVdmMyVUdTWFdYY3lCdzRkdTFERWJUMEZQX09falppOFQtT2ZrUWp4bms2NnNmMURaS3pFdkJrNTAwNk5DRGc2UmowbWVUWERpZklzX05yQmZ1dGFzbmdFc2k2TWh5VTNwOGY1Umc0WDQ1ZVh6M0JFN1pLVTVNdFVqMUhxN1J5OWh2ZzZoYw?oc=5",
-      "description": "Top 10 Best Real Estate Developers In Pune In 2027 &nbsp;&nbsp; Inventiva",
-      "source": "Inventiva",
-      "publishedAt": "2026-12-28T05:02:45.000Z",
-      "city": "Pune",
-      "category": "Land & acquisitions",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "land"
-    },
-    {
-      "id": "f1333d00",
-      "title": "Top 10 Best Real Estate Developers In Mumbai In 2027 - Inventiva",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaFhZazc5Mi15N19tUHhFWVdDZTJZcExGNFV4bDk4ZU5BNW5CY245Y1B0Yklwbll6dW5lLXVDcjh0VmdCNXFIcU9nQUJ6a3ZZa05QNGpXdUw1SXdLYlJ6aEtVckd3RHphUWRfTWc0d3laQWYxRTh6TkZLQUZkUzRDQUY1cVBrNkJ3bnZpbWJ6c3F6dw?oc=5",
-      "description": "Top 10 Best Real Estate Developers In Mumbai In 2027 &nbsp;&nbsp; Inventiva",
-      "source": "Inventiva",
-      "publishedAt": "2026-12-28T05:00:10.000Z",
-      "city": "Mumbai",
-      "category": "Land & acquisitions",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "land"
     }
   ],
   "items": [
+    {
+      "id": "56dddee6",
+      "title": "2026 Changed the Rules, 2027 Will Test India’s Real Estate Resilience - Realty Plus Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa3RzX1l0blNOeW9pTzZnMzcxeXoxVndvMGtzMTNVd2tJMTA2b3pSUUJPdTJidm1VcXZfNFphV2tiN3pSbk5xdHgzYm1ybFE4a2tiRUIwUE5TaFZ5ZEZ2a1doMnVJam12WUU2ZXc4ZGo2M20yQmNvbGd2Nkg1TERleFMtcHNHY0doTjlqOWlGTlIydy1SSHN6T2N0bDVyaENRQ09JenNRa09NY21QMm5rRGNaQmo2ckM4Ni1j?oc=5",
+      "description": "2026 Changed the Rules, 2027 Will Test India’s Real Estate Resilience &nbsp;&nbsp; Realty Plus Magazine",
+      "source": "Realty Plus Magazine",
+      "publishedAt": "2026-12-30T03:42:11.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "6459d00c",
+      "title": "Private equity investment in Indian real estate falls 20 per cent to USD 2.82 billion in 2026, lowest since 2014; foreign PE drops nearly three-fourths: Knight Frank - PropNewsTime",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOZHRwNzRzMnZ4ckZvZ2h1X0dwc2Nfal9LRmVSa0NjM3ZTdDRXUzVOdm9FcnhZSXpQbTFtcDlsR1h4TFlNMnBJNl9mandhaTc2VUEzVFgyNWlZTC1GUF8zZ2k4OC1TS2ZlMTMtb2JxMk96NS1yY2lnaENJR3dEVUQ5dkNUYnBVSzV4eDFOdnVDUnFPUDZfTFd3VnJoSFBsSGdKY09sYWM4Yk1BenMwSUdPSWxMcU1kTFRLWHRxcHo0YlpHMTNLQkc1QjhsYmdvTHhJeE11TmlRUkZnZVhXMVBlOVpha0RleVExdXFydUduMVlCWmFLUnVubjhzMHVETFE5Vlp5S1ExYXZ6WXVrRU95Wkwwa1RJQ0RyTE5PdHFLMWxROFlVcFJkS09FRW1SVDZaVEh1Rms4V1luUQ?oc=5",
+      "description": "Private equity investment in Indian real estate falls 20 per cent to USD 2.82 billion in 2026, lowest since 2014; foreign PE drops nearly three-fourths: Knight Frank &nbsp;&nbsp; PropNewsTime",
+      "source": "PropNewsTime",
+      "publishedAt": "2026-12-29T18:30:00.000Z",
+      "city": "India",
+      "category": "Capital & lending",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "funds"
+    },
+    {
+      "id": "81fd05c",
+      "title": "SEBI REIT Regulations: Rules, Structure & 2026 Changes - HDFC Sky",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5yY0NybkRyNmstdGctVnlWSnhTX1B3bGNHamstMDY4dE1QLXR2WHYtR1FqT3pNZWFoTkQ3dHdVakNFV2ZheE9BaFhiN3lZQ1Z4eUlnX282V2RZYUJmcHVNSlUwRmVnLUlzc0gwTXJzVm1KT285SFp3?oc=5",
+      "description": "SEBI REIT Regulations: Rules, Structure & 2026 Changes &nbsp;&nbsp; HDFC Sky",
+      "source": "HDFC Sky",
+      "publishedAt": "2026-12-29T10:39:31.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "f2a322a4",
+      "title": "SEBI Circular No. HO/17/11/17(8)2026-DDHS-POD2/I/7048/2026 - REIT sponsor change exit offer rules revised - CAclubindia",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTmR1VEc5bTd6SC1qUS11LVVGRHlwclNmOEVIOGNGYVVZSlFjeGl3SEc4SE1ObUFRbDFZeGs1QWJmY1ZsTnRrczg3V0hTdUVKNkc3UHlwZzVJYlVmTjdKMXl6eTBpbFpkRXNLejQ5eDR4dEJLdDJEcEl5eG03RVVOMDlBenRGLVVmbU4wYm5CTm40VENvWEJVemlyR2NuNGZEcVQyUFpJNzRvTkpNc2xNSkNkVUd0eDVfTjZWamxyR09DVDhoMm5ySXdYUG5zemxUY2E3dEVYU1paZTVtaVpITHNBc0Z2NTNRUll0TGpR?oc=5",
+      "description": "SEBI Circular No. HO/17/11/17(8)2026-DDHS-POD2/I/7048/2026 - REIT sponsor change exit offer rules revised &nbsp;&nbsp; CAclubindia",
+      "source": "CAclubindia",
+      "publishedAt": "2026-12-29T05:42:00.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
     {
       "id": "b7d2a73",
       "title": "India's Bad Loan Ratio Falls to 1.5%, Lowest in Decades; Rising Real Estate Lending Emerges as New Challenge - BigGo Finance",
@@ -551,6 +621,20 @@
       "priority": "normal",
       "entities": [],
       "stream": "funds"
+    },
+    {
+      "id": "c5cc68a8",
+      "title": "Mindspace REIT approves fundraise of up to INR 182 billion through non-convertible debt securities - PropNewsTime",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNb2JTYy1VY1ZSY2lpcWVRQ0pJaXNhc1JHQlYwTnBUR2ltbFhBUTdBUzJWb3p6NGk0RUlkYXI3UUY4S0ZYOElLSmJYS3dfVjR4LWpIYThtR0t4cnlTdjdIVnVuLVNNOUVCYVZkUDJZSXdiWE13WktpbGNXWUluTVY2SkZDZGltUGhIYjl0SGVyQ181cF9XTU8zWUdDUHp3c0xhZW4tQjViZDF5Rl8tdXpyc19iTjdHYzRLUWRCTmxXMEZ5emFOZUI0VDIwOWNOVHpjRlNqUmtYTjB6ZUJZTktnMXdwWXM?oc=5",
+      "description": "Mindspace REIT approves fundraise of up to INR 182 billion through non-convertible debt securities &nbsp;&nbsp; PropNewsTime",
+      "source": "PropNewsTime",
+      "publishedAt": "2026-12-24T18:30:00.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
     },
     {
       "id": "80d4bf64",
@@ -4313,82 +4397,6 @@
         "Lodha Developers"
       ],
       "stream": "land"
-    },
-    {
-      "id": "55d69385",
-      "title": "Aparna Constructions to invest INR 1,825 crore in housing projects in Bengaluru and Hyderabad - PropNewsTime",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSFYwY3V4cEFJbEhwRXA1UzYyWlhHSXoxa1FzekV4MUJKZUZucjRMOC1qXzM4UjQzN1BqbVZvRDdkS0pELWo1YVNKTENfdV9HaGthYlI5NHJYTUZTeXREM2dCRGo4aEdFaE9ZdDZQMHVkRmRrT2NDbVU3NjlfSl9aRDlBbmc1cnlvcHhpbThyWlVhdjAyRE1RNkxDc3JBQTlGM09DTjllcVlpMWlhQk9UR3o4ckRlQU5pU19WZVBQYjhlSkpuSzdmU3Vsd1M5ckUtSGxFS3YzX0YteXVYZHc?oc=5",
-      "description": "Aparna Constructions to invest INR 1,825 crore in housing projects in Bengaluru and Hyderabad &nbsp;&nbsp; PropNewsTime",
-      "source": "PropNewsTime",
-      "publishedAt": "2026-11-30T09:00:50.000Z",
-      "city": "Bengaluru",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [
-        "Aparna Constructions"
-      ],
-      "stream": "projects"
-    },
-    {
-      "id": "4809166f",
-      "title": "From Ayodhya to Alibaug: House of Abhinandan Lodha plans Rs 3,000-crore land acquisition push - Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZ1hmakctWEVhXzBndmlySXNwWDFHWWRLd0VjcTJJUDI0RVZwZFU0X1ljZzFzYTJwQlVIMmJlWmI0SlJtM193WTJGbFNjdFRkSnNhVG9QeUxiVnV6emd3Q1duS3lrSmpQNERFLVlXN1pOa2U5N3R2NGN0bFFvc2YwZktrdmNud0tXNFVOZUtsbEhaaTkxdUNEV3dYMGxhWlpkdUxLM3lRVjdSMUNJcC1WZC1hcmJVajFnZTJrQjU4S3M5R0JtNTE0SE1QWkttMXJmaWVaQm1fMm5CLTh5V0NkSnRLQWNKMzczaUVIeUFRYS04M3PSAfgBQVVfeXFMT0JvQWVZTGdHTlB0Y2loUzN3V0k3YVVrT2tEQmNXSlZ1bWNOX3lMbXN6aEZjc0ViRDRFVkR0VjVjVGo4VHlqY2I4c1ZuSk9rZ0lRMDduOVowS2daQkFEZUdZdFNEaWtmTklWekNhZ3VjbzJwWkt1Q0VlQ0xNbWphUXh4dU1NaEoyQXNXZDV4VGVvbWlsbk9vOGFfLTZXLUgtMXhvYnVFTWo4Y00tWTJKN0dzclN1MzZId3NMQ29Oc1RTWlhleUd0OUY0Q2ZWME5kQWVjam9DcmxyVUwtUVN4bDFfTUJIMU8xZ2pqbHV6d0RBNjEzNGtnWnM?oc=5",
-      "description": "From Ayodhya to Alibaug: House of Abhinandan Lodha plans Rs 3,000-crore land acquisition push &nbsp;&nbsp; Moneycontrol.com",
-      "source": "Moneycontrol.com",
-      "publishedAt": "2026-11-30T07:15:02.000Z",
-      "city": "Mumbai",
-      "category": "Land & acquisitions",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [
-        "Lodha Developers"
-      ],
-      "stream": "land"
-    },
-    {
-      "id": "f8918010",
-      "title": "Undri Pune: Locality Guide, Property Prices & Connectivity 2026 - Pune Mirror",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWXZmcjdTLWdxMHhtclFVTHFXMFE2ZmhiUDBpSmVRSkJzSkdRQnF1eDNrOTNzSXhWRDUydmRkVlRHS1Nkck53OG1HLV9lczRGMzU0ckNrLW9VbW85bzBneWR4ZWEzRk5WZkUzS0dWR0RQX0x3bGtBV0dmQ1o2ZXlrNzgxekFleExxTGtMTHpCNy0tMF8ycENNaW85TThpYnpn?oc=5",
-      "description": "Undri Pune: Locality Guide, Property Prices & Connectivity 2026 &nbsp;&nbsp; Pune Mirror",
-      "source": "Pune Mirror",
-      "publishedAt": "2026-11-30T07:08:57.000Z",
-      "city": "Pune",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "1dfb92a7",
-      "title": "House of Abhinandan Lodha to invest ₹2K cr in buying land over next 3 yrs - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONFo5cW9iYlR1cVhUQXF4X21xUkttd3A4M05sa2JPTktHa3Y1U1ZYVVUzdjkxNUdUVk9PSVJ4WnRFQVZIOEF4RjIwLWFFek9HRWVGLTJoLVZtZUZBZDQ0OW5USlpSM1Bma1IxbGV3b080RTU3NzNIOUNRSkhXMTVVOW1Bc1N6ZFdYZi1YRkRvMW82aF9tc09oaVhwaV92NXY1cVlfaHYweVYtR25ZLTBRZW44cTBFX2t5eHVwOEhRM0M4T2ZKeXFnemV0eVRjZ0lGd3oxcnZzZ9IB3AFBVV95cUxQNFBvSWJINEktenlmanhURW1tWkpBTzlSQlhYVmFRWjhuOXprRHBkV0tpeDhpSllxTDFTbVA3bTZ1SVc1UUQ0eFVOZ2tqd0ZrMjdjLThXRldwX2hVWHgycUNBY1lOY3B0YkpJRXk3VEVyZS05S2wxY2gwTm0wd05seWY5RXFhMTk2QVFuM2FzY2Fwa1c1UEE0NVp2Mzd2ZGpVWlJhWllxXzhDd1N0a2Q0bzU0VVZGZlV0ekFDaWVkUW9BU05ONlFzVWtVeEw1dFllb2FFeFBqd2JuVi1i?oc=5",
-      "description": "House of Abhinandan Lodha to invest ₹2K cr in buying land over next 3 yrs &nbsp;&nbsp; Business Standard",
-      "source": "Business Standard",
-      "publishedAt": "2026-11-30T06:48:15.000Z",
-      "city": "Mumbai",
-      "category": "Land & acquisitions",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [
-        "Lodha Developers"
-      ],
-      "stream": "land"
-    },
-    {
-      "id": "2970139a",
-      "title": "MP Developers acquires Pilot Theatre property in Chennai for proposed INR 200 crore residential project - PropNewsTime",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONk5qNUc0UlFBdG1vRUgwd1J1M0NYaTlaMjhqOHprU3Z0b0FkblptcUJhWHlZeGxYaE9LMmxXWUhiSnY3S1JFVjdIcXhJd2hkWk5UT1RSV041WC0zd3gwQ3lmdWhSTlhrdE9kYk93YVBGcDN2dFBEWENuUGRubnQyN1l0WjVhTWVyd04tbjZvcW9fM0Ixem5rMDZaVHJldXZpb0VJRk1zcVF2a3FEQ0haVGNXOUJiVXhpYlFuUk5zcmxSYjRvZ2RRYkNpbjFrbWJOLThZeGxMYWFVME9TV1JSM2Z0Yl9sTWdZbU1F?oc=5",
-      "description": "MP Developers acquires Pilot Theatre property in Chennai for proposed INR 200 crore residential project &nbsp;&nbsp; PropNewsTime",
-      "source": "PropNewsTime",
-      "publishedAt": "2026-11-29T10:31:42.000Z",
-      "city": "Chennai",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
     }
   ]
 }
