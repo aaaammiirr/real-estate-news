@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-30T09:41:44.991Z",
+  "generatedAt": "2026-12-31T09:43:23.315Z",
   "timezone": "Asia/Kolkata",
   "provider": "Google News RSS public search feeds",
-  "itemCount": 278,
-  "todayCount": 9,
+  "itemCount": 268,
+  "todayCount": 7,
   "streamCount": 34,
   "successfulStreams": 34,
   "note": "Public web news discovery, not a complete record of all online or offline information. Tone and priority are keyword triage labels, not verified conclusions. Review original sources.",
@@ -11,7 +11,7 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 4
+      "items": 3
     },
     {
       "label": "undefined · undefined",
@@ -66,6 +66,46 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
       "items": 1
     },
     {
@@ -91,7 +131,12 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 0
+      "items": 1
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 2
     },
     {
       "label": "undefined · undefined",
@@ -107,51 +152,6 @@
       "label": "undefined · undefined",
       "status": "ok",
       "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 2
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 2
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
     },
     {
       "label": "undefined · undefined",
@@ -176,10 +176,84 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 16
+      "items": 9
     }
   ],
   "todayItems": [
+    {
+      "id": "d10b8406",
+      "title": "Anubhav Singh Bassi buys Rs. 7 crore apartment at DLF project in Mumbai - The Realty Today",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb0pSbEpPejNPQTc4WTgwaHR0T1NJVGg4ODIxZld4cXhDR3RkcTFob2tSZzlWMEcyOWJCcnVBNlRnSVhKdFRZT3ZUdjhQOG5lNVJ2bVhFb0Y0c0VQaDZYZ2N0NldTamlzRXd3dmFXQ19WaUtIYXQ1RlBOLVMxN0hDakxxM01mWGxIdDJtUmpzejR0UWw4NG1CYUI5VUVHSEU0QmdCRGZKSXV6eWdxNnF5VU5qcXQ?oc=5",
+      "description": "Anubhav Singh Bassi buys Rs. 7 crore apartment at DLF project in Mumbai &nbsp;&nbsp; The Realty Today",
+      "source": "The Realty Today",
+      "publishedAt": "2026-12-31T09:20:06.000Z",
+      "city": "Mumbai",
+      "category": "Land & acquisitions",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "DLF Limited"
+      ],
+      "stream": "land"
+    },
+    {
+      "id": "9fa3762b",
+      "title": "Indian banks' bad loan ratio falls to 1.5%, but real estate exposure rises: RBI - PropNewsTime",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ1ZveFN5Y3J2c1pIR3lDNFNta0lCMUM5QThMODJhb1l4OVBmaVN0WjdKNWFRbHFpZFhuSUY1bHJXMkFHUkQtcThuLW93cHlTVUU4TnlUbHdaUGpRSjd1TzJMcTU1R09ZNFFvV3RlTGw2T045QkRyYkl1VVFoYl9UWkNwZlA1WnI2MlJFYlRnSC1HUUFzbGsxb3liQi15eDF2cDZvRWhCREd4SVY5N3pZaUtFYjZmbGw1VzFfWjJ2M1RxbUtPeUJR?oc=5",
+      "description": "Indian banks' bad loan ratio falls to 1.5%, but real estate exposure rises: RBI &nbsp;&nbsp; PropNewsTime",
+      "source": "PropNewsTime",
+      "publishedAt": "2026-12-31T04:45:00.000Z",
+      "city": "India",
+      "category": "Capital & lending",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "funds"
+    },
+    {
+      "id": "f3496305",
+      "title": "TG-RERA fines three Hyderabad real estate firms INR 77.56 lakh over unauthorised amenity claims - PropNewsTime",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVUxNU1JaUVUwanV6TENBZFBJYkRHbVpxcjhsY3RFYzNhUHhveDlZcTY3dTBrd1d0dDBlblpWU1pNSDRIRTIzZWRSV3JucmlyVW1JR3h5aWU4M20zVHJrTC1oTWNNZXVxN3N2dWVxVXczTTQ2YkdRM3Z4eE1jT2hjQlkwRVlSTXBNSXZBLW1rTEhSLXpNRnZlQ0hkNTViTVpvMHZCWGpVWXQ5RjRRUnkwcVdfd2VkNHZmYUZ1cW9kUGROYkVJcWpNejVjb0lvUkFtc3BTaHlhUXdIelhoVXU2Yg?oc=5",
+      "description": "TG-RERA fines three Hyderabad real estate firms INR 77.56 lakh over unauthorised amenity claims &nbsp;&nbsp; PropNewsTime",
+      "source": "PropNewsTime",
+      "publishedAt": "2026-12-30T18:30:00.000Z",
+      "city": "Hyderabad",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "projects"
+    },
+    {
+      "id": "121dc0f3",
+      "title": "Puravankara Launches Rs. 8 bn Bengaluru Project - Construction World",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZFd3aEx6ai1ybWtNMDNZZWVka1BZSTAzVm85a0FOYnhvU2w1cFhDVGNLNDlGMjQyMzZrY2NtOW40dEdfU2FmYUhuT0pJVTJBQUlxT1FVUkRtTTN0dFBRWTMtODctTjZ6dk9GZWs4UnJ4ZWhURkg4NUdGVml4UVkzUzRlMThrcUR4SGxxNGJrQVBXLThxUzZOU0FVeWd1Z1BQaGd1RUdHRXBfelprVGxaQlpzZ1Q0dXlkbUNlN3V3eHRqQnhIUVVoVTBIYUhFVmt2X0dVNVM5bGM4WlVpRUlj?oc=5",
+      "description": "Puravankara Launches Rs. 8 bn Bengaluru Project &nbsp;&nbsp; Construction World",
+      "source": "Construction World",
+      "publishedAt": "2026-12-30T12:58:40.000Z",
+      "city": "Bengaluru",
+      "category": "Projects & launches",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [
+        "Puravankara Limited"
+      ],
+      "stream": "projects"
+    },
+    {
+      "id": "bbba4aa4",
+      "title": "Beyond Mumbai 3.0, Nine Real Estate Leaders Identify Redevelopment, Commercial Leasing and Emerging Cities as Growth Drivers for 2027 - Prittle Prattle News",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaUlybzJ6emhaSWEwOWh0a25nYVNlTDMwZ01rbktudVJLUzFya1hQUVZWQ0pXQVJzQ3dmSXVxeUJwUlBHOUZ6dVlKejBhNWNnQ2JuSGZtTVhBVkxfMDZJLXk3R3Nva2wxaXNUdVJzQ1E5VGdkM3o2V0F5SWJZUHhERVJxWnhOeVlYZUdNU1NVdG5IMHFKdHJpNmo1ZXNtU1Z2UHdfLXVyQnRycGNrYXh1Z3l0QkR3ZzlaYzZic3BwYkpWZDVRUW5HZGJ2a1VSbmlZSy10bm1IRlloVllKMzZuSnNfOHdSTDB2VkE?oc=5",
+      "description": "Beyond Mumbai 3.0, Nine Real Estate Leaders Identify Redevelopment, Commercial Leasing and Emerging Cities as Growth Drivers for 2027 &nbsp;&nbsp; Prittle Prattle News",
+      "source": "Prittle Prattle News",
+      "publishedAt": "2026-12-30T11:02:15.000Z",
+      "city": "Mumbai",
+      "category": "Company & leadership",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "leadership"
+    },
     {
       "id": "56dddee6",
       "title": "2026 Changed the Rules, 2027 Will Test India’s Real Estate Resilience - Realty Plus Magazine",
@@ -195,20 +269,6 @@
       "stream": "reit"
     },
     {
-      "id": "6459d00c",
-      "title": "Private equity investment in Indian real estate falls 20 per cent to USD 2.82 billion in 2026, lowest since 2014; foreign PE drops nearly three-fourths: Knight Frank - PropNewsTime",
-      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOZHRwNzRzMnZ4ckZvZ2h1X0dwc2Nfal9LRmVSa0NjM3ZTdDRXUzVOdm9FcnhZSXpQbTFtcDlsR1h4TFlNMnBJNl9mandhaTc2VUEzVFgyNWlZTC1GUF8zZ2k4OC1TS2ZlMTMtb2JxMk96NS1yY2lnaENJR3dEVUQ5dkNUYnBVSzV4eDFOdnVDUnFPUDZfTFd3VnJoSFBsSGdKY09sYWM4Yk1BenMwSUdPSWxMcU1kTFRLWHRxcHo0YlpHMTNLQkc1QjhsYmdvTHhJeE11TmlRUkZnZVhXMVBlOVpha0RleVExdXFydUduMVlCWmFLUnVubjhzMHVETFE5Vlp5S1ExYXZ6WXVrRU95Wkwwa1RJQ0RyTE5PdHFLMWxROFlVcFJkS09FRW1SVDZaVEh1Rms4V1luUQ?oc=5",
-      "description": "Private equity investment in Indian real estate falls 20 per cent to USD 2.82 billion in 2026, lowest since 2014; foreign PE drops nearly three-fourths: Knight Frank &nbsp;&nbsp; PropNewsTime",
-      "source": "PropNewsTime",
-      "publishedAt": "2026-12-29T18:30:00.000Z",
-      "city": "India",
-      "category": "Capital & lending",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "funds"
-    },
-    {
       "id": "81fd05c",
       "title": "SEBI REIT Regulations: Rules, Structure & 2026 Changes - HDFC Sky",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5yY0NybkRyNmstdGctVnlWSnhTX1B3bGNHamstMDY4dE1QLXR2WHYtR1FqT3pNZWFoTkQ3dHdVakNFV2ZheE9BaFhiN3lZQ1Z4eUlnX282V2RZYUJmcHVNSlUwRmVnLUlzc0gwTXJzVm1KT285SFp3?oc=5",
@@ -221,42 +281,32 @@
       "priority": "normal",
       "entities": [],
       "stream": "reit"
-    },
+    }
+  ],
+  "items": [
     {
-      "id": "a3dc44a3",
-      "title": "Private equity investment in Indian real estate declines 20% to $2.82 billion in 2026: Report - ET Realty",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOR3hyQjF4NG00eFl0RXJMYlFkdE1oa09OeWxxMjZUZ1lEaEtaelExYlliZlpzTXRhdEZ3c3R4QWJpUnl3cHlaMlk2bU1hVWo2SkFPN1FNbU42MFVnc3ZVSG91bzF3Y3dtTGpUbEhCN2xaVFJlRks5dl9xUlc5TW81Q0M2MlNmbWl1TmRlZVg2S1p4YXFWd25JZHItMkh3TzdlSlV4cWJGcTd4MTlSMDJHaDZJTmpnMUR6SmFvX1J2UGZmTTltMERuamxBQmtuWWx4OTdWNTdkVGoyckVqZkpzd2o1SWVGT19hSWdnTkFkTdIB9AFBVV95cUxOWDFsUVc5WG1OVWFqeDRoeVNLR3I5dHhuSHBjcW9EZFU0Q1NBc1pmdHVpNEFyRjhXYk9uOEp1MnlNS1FmUHBpLUYycGhpbl9pTEZ6YVBXd010YkFkdTI1VllVV0ViTEYzbE5vZHBDUG42cm96OWQ1NXpBRXFVYUdTamczWFBjc2tJQk4xS25Xck53dzlmWk9nTXNUYzFScDVuVjFBWjdkdTUyTXZGQVVnaWVlakZ3SFNRYWpJVEU4aHdIbjliamZFQnFINkZ0UjhSekZ2b3lzUEFXb3d1UEpBU29MYndDNC1mMy1XRU1ORDFqaC0t?oc=5",
-      "description": "Private equity investment in Indian real estate declines 20% to $2.82 billion in 2026: Report &nbsp;&nbsp; ET Realty",
-      "source": "ET Realty",
-      "publishedAt": "2026-12-29T06:21:21.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "f2a322a4",
-      "title": "SEBI Circular No. HO/17/11/17(8)2026-DDHS-POD2/I/7048/2026 - REIT sponsor change exit offer rules revised - CAclubindia",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTmR1VEc5bTd6SC1qUS11LVVGRHlwclNmOEVIOGNGYVVZSlFjeGl3SEc4SE1ObUFRbDFZeGs1QWJmY1ZsTnRrczg3V0hTdUVKNkc3UHlwZzVJYlVmTjdKMXl6eTBpbFpkRXNLejQ5eDR4dEJLdDJEcEl5eG03RVVOMDlBenRGLVVmbU4wYm5CTm40VENvWEJVemlyR2NuNGZEcVQyUFpJNzRvTkpNc2xNSkNkVUd0eDVfTjZWamxyR09DVDhoMm5ySXdYUG5zemxUY2E3dEVYU1paZTVtaVpITHNBc0Z2NTNRUll0TGpR?oc=5",
-      "description": "SEBI Circular No. HO/17/11/17(8)2026-DDHS-POD2/I/7048/2026 - REIT sponsor change exit offer rules revised &nbsp;&nbsp; CAclubindia",
-      "source": "CAclubindia",
-      "publishedAt": "2026-12-29T05:42:00.000Z",
-      "city": "India",
-      "category": "Market & policy",
+      "id": "d10b8406",
+      "title": "Anubhav Singh Bassi buys Rs. 7 crore apartment at DLF project in Mumbai - The Realty Today",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb0pSbEpPejNPQTc4WTgwaHR0T1NJVGg4ODIxZld4cXhDR3RkcTFob2tSZzlWMEcyOWJCcnVBNlRnSVhKdFRZT3ZUdjhQOG5lNVJ2bVhFb0Y0c0VQaDZYZ2N0NldTamlzRXd3dmFXQ19WaUtIYXQ1RlBOLVMxN0hDakxxM01mWGxIdDJtUmpzejR0UWw4NG1CYUI5VUVHSEU0QmdCRGZKSXV6eWdxNnF5VU5qcXQ?oc=5",
+      "description": "Anubhav Singh Bassi buys Rs. 7 crore apartment at DLF project in Mumbai &nbsp;&nbsp; The Realty Today",
+      "source": "The Realty Today",
+      "publishedAt": "2026-12-31T09:20:06.000Z",
+      "city": "Mumbai",
+      "category": "Land & acquisitions",
       "tone": "neutral",
       "priority": "normal",
-      "entities": [],
-      "stream": "reit"
+      "entities": [
+        "DLF Limited"
+      ],
+      "stream": "land"
     },
     {
-      "id": "b7d2a73",
-      "title": "India's Bad Loan Ratio Falls to 1.5%, Lowest in Decades; Rising Real Estate Lending Emerges as New Challenge - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LYTZGN21ZTE1hRW5yX1NpeDlNcHBveG5iR0xES2FJaG00V0JBVmUzS3lvYkozeGhPcEdWQ3dibmZTVENIRWtnM3ROUVhpM0JBOWIwX01vQ0gwSloyUXdSWXhpRURCRUFZTkNTTnVIcXVfekJHZ0E?oc=5",
-      "description": "India's Bad Loan Ratio Falls to 1.5%, Lowest in Decades; Rising Real Estate Lending Emerges as New Challenge &nbsp;&nbsp; BigGo Finance",
-      "source": "BigGo Finance",
-      "publishedAt": "2026-12-29T04:05:00.000Z",
+      "id": "9fa3762b",
+      "title": "Indian banks' bad loan ratio falls to 1.5%, but real estate exposure rises: RBI - PropNewsTime",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ1ZveFN5Y3J2c1pIR3lDNFNta0lCMUM5QThMODJhb1l4OVBmaVN0WjdKNWFRbHFpZFhuSUY1bHJXMkFHUkQtcThuLW93cHlTVUU4TnlUbHdaUGpRSjd1TzJMcTU1R09ZNFFvV3RlTGw2T045QkRyYkl1VVFoYl9UWkNwZlA1WnI2MlJFYlRnSC1HUUFzbGsxb3liQi15eDF2cDZvRWhCREd4SVY5N3pZaUtFYjZmbGw1VzFfWjJ2M1RxbUtPeUJR?oc=5",
+      "description": "Indian banks' bad loan ratio falls to 1.5%, but real estate exposure rises: RBI &nbsp;&nbsp; PropNewsTime",
+      "source": "PropNewsTime",
+      "publishedAt": "2026-12-31T04:45:00.000Z",
       "city": "India",
       "category": "Capital & lending",
       "tone": "neutral",
@@ -265,26 +315,12 @@
       "stream": "funds"
     },
     {
-      "id": "13f41af4",
-      "title": "India's Real Estate PE Inflows Hit 12-Year Low At $2.8 Bn In 2026, Domestic Share 77% - BW Businessworld",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUVU4cEdaOUpDekR1ellwU19GalJBZWFocHJhT1NsaGtYQ2NtNWNTRlItUDBMZFdvVnh5aXkyM0NZTVprOHhfRG9mWXhPZWo0eU1POGExVmJxamRzRjlZYU0tS2FtQzlVZ0hsMUNIMUNKVDFQb2FZMTJyRHE3NVM2SzEwNDEzUnpvUWxCN2k5MkRIZEZtekxrMFp1LUpGSmNyVFJ5ZHREaXVSSG9lUnRpS1h6M3p6NjZsdzlDdHF5ZzBlLS1K?oc=5",
-      "description": "India's Real Estate PE Inflows Hit 12-Year Low At $2.8 Bn In 2026, Domestic Share 77% &nbsp;&nbsp; BW Businessworld",
-      "source": "BW Businessworld",
-      "publishedAt": "2026-12-28T19:46:05.000Z",
-      "city": "India",
-      "category": "Capital & lending",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "funds"
-    },
-    {
-      "id": "f8ddc9d6",
-      "title": "Hyderabad real estate market needs price correction, consolidation: G. Ram Reddy - ET Realty",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQX0VwbEFxYThhWTFJdThwMXJ4RDJEMkxzWXREMlFhcjFuZTRtWUtET01oSnRuVVhQMlJiVWxUMkF4NW9JTFlzY1A4TFljeVdNZEtmdHg1R0lyYzB1RlBkMmx4dDRfR3hMb0xJTnNGM1R1TmF6dDY3ME1yTjV6Y3Rac3VmTUt0YzFZNGNQUVlKNW9vQ1pwMVBMT1N0cXNPZ0VnOWk3Yi1fQ1BDQzVfYzQtOG1BWmZrajUxUWNNbzMwV0g0dERtZVVkcldvNmt0MTFzLWtQa9IB2gFBVV95cUxNQUlfa1N3bVBMUVR0VzdhVjZkUDJJUDI2Q0dHRUtjaFc3V3c2MVp3MkowMC1KX2FYQnVISlpFMTZWNmhYNHBRTnVDTjJPenNkNmhPR1BMUVhENVJHMThNOTdVRUowR2dseWg2LU9lN191X1d5c3NwX0REWmhOZUFYS29sMmRSNUhtSXN6cFJUdk1vWkNadHhMR0dTRk5xNFJET1YzQXlaSVhNNDc3S2w0SlZFTGtuSE5CR1NrLVlSNE94WElxdk5GcnFTUEJZb3Z2UmdHVHFTS3JJZw?oc=5",
-      "description": "Hyderabad real estate market needs price correction, consolidation: G. Ram Reddy &nbsp;&nbsp; ET Realty",
-      "source": "ET Realty",
-      "publishedAt": "2026-12-28T11:12:59.000Z",
+      "id": "f3496305",
+      "title": "TG-RERA fines three Hyderabad real estate firms INR 77.56 lakh over unauthorised amenity claims - PropNewsTime",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVUxNU1JaUVUwanV6TENBZFBJYkRHbVpxcjhsY3RFYzNhUHhveDlZcTY3dTBrd1d0dDBlblpWU1pNSDRIRTIzZWRSV3JucmlyVW1JR3h5aWU4M20zVHJrTC1oTWNNZXVxN3N2dWVxVXczTTQ2YkdRM3Z4eE1jT2hjQlkwRVlSTXBNSXZBLW1rTEhSLXpNRnZlQ0hkNTViTVpvMHZCWGpVWXQ5RjRRUnkwcVdfd2VkNHZmYUZ1cW9kUGROYkVJcWpNejVjb0lvUkFtc3BTaHlhUXdIelhoVXU2Yg?oc=5",
+      "description": "TG-RERA fines three Hyderabad real estate firms INR 77.56 lakh over unauthorised amenity claims &nbsp;&nbsp; PropNewsTime",
+      "source": "PropNewsTime",
+      "publishedAt": "2026-12-30T18:30:00.000Z",
       "city": "Hyderabad",
       "category": "Projects & launches",
       "tone": "neutral",
@@ -293,21 +329,35 @@
       "stream": "projects"
     },
     {
-      "id": "eede45f4",
-      "title": "Princeton Digital Group leases Navi Mumbai data centre site at ₹7.6 crore a month - The Realty Today",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTlpRQVk1dDZFc1IxOXVuNUxHendYM3dQVUtYN0thd3Z0ekpNV2tKOElQTDZBbFFVNXIyZHpLSFl3SnphTWczWEVBWDdWbThNb19hTnhPU0N3bWozOVNWaDFYamNwTWh4OHItN1lsQXNPbHJwblNmdlctNTRsSlJqdzA0aGFockZFT3M0Nlo1aWw5Vk9zU3V5MU5uSTJvOVFKMjhTTDdxc2lJVTNqd2EwNjBaRU5ZVWlmeUdPcVNEVQ?oc=5",
-      "description": "Princeton Digital Group leases Navi Mumbai data centre site at ₹7.6 crore a month &nbsp;&nbsp; The Realty Today",
-      "source": "The Realty Today",
-      "publishedAt": "2026-12-28T10:36:06.000Z",
-      "city": "Mumbai",
+      "id": "121dc0f3",
+      "title": "Puravankara Launches Rs. 8 bn Bengaluru Project - Construction World",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZFd3aEx6ai1ybWtNMDNZZWVka1BZSTAzVm85a0FOYnhvU2w1cFhDVGNLNDlGMjQyMzZrY2NtOW40dEdfU2FmYUhuT0pJVTJBQUlxT1FVUkRtTTN0dFBRWTMtODctTjZ6dk9GZWs4UnJ4ZWhURkg4NUdGVml4UVkzUzRlMThrcUR4SGxxNGJrQVBXLThxUzZOU0FVeWd1Z1BQaGd1RUdHRXBfelprVGxaQlpzZ1Q0dXlkbUNlN3V3eHRqQnhIUVVoVTBIYUhFVmt2X0dVNVM5bGM4WlVpRUlj?oc=5",
+      "description": "Puravankara Launches Rs. 8 bn Bengaluru Project &nbsp;&nbsp; Construction World",
+      "source": "Construction World",
+      "publishedAt": "2026-12-30T12:58:40.000Z",
+      "city": "Bengaluru",
       "category": "Projects & launches",
       "tone": "positive",
       "priority": "normal",
-      "entities": [],
+      "entities": [
+        "Puravankara Limited"
+      ],
       "stream": "projects"
-    }
-  ],
-  "items": [
+    },
+    {
+      "id": "bbba4aa4",
+      "title": "Beyond Mumbai 3.0, Nine Real Estate Leaders Identify Redevelopment, Commercial Leasing and Emerging Cities as Growth Drivers for 2027 - Prittle Prattle News",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaUlybzJ6emhaSWEwOWh0a25nYVNlTDMwZ01rbktudVJLUzFya1hQUVZWQ0pXQVJzQ3dmSXVxeUJwUlBHOUZ6dVlKejBhNWNnQ2JuSGZtTVhBVkxfMDZJLXk3R3Nva2wxaXNUdVJzQ1E5VGdkM3o2V0F5SWJZUHhERVJxWnhOeVlYZUdNU1NVdG5IMHFKdHJpNmo1ZXNtU1Z2UHdfLXVyQnRycGNrYXh1Z3l0QkR3ZzlaYzZic3BwYkpWZDVRUW5HZGJ2a1VSbmlZSy10bm1IRlloVllKMzZuSnNfOHdSTDB2VkE?oc=5",
+      "description": "Beyond Mumbai 3.0, Nine Real Estate Leaders Identify Redevelopment, Commercial Leasing and Emerging Cities as Growth Drivers for 2027 &nbsp;&nbsp; Prittle Prattle News",
+      "source": "Prittle Prattle News",
+      "publishedAt": "2026-12-30T11:02:15.000Z",
+      "city": "Mumbai",
+      "category": "Company & leadership",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "leadership"
+    },
     {
       "id": "56dddee6",
       "title": "2026 Changed the Rules, 2027 Will Test India’s Real Estate Resilience - Realty Plus Magazine",
@@ -635,6 +685,20 @@
       "priority": "normal",
       "entities": [],
       "stream": "reit"
+    },
+    {
+      "id": "663bc335",
+      "title": "Bengaluru developer NVT Quality Lifestyle targets 5 million sq ft of homes by 2030, plans sky villa project with 1,400 residences - PropNewsTime",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOWEgxNGp0dXpPSEV3ai01UnZSVm52aGxVQ09YS3duZWxTMWpqTlQ2VTJfb0VsYnF6VVV3cFZHakFycGE3ZENyWnE1aTE3elVFZVZPSE9YY1U5cW5Bc285OHdhbDNoZEdWOWJjREViNmdDTWxpSVljTGlGM1hMOWxRMVZYZVBMY3hleEYyNzJjOUlQY2hzdnVHTmM4RVNfYmwzSHdhT3ZkNEZqLXoyVm5tNmdYUXdQamxIMVZZZUdUenBrY1ZpTUp5VDJTNXB4VnNCQ29qQjBlazFjOVJrNEdGRGNmUmlVajZQa2JGNmNwZERBWkxubFd1NWNNd3kzNjExenQ5LTFQMzJGbVpF?oc=5",
+      "description": "Bengaluru developer NVT Quality Lifestyle targets 5 million sq ft of homes by 2030, plans sky villa project with 1,400 residences &nbsp;&nbsp; PropNewsTime",
+      "source": "PropNewsTime",
+      "publishedAt": "2026-12-24T18:30:00.000Z",
+      "city": "Bengaluru",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "projects"
     },
     {
       "id": "80d4bf64",
@@ -4151,252 +4215,6 @@
       "priority": "normal",
       "entities": [],
       "stream": "reit"
-    },
-    {
-      "id": "ff9fe1ad",
-      "title": "SEBI targets faster REIT listing timelines in India - Urban Acres",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1pUFo0T3BNUjJFb3NFOFZnSVljQ2ZlcHJ3aWozaFFYQnVFdDdad0c4Qm9lcFFaemNVeUMyV2UxWEY2U2lpblBYekUtNmtsRjUzcEpQdWxCQXNIeVZLWlozbzRqVWZ6VHNLZW5FNXBDRnpiYWl0VFZBSTRn?oc=5",
-      "description": "SEBI targets faster REIT listing timelines in India &nbsp;&nbsp; Urban Acres",
-      "source": "Urban Acres",
-      "publishedAt": "2026-12-01T08:36:52.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "37f4ff0b",
-      "title": "Kalyani Nagar, Pune Property Guide 2026: Property Prices, Connectivity, Lifestyle and What Homebuyers Should Check - Pune Mirror",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPOUFjcGpMZzZ1anRoeDdkWExkS0J3SkFzNjVmbjhzT0tGMzdKcWhYMHA5aUFvSHBNdG44MDlhcWZpQkZFWS1XaWhFMjhsbmY5cFg1NWVUU2RmeTJsTlZVYjhEOS1SalJRaGQ5d19GQVZzWDNzbDNCNXl0cEYtQWlpODkxZzJ1UWNqNW5meWd4NWtPVUlIQVlzekVUUFRKWnVBXzhkdGNEMEVPeFh3dlppMm1aLVcwaHBXS19YbzVfNFNiNkxpU2tsMVVGel8tNWF0TXdqaXVkdE9XRDU3YmstcURyQ3VSSGdibEJiWUNkRHRJRVM1eVVoZHdpOExuV2ZubEU2RC03S2lFNlU?oc=5",
-      "description": "Kalyani Nagar, Pune Property Guide 2026: Property Prices, Connectivity, Lifestyle and What Homebuyers Should Check &nbsp;&nbsp; Pune Mirror",
-      "source": "Pune Mirror",
-      "publishedAt": "2026-12-01T07:16:37.000Z",
-      "city": "Pune",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "31c01d16",
-      "title": "Embassy Developments Records ₹1,600 Crore Sales at Worli Residential Project; Shares Rise 0.14% - HDFC Sky",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNkRvWXM1UmlPUnZEWkg4LURhVzJiZVFnTU5mU3hhVEpfakR5M1VrMHZKbkFfVkE4VzZTcVgwcWtqX2h4UXc2R0RYRXRnUTA5S3VBVzhkRjhHVWdlYmo4Q21uRWpFa1ItUTBjUlVyQXQwYUwtYlhodHMtOUcyR211emln?oc=5",
-      "description": "Embassy Developments Records ₹1,600 Crore Sales at Worli Residential Project; Shares Rise 0.14% &nbsp;&nbsp; HDFC Sky",
-      "source": "HDFC Sky",
-      "publishedAt": "2026-12-01T05:55:03.000Z",
-      "city": "Mumbai",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [
-        "Embassy Developments"
-      ],
-      "stream": "projects"
-    },
-    {
-      "id": "cb6e02a7",
-      "title": "Buy Brookfield India Real Estate Trust; target of Rs 364: Geojit Financial Services - Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaWVBU283RUdISW5LQWJndVpzelZfcUlMTHNkRXptUkxkbThITlhFdnBScWc2YV9NSlRCWmRHQXlwVHE2S0RkbFZXeko3R3hKX2NuVzl0VUJBZEdYRUVJb2RBTTRTVVRjemRVQUZkcWtiUFdYdDdNS01yY3JuR0NIaEZuSkNyZHZ3RkZPQ2NaUGJCWWRuM18zNHZBYURxYXVraWprM0lpajJrWmFaSE82WnpxWnA0dG4xZkQxeG5xaXB6LXpVdjI1c0JxdndtMmxGMW5WQ0FCbHBnMFMxN1HSAeMBQVVfeXFMUGVjZ0xBdmdjYnNySVJzRzFWT0NCbVlTV0lnNFdXal9rWDJLQV9UdVVuTFVVOGRfQ2hkSWo3VUVPbDcxM0drSlpLbVFUM2hNa09QSjhzcEdTT29DNVhXeE94VzJzTk0wUGZvS3RIRDNHU053dDJCeUlheWhLLXJwX1NoX2dKRW9ud1M5MFBucEJ6NVZSZ2YyZ082NUhqYVU1dzhYUmhyb3F2TmF3dm1Qb3FJSUc4ellHWml4QTlkY0RndDFjaF95MEFCNnlMSFVWdXRHMXpBWG1UU21UVkxENFBod0E?oc=5",
-      "description": "Buy Brookfield India Real Estate Trust; target of Rs 364: Geojit Financial Services &nbsp;&nbsp; Moneycontrol.com",
-      "source": "Moneycontrol.com",
-      "publishedAt": "2026-12-01T05:47:56.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [
-        "Brookfield India Real Estate Trust"
-      ],
-      "stream": "reit"
-    },
-    {
-      "id": "2f9ad014",
-      "title": "Embassy hits ₹1,600-cr sales at Worli project - Construction Week India",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRmhmSm1BZWVWMVRfUEZNU0hZVVdRMVR3bWd6dXpmeE1pX2M5eEh2ZWpxRDVKR3ZmRjFkclAtMEVKT2xVdk9KeTcwSUdZN0ZTVk1RcFBqNENZUmVrb2FmQ3dQNnZhVmdJSk9OdGI2QkJKSjJTS0R4QkxVRDVwS3JmdWVGNnBVOWo3S25BcTZ3M1VqMTFEZ2lVMGI4MnoySUFH?oc=5",
-      "description": "Embassy hits ₹1,600-cr sales at Worli project &nbsp;&nbsp; Construction Week India",
-      "source": "Construction Week India",
-      "publishedAt": "2026-12-01T05:44:19.000Z",
-      "city": "Mumbai",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "9ca75696",
-      "title": "Brigade Enterprises launches 65,000 sq ft managed office space in Chennai, expects INR 10 crore annual revenue - PropNewsTime",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQVXNrdER5M2V5NEVORFlkaVBfc0F5TUtPNlZ5VHRWZ19CMHE3M3lOaFdBVDNEaHNkT1llRVlHUC1DWFVmZ2JzVzg3Rm9GQUhodkxraVc1ZnV3c2R5dmZ0TDFzWk90R3duREVVX1Rrd2ZtajNfTWhEcU9ROHh0em5WY2tKN013SjctVFFCUnpScktSZnVLQW5BQlZBenBYdVJOdXlQaXc5WlhJVktLQWVrYURuSXJ0NWcxbllqUnFyYy11d3k5WTFLdFZ6ZVJndWRFRHdzSER4Z0Jqa3pDRTUxZmNmRXQycEtXZ3FmMFhqTjhXbkk?oc=5",
-      "description": "Brigade Enterprises launches 65,000 sq ft managed office space in Chennai, expects INR 10 crore annual revenue &nbsp;&nbsp; PropNewsTime",
-      "source": "PropNewsTime",
-      "publishedAt": "2026-12-01T05:31:01.000Z",
-      "city": "Chennai",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [
-        "Brigade Enterprises"
-      ],
-      "stream": "projects"
-    },
-    {
-      "id": "7697dfa7",
-      "title": "Embassy Developments (NSE:EMBDL) Achieves Rs 1,600 Crore Sales Milestone at Citadel Project in Mumbai - Kalkine Media",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWXVybzJJdUFOblpmSURpbTNVMVhPZjBPUEZtaEh4YkJWRXVpSUxObFlOM2wyaXZnalFvdGt6UDFIaDlkQVJCaE9zcEhrNW1aeXNwdTM2Y2tWN3E1LV9FeTFVNjh3ZjVESlhpT05ZeEYyQzczeDd5VmlySE8wc2xUVzFLRDlUcnB0RGZjQVRzYlY3bmJXSDBiMjZzam1kRWVUM3gydzJWUlJOa2JxaW1rTFNCdnFpdE5Da3JTckVLclk2TnFkVnNKZkRSdHZqV3lhZ1hOT2xXOUZHSHlO?oc=5",
-      "description": "Embassy Developments (NSE:EMBDL) Achieves Rs 1,600 Crore Sales Milestone at Citadel Project in Mumbai &nbsp;&nbsp; Kalkine Media",
-      "source": "Kalkine Media",
-      "publishedAt": "2026-12-01T04:11:00.000Z",
-      "city": "Bengaluru",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [
-        "Embassy Developments"
-      ],
-      "stream": "projects"
-    },
-    {
-      "id": "71f7ff27",
-      "title": "House of Abhinandan Lodha to invest over ₹2,000 crore in land acquisitions over next 3 years; eyes expansion in Amritsar, Ujjain, Varanasi, Khopoli | Real Estate News - Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOZ1BEem1VRVJWMUJKdmNheTBIU2ZkSEZQRWplcUY5eDdFWTlZWWZkN1VFcEJKWVRmckpLRjNJd1dPVkwzZTRmaFFtYWNkTzhCWUowLVVJbnlPbFRMQmRGUklQblZmaVlWMjhNSUlaNmJSMXNXTEhkUXRyZnlPLWV0MlFSMDF0dFU1Q0hnazlkTmhDT2hEeHJ3SDRITlgzZTdYM3JsR3dvdUhTQ2xCUk9XSWFNeHgycE5wRlU4dWRsbkdrdHNYZHN1QVRTRHZ0OEJraDI0aDFsMWZ0UFRYbUF6cVB6REJfbk4xYkc3RVY3Vnhrc0ZDUmxKdXFHd0REZzlVRzNDc0x2RHJLbnREcGREanNqYnpuSGlWT0NLLW1IWU5IbDBnWTh5VGdncTVrY19sY2fSAbcCQVVfeXFMTXJzdmZoZUZ5TmY0RFN3UVpRN0tlWmowX1RiQ3R1ckQwRUpvRjc4SkF0LTNZbFlIRExkdTkxT1hiMjlEdlBjTzlHTHFaNjllRFZtRGtCdWl1eTgzVkVoRFV5YlMzMWVya0JKakRvZkJpT2FBZ1JCaHZXTzVUYjlUczl5cEJXZVZmTGZTQ2gxV0NocHcwUVlCQTRZb05RSmxBQXpfZklvTVA4RUJDTkVZYVVQYUxuZXdBa0VYUThQQjZZa0tuN1BCbEwtQzVOcG5aQW1WMEtldTc0RWdSQ1FSZVg5cVZsQ3QxQ2FyenYtRURGcTZLSWdjaDdRcEhZUk45SHhrUjFGNFVjY3pSbmdjaXQ3ZWItcGFEdHFtcm5zelZlSUJXWkJCcDJjekhDUFY3OGNHWHFZZmc?oc=5",
-      "description": "House of Abhinandan Lodha to invest over ₹2,000 crore in land acquisitions over next 3 years; eyes expansion in Amritsar, Ujjain, Varanasi, Khopoli | Real Estate News &nbsp;&nbsp; Hindustan Times",
-      "source": "Hindustan Times",
-      "publishedAt": "2026-12-01T03:04:10.000Z",
-      "city": "Mumbai",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [
-        "Lodha Developers"
-      ],
-      "stream": "projects"
-    },
-    {
-      "id": "f6d3b6c1",
-      "title": "Oberoi Realty Ltd – Share Price, Fundamentals & Ratios - Multibagg AI",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9obVM3eDhHakl2b3kyd1BGekhlcjc5N3R4WU9vSlR0U0xkNTIxSktOcGxtQlFHMGRxNDFjRTBWX19HamtZQjFlLXlRNzRKdDVDekY0a2FWRlZSNjdzTVdGMGdSU2JNMmF0aWRN?oc=5",
-      "description": "Oberoi Realty Ltd – Share Price, Fundamentals & Ratios &nbsp;&nbsp; Multibagg AI",
-      "source": "Multibagg AI",
-      "publishedAt": "2026-11-30T13:16:04.000Z",
-      "city": "Mumbai",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [
-        "Oberoi Realty"
-      ],
-      "stream": "projects"
-    },
-    {
-      "id": "d3c8213d",
-      "title": "RBI December Monetary Policy: What the Real Estate Sector Expects from the Repo Rate Decision - The Realty Today",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTE4yUjBJUVRrVWdJeF9xNUlJV3NCLVVvN1d0YTlPZlVhTklEZnBrdEVnb2t1N2tmY19ZSFplOU55UlBtMGk5c25BUkdPWGJFY1B1aFVDcVlBbnFzdWVrT003eDhsLXVNaXR0Z1F6QVVOWkNsWlBnUXlEUEtYeG9Fd3NMOXdpTWlwTHBaeVF3MURkV3hIUURwMFRTb0tYMFA1cFRCNGl2U3VnX3MycnpJNjcxdmpxTFNaZjlFemNRekdlcGZfVENGQlliNUNmT09kSHNQdUdB?oc=5",
-      "description": "RBI December Monetary Policy: What the Real Estate Sector Expects from the Repo Rate Decision &nbsp;&nbsp; The Realty Today",
-      "source": "The Realty Today",
-      "publishedAt": "2026-11-30T11:34:45.000Z",
-      "city": "India",
-      "category": "Capital & lending",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "funds"
-    },
-    {
-      "id": "6549dbc0",
-      "title": "NORD India invests Rs 4 billion in Pune facility - Construction World",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS1BXUThaNVBfcWV6U3RWcDBHSV9NRm1QUGpIMnUzZFRrZWRpMThoNmQ1UFVmZ1paSHN1WVNFa0lKSEhxekprQmhHMklqMjJEV0x2cUQ5REpYT3QwV2J3ekJTOFg5akxZN3U2UnpLblAyODQwaVI4dHBxOGUwdkRqNjlXR3JmNmw2aG10RlVCdWgxdE53ODRCclJpcnFjNmdVcXZPZ2QwRWpVbEkyVE5LLVVOVFFtSm9Q?oc=5",
-      "description": "NORD India invests Rs 4 billion in Pune facility &nbsp;&nbsp; Construction World",
-      "source": "Construction World",
-      "publishedAt": "2026-11-30T10:35:07.000Z",
-      "city": "Pune",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "cc800e61",
-      "title": "Puravankara to launch Purva Horizon residential project in Bengaluru on December 5 - CNBC TV18",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYlZWVDZHajBfMnBSUUxCYnI5d3RKMF95a0xNenJQaGxsOEhqVHFiQzh6Q3NOa0VGS0tJYkJiMDJ2XzNBN18wSVdnMzZtelFtQ0RmM3BTeGRjaXI5aDVRQ0djSmQ0NGduWURTWWprRzlaYUVUYXJwNm1LODZEYzRFV1ROcVJDeTlqdEttd2xUS0dDNnFsRnhMLTN4OC1aZ00zaGpzQTdNaUFNbW0ycEFULXhJeWJyZWFWc1RJNTJ3MW05bTM3WHNWcDFWcFFpcmxteDNSNEVkLUIwc2J4V294alBCZ27SAeQBQVVfeXFMTWJWVlQ2R2owXzJwUlFMQmJyOXd0SjBfeWtMTXpyUGhsbDhIalRxYkM4ekNzTmtFRktLSWJCYjAydl8zQTdfMElXZzM2bXpRbUNEZjNwU3hkY2lyOWg1UUNHY0pkNDRnbllEU1lqa0c5WmFFVGFycDZtSzg2RGM0RVdUTnFSQ3k5anRLbXdsVEtHQzZxbEZ4TC0zeDgtWmdNM2hqc0E3TWlBTW1tMnBBVC14SXlicmVhVnNUSTUydzFtOW0zN1hzVnAxVnBRaXJsbXgzUjRFZC1CMHNieFdveGpQQmdu?oc=5",
-      "description": "Puravankara to launch Purva Horizon residential project in Bengaluru on December 5 &nbsp;&nbsp; CNBC TV18",
-      "source": "CNBC TV18",
-      "publishedAt": "2026-11-30T10:33:48.000Z",
-      "city": "Bengaluru",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [
-        "Puravankara Limited"
-      ],
-      "stream": "projects"
-    },
-    {
-      "id": "77cee060",
-      "title": "Puravankara to launch Purva Horizon residential project in Bengaluru on December 5 - CNBC TV18",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVnZQWHVzYmx1MlI0bDdiLVJ1SVh1U214LXBMUFBaeWdJVm9ZQjZwRWlheG02bzFaQUE3N2FTSkp3blV1UzMwWUZuVzFUQlU4S2g1MDBocTMyZWZlSFpRU2dQTU9kTFM1WC1fT1V6b3JCc2lMbl9YQkZaVVJsa0J3T242ckxudmdWQ0RJb3oxSHZCd0owQjByS0VuU1kwY1g3TjJKS2VnQnJYY2tWQVllYTlLbFRlYTBEQ1JRT0EtSGhBT3pZcTBhWGtZLVZTbm5OVWxEQ2RzdzVXcEpMeEcw0gHkAUFVX3lxTE1iVlZUNkdqMF8ycFJRTEJicjl3dEowX3lrTE16clBobGw4SGpUcWJDOHpDc05rRUZLS0liQmIwMnZfM0E3XzBJV2czNm16UW1DRGYzcFN4ZGNpcjloNVFDR2NKZDQ0Z25ZRFNZamtHOVphRVRhcnA2bUs4NkRjNEVXVE5xUkN5OWp0S213bFRLR0M2cWxGeEwtM3g4LVpnTTNoanNBN01pQU1tbTJwQVQteEl5YnJlYVZzVEk1MncxbTltMzdYc1ZwMVZwUWlybG14M1I0RWQtQjBzYnhXb3hqUEJnbg?oc=5",
-      "description": "Puravankara to launch Purva Horizon residential project in Bengaluru on December 5 &nbsp;&nbsp; CNBC TV18",
-      "source": "CNBC TV18",
-      "publishedAt": "2026-11-30T10:33:48.000Z",
-      "city": "Bengaluru",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [
-        "Puravankara Limited"
-      ],
-      "stream": "projects"
-    },
-    {
-      "id": "53e049ee",
-      "title": "Puravankara to launch Purva Horizon residential project in Bengaluru - scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOblZBMkhaSFhXZXU1WGx3dlA2bU0wVHkyUjF0NS15VkJCNDhEVkJfLWxXcEVWNWdwOHg5VlZQdzRwM3U0Q1FCV0hYS1UwTUphZ09acmlTdzhXWkRtV2lDazVqUXl0cTk1WjRXXzFHVnFxSXFCVV9BM0FSSXkwMDg1N0ZwTnZxWGU2UVl3Zm85OWV2WlF5N3p3TWpZZHB1X2w5bm5SR1MzcGRpUkdiQVJrMG12RHQxYjNBVXF3UDZqUjM?oc=5",
-      "description": "Puravankara to launch Purva Horizon residential project in Bengaluru &nbsp;&nbsp; scanx.trade",
-      "source": "scanx.trade",
-      "publishedAt": "2026-11-30T10:25:27.000Z",
-      "city": "Bengaluru",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [
-        "Puravankara Limited"
-      ],
-      "stream": "projects"
-    },
-    {
-      "id": "509a9973",
-      "title": "Puravankara announces launch of new residential project \"Purva Horizon\" in Bengaluru - Business Upturn",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdXV4em9lOGxNckZVUmNsNDkxV0swRFVhR0xab2ltaUM4cHlvd1lLaUNSdnNfTEtGaW9IRU1RTVVKdC1tbGdIWGxndG9qUF81emFEZmRCOU9aRFdVRm9FNENjcWI3alBERmdvR2xhcXUyNnJ4VFlQa05UcjVDczQ4bTgybUlxbnJ2RWxTcFBwTWYxaDZqY2l6aEhCMmY0Zzlham9nSjR3TXJCcUt4QjktbWF1YWxoblBESTdF?oc=5",
-      "description": "Puravankara announces launch of new residential project \"Purva Horizon\" in Bengaluru &nbsp;&nbsp; Business Upturn",
-      "source": "Business Upturn",
-      "publishedAt": "2026-11-30T10:24:39.000Z",
-      "city": "Bengaluru",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [
-        "Puravankara Limited"
-      ],
-      "stream": "projects"
-    },
-    {
-      "id": "67e80d5e",
-      "title": "House of Abhinandan Lodha plans Rs 2,000 crore land acquisitions over two years - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPZGFjUVhoS1VyaFlPaU9hRmJOakhSMDBadVpYMHNqdXVLWFZ4UkxOSWprUW1HZkNFTGVMb2xLZ000WWZkSWQ0b2NXbWhJSy1kZ0QzZEphQ1lzRmMxNlFPUFlOVElPSEZmMlVqdXI1YUJYUmVQNjVLSC1Lc0tnRWl2bTZsRTNHZWhmT0ZSWU1EejNCSHhmWjl1NVhNX3dYV2k4YnNZQU1Icm1IVGJNaXYwNjBvRWo4VFlYMEM2S3RjOUxWLVFJYV84OTVwVnFvNWdjdUt5LWNYazZoTGhRUXBXWFozX1NwLVAtWDdSWVdJMDhiWWlzS2ZDdFNmNUhHWDJOQWfSAYcCQVVfeXFMUGQ4Y2k3ZmZRaTlNanFGb1k5cTFBV1RCWlgyMXhFNmJNR1lWa1B2OE9NQUpRVHM1NDU5QWFzdVoxcDhaSmNDMXp5QktXY0NtdjZDblpmMGJNMm00c1hweS02b09GenBuVkVCbzRTcmh3bG1uak5oNVlzRndlVTZxZVdIQnEzYTlyS0tTQTVNVEkwaE5aQ1k5VllWdW1pZWlDY2U4M0FoWWpTNlByX2loWUhVVUxZTC01T0puTGJpYXdQR3pVYUI3akpDRmxkbUpVX0owSmxUMlhtRHBwal9tb1M3ZTVZYUY1ZzlPN1h5TlRHejAzeTlkaWJiSDJUWUVOTmNvU2NkbzQ?oc=5",
-      "description": "House of Abhinandan Lodha plans Rs 2,000 crore land acquisitions over two years &nbsp;&nbsp; The Economic Times",
-      "source": "The Economic Times",
-      "publishedAt": "2026-11-30T10:02:12.000Z",
-      "city": "Mumbai",
-      "category": "Land & acquisitions",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [
-        "Lodha Developers"
-      ],
-      "stream": "land"
     }
   ]
 }
