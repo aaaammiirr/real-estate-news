@@ -1,17 +1,24 @@
 {
-  "generatedAt": "2026-12-31T09:43:23.315Z",
+  "generatedAt": "2027-01-01T10:01:13.077Z",
   "timezone": "Asia/Kolkata",
   "provider": "Google News RSS public search feeds",
-  "itemCount": 268,
-  "todayCount": 7,
+  "itemCount": 253,
+  "todayCount": 6,
   "streamCount": 34,
-  "successfulStreams": 34,
+  "successfulStreams": 25,
   "note": "Public web news discovery, not a complete record of all online or offline information. Tone and priority are keyword triage labels, not verified conclusions. Review original sources.",
   "streams": [
     {
       "label": "undefined · undefined",
-      "status": "ok",
-      "items": 3
+      "status": "failed",
+      "items": 0,
+      "error": "HTTP 429"
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "failed",
+      "items": 0,
+      "error": "HTTP 429"
     },
     {
       "label": "undefined · undefined",
@@ -35,23 +42,15 @@
     },
     {
       "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
+      "status": "failed",
+      "items": 0,
+      "error": "HTTP 429"
     },
     {
       "label": "undefined · undefined",
-      "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 2
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
+      "status": "failed",
+      "items": 0,
+      "error": "HTTP 429"
     },
     {
       "label": "undefined · undefined",
@@ -60,13 +59,15 @@
     },
     {
       "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
+      "status": "failed",
+      "items": 0,
+      "error": "HTTP 429"
     },
     {
       "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
+      "status": "failed",
+      "items": 0,
+      "error": "HTTP 429"
     },
     {
       "label": "undefined · undefined",
@@ -90,8 +91,9 @@
     },
     {
       "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
+      "status": "failed",
+      "items": 0,
+      "error": "HTTP 429"
     },
     {
       "label": "undefined · undefined",
@@ -105,48 +107,9 @@
     },
     {
       "label": "undefined · undefined",
-      "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 2
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
+      "status": "failed",
+      "items": 0,
+      "error": "HTTP 429"
     },
     {
       "label": "undefined · undefined",
@@ -157,6 +120,27 @@
       "label": "undefined · undefined",
       "status": "ok",
       "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "failed",
+      "items": 0,
+      "error": "HTTP 429"
     },
     {
       "label": "undefined · undefined",
@@ -176,10 +160,79 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 9
+      "items": 1
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 4
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 11
     }
   ],
   "todayItems": [
+    {
+      "id": "1aebe899",
+      "title": "Embassy Office Parks REIT Share Price Target at Rs 500: Motilal Oswal Stock Research - topnews.in",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTkVadFhjWm01Q1dNVlpWWGQwblBnZFA0RXVTb3NiMHRTRVdIUEVYcE1oMnNrNUM4TVZjVzdEQWoxLXJNNlM4VE11dkliS2FZUWUtSkFybkJfNmYzSFZNS3lkV1cwcl9QQ01WTUp2bDBjZmYxZ2R6dVVoRC13NWFVMkx4UUZzMkY4VERGX2duLV9QTkVzczIxYTQ2RGNmUGgwVS1FaGo3ZlFuTEU?oc=5",
+      "description": "Embassy Office Parks REIT Share Price Target at Rs 500: Motilal Oswal Stock Research &nbsp;&nbsp; topnews.in",
+      "source": "topnews.in",
+      "publishedAt": "2027-01-01T07:26:09.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Embassy Developments"
+      ],
+      "stream": "reit"
+    },
+    {
+      "id": "f97ebdb9",
+      "title": "Form 8K KBS REAL ESTATE INVESTMENT TRUST III For: 31 December By Investing.com - Investing.com India",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSWFxQ3VCeTFCbnQzY0piQ21Rck9EVGh1T0l4c3ZKR3didU9GanBJSTA1aDUzWS13XzVwVVhjanFtRVA4VEpIWVNSM1VyWmRKTFNUbFItQk95RFE5NTZsV0xYb0M5OTVMS19YbU44aVBTcmQ5RXZXZ094RkxEclhtMFFEN3dDWHREQ0hkNnJFcFowVmd2NEwyNnpuakoxSjdZYTBWekxxYTNQbHJjeTBpZ0ZPZlU0RUZHRl9VMEh3?oc=5",
+      "description": "Form 8K KBS REAL ESTATE INVESTMENT TRUST III For: 31 December By Investing.com &nbsp;&nbsp; Investing.com India",
+      "source": "Investing.com India",
+      "publishedAt": "2026-12-31T20:44:51.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "2acc8b2e",
+      "title": "Data centres steal the show as Indian real estate draws $7 billion institutional investment in 2026 - Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOeEoyTUViT3p4ZHNGR1FMR3RFZ2ZwMU1EaDc5NVRUd0tGT3dJRVdLVzRQWmw2eFV3NnZ0TDBiSHdvWkpBRTdjTE9kbkU3N1ZLSHR3QmxzMXREb2o1T3RhVjdlZktDd3hHVVMzLUp5RVJ6alVtSzR6YU90bEdFMmNjSVJuaFhuUndhOExhS2JYYkZVTkdseEZPOGY3T1gtZEZJYXpJcHJoclhxWGJRbENHWEY1SlBwZF9KUXpLcm1STmFoNlhBeGZpb0xNd1pDV0d2Tlg1dHk1RlA4Szlmd2RnZEFRY0Z3dEJ4b21QUmVLdE5jdUx2Zi1VU2VfMNIBgAJBVV95cUxOZEZKSkpDQjN0b1BxLUFZMGdHSkNFY3pWUFdBLVd4VGhYbkIyYnZaTWMtRWxHU1B5Y2s5VE8zVXY0QmU2UGtrNGdMN2tSbjhsQVNmcTRGUTRybEpOMzVOOE8zcDMwQ19PR2U5Qm9UY1JQSVJ2eVlCYzFfc0tnNXFWelRzM0JoMllIZm5feEJCZFRLUnZSampZVm9qYkxSbk5UV0tjREN4UUd6bmE0b1ozdjhnSTI4SVptLVROMVhuS1hSelRTVXgtTUVZd1F0bnJZemNJaS10U295dWJkQlI5OXBXLURUcUxKb2dMYXgzeDB2VHZfQ01CRTFiaVJHaEww?oc=5",
+      "description": "Data centres steal the show as Indian real estate draws $7 billion institutional investment in 2026 &nbsp;&nbsp; Moneycontrol.com",
+      "source": "Moneycontrol.com",
+      "publishedAt": "2026-12-31T14:09:04.000Z",
+      "city": "India",
+      "category": "Capital & lending",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "funds"
+    },
     {
       "id": "d10b8406",
       "title": "Anubhav Singh Bassi buys Rs. 7 crore apartment at DLF project in Mumbai - The Realty Today",
@@ -211,36 +264,6 @@
       "stream": "funds"
     },
     {
-      "id": "f3496305",
-      "title": "TG-RERA fines three Hyderabad real estate firms INR 77.56 lakh over unauthorised amenity claims - PropNewsTime",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVUxNU1JaUVUwanV6TENBZFBJYkRHbVpxcjhsY3RFYzNhUHhveDlZcTY3dTBrd1d0dDBlblpWU1pNSDRIRTIzZWRSV3JucmlyVW1JR3h5aWU4M20zVHJrTC1oTWNNZXVxN3N2dWVxVXczTTQ2YkdRM3Z4eE1jT2hjQlkwRVlSTXBNSXZBLW1rTEhSLXpNRnZlQ0hkNTViTVpvMHZCWGpVWXQ5RjRRUnkwcVdfd2VkNHZmYUZ1cW9kUGROYkVJcWpNejVjb0lvUkFtc3BTaHlhUXdIelhoVXU2Yg?oc=5",
-      "description": "TG-RERA fines three Hyderabad real estate firms INR 77.56 lakh over unauthorised amenity claims &nbsp;&nbsp; PropNewsTime",
-      "source": "PropNewsTime",
-      "publishedAt": "2026-12-30T18:30:00.000Z",
-      "city": "Hyderabad",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "121dc0f3",
-      "title": "Puravankara Launches Rs. 8 bn Bengaluru Project - Construction World",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZFd3aEx6ai1ybWtNMDNZZWVka1BZSTAzVm85a0FOYnhvU2w1cFhDVGNLNDlGMjQyMzZrY2NtOW40dEdfU2FmYUhuT0pJVTJBQUlxT1FVUkRtTTN0dFBRWTMtODctTjZ6dk9GZWs4UnJ4ZWhURkg4NUdGVml4UVkzUzRlMThrcUR4SGxxNGJrQVBXLThxUzZOU0FVeWd1Z1BQaGd1RUdHRXBfelprVGxaQlpzZ1Q0dXlkbUNlN3V3eHRqQnhIUVVoVTBIYUhFVmt2X0dVNVM5bGM4WlVpRUlj?oc=5",
-      "description": "Puravankara Launches Rs. 8 bn Bengaluru Project &nbsp;&nbsp; Construction World",
-      "source": "Construction World",
-      "publishedAt": "2026-12-30T12:58:40.000Z",
-      "city": "Bengaluru",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [
-        "Puravankara Limited"
-      ],
-      "stream": "projects"
-    },
-    {
       "id": "bbba4aa4",
       "title": "Beyond Mumbai 3.0, Nine Real Estate Leaders Identify Redevelopment, Commercial Leasing and Emerging Cities as Growth Drivers for 2027 - Prittle Prattle News",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaUlybzJ6emhaSWEwOWh0a25nYVNlTDMwZ01rbktudVJLUzFya1hQUVZWQ0pXQVJzQ3dmSXVxeUJwUlBHOUZ6dVlKejBhNWNnQ2JuSGZtTVhBVkxfMDZJLXk3R3Nva2wxaXNUdVJzQ1E5VGdkM3o2V0F5SWJZUHhERVJxWnhOeVlYZUdNU1NVdG5IMHFKdHJpNmo1ZXNtU1Z2UHdfLXVyQnRycGNrYXh1Z3l0QkR3ZzlaYzZic3BwYkpWZDVRUW5HZGJ2a1VSbmlZSy10bm1IRlloVllKMzZuSnNfOHdSTDB2VkE?oc=5",
@@ -253,37 +276,53 @@
       "priority": "normal",
       "entities": [],
       "stream": "leadership"
-    },
-    {
-      "id": "56dddee6",
-      "title": "2026 Changed the Rules, 2027 Will Test India’s Real Estate Resilience - Realty Plus Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa3RzX1l0blNOeW9pTzZnMzcxeXoxVndvMGtzMTNVd2tJMTA2b3pSUUJPdTJidm1VcXZfNFphV2tiN3pSbk5xdHgzYm1ybFE4a2tiRUIwUE5TaFZ5ZEZ2a1doMnVJam12WUU2ZXc4ZGo2M20yQmNvbGd2Nkg1TERleFMtcHNHY0doTjlqOWlGTlIydy1SSHN6T2N0bDVyaENRQ09JenNRa09NY21QMm5rRGNaQmo2ckM4Ni1j?oc=5",
-      "description": "2026 Changed the Rules, 2027 Will Test India’s Real Estate Resilience &nbsp;&nbsp; Realty Plus Magazine",
-      "source": "Realty Plus Magazine",
-      "publishedAt": "2026-12-30T03:42:11.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "81fd05c",
-      "title": "SEBI REIT Regulations: Rules, Structure & 2026 Changes - HDFC Sky",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5yY0NybkRyNmstdGctVnlWSnhTX1B3bGNHamstMDY4dE1QLXR2WHYtR1FqT3pNZWFoTkQ3dHdVakNFV2ZheE9BaFhiN3lZQ1Z4eUlnX282V2RZYUJmcHVNSlUwRmVnLUlzc0gwTXJzVm1KT285SFp3?oc=5",
-      "description": "SEBI REIT Regulations: Rules, Structure & 2026 Changes &nbsp;&nbsp; HDFC Sky",
-      "source": "HDFC Sky",
-      "publishedAt": "2026-12-29T10:39:31.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
     }
   ],
   "items": [
+    {
+      "id": "1aebe899",
+      "title": "Embassy Office Parks REIT Share Price Target at Rs 500: Motilal Oswal Stock Research - topnews.in",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTkVadFhjWm01Q1dNVlpWWGQwblBnZFA0RXVTb3NiMHRTRVdIUEVYcE1oMnNrNUM4TVZjVzdEQWoxLXJNNlM4VE11dkliS2FZUWUtSkFybkJfNmYzSFZNS3lkV1cwcl9QQ01WTUp2bDBjZmYxZ2R6dVVoRC13NWFVMkx4UUZzMkY4VERGX2duLV9QTkVzczIxYTQ2RGNmUGgwVS1FaGo3ZlFuTEU?oc=5",
+      "description": "Embassy Office Parks REIT Share Price Target at Rs 500: Motilal Oswal Stock Research &nbsp;&nbsp; topnews.in",
+      "source": "topnews.in",
+      "publishedAt": "2027-01-01T07:26:09.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Embassy Developments"
+      ],
+      "stream": "reit"
+    },
+    {
+      "id": "f97ebdb9",
+      "title": "Form 8K KBS REAL ESTATE INVESTMENT TRUST III For: 31 December By Investing.com - Investing.com India",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSWFxQ3VCeTFCbnQzY0piQ21Rck9EVGh1T0l4c3ZKR3didU9GanBJSTA1aDUzWS13XzVwVVhjanFtRVA4VEpIWVNSM1VyWmRKTFNUbFItQk95RFE5NTZsV0xYb0M5OTVMS19YbU44aVBTcmQ5RXZXZ094RkxEclhtMFFEN3dDWHREQ0hkNnJFcFowVmd2NEwyNnpuakoxSjdZYTBWekxxYTNQbHJjeTBpZ0ZPZlU0RUZHRl9VMEh3?oc=5",
+      "description": "Form 8K KBS REAL ESTATE INVESTMENT TRUST III For: 31 December By Investing.com &nbsp;&nbsp; Investing.com India",
+      "source": "Investing.com India",
+      "publishedAt": "2026-12-31T20:44:51.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "2acc8b2e",
+      "title": "Data centres steal the show as Indian real estate draws $7 billion institutional investment in 2026 - Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOeEoyTUViT3p4ZHNGR1FMR3RFZ2ZwMU1EaDc5NVRUd0tGT3dJRVdLVzRQWmw2eFV3NnZ0TDBiSHdvWkpBRTdjTE9kbkU3N1ZLSHR3QmxzMXREb2o1T3RhVjdlZktDd3hHVVMzLUp5RVJ6alVtSzR6YU90bEdFMmNjSVJuaFhuUndhOExhS2JYYkZVTkdseEZPOGY3T1gtZEZJYXpJcHJoclhxWGJRbENHWEY1SlBwZF9KUXpLcm1STmFoNlhBeGZpb0xNd1pDV0d2Tlg1dHk1RlA4Szlmd2RnZEFRY0Z3dEJ4b21QUmVLdE5jdUx2Zi1VU2VfMNIBgAJBVV95cUxOZEZKSkpDQjN0b1BxLUFZMGdHSkNFY3pWUFdBLVd4VGhYbkIyYnZaTWMtRWxHU1B5Y2s5VE8zVXY0QmU2UGtrNGdMN2tSbjhsQVNmcTRGUTRybEpOMzVOOE8zcDMwQ19PR2U5Qm9UY1JQSVJ2eVlCYzFfc0tnNXFWelRzM0JoMllIZm5feEJCZFRLUnZSampZVm9qYkxSbk5UV0tjREN4UUd6bmE0b1ozdjhnSTI4SVptLVROMVhuS1hSelRTVXgtTUVZd1F0bnJZemNJaS10U295dWJkQlI5OXBXLURUcUxKb2dMYXgzeDB2VHZfQ01CRTFiaVJHaEww?oc=5",
+      "description": "Data centres steal the show as Indian real estate draws $7 billion institutional investment in 2026 &nbsp;&nbsp; Moneycontrol.com",
+      "source": "Moneycontrol.com",
+      "publishedAt": "2026-12-31T14:09:04.000Z",
+      "city": "India",
+      "category": "Capital & lending",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "funds"
+    },
     {
       "id": "d10b8406",
       "title": "Anubhav Singh Bassi buys Rs. 7 crore apartment at DLF project in Mumbai - The Realty Today",
@@ -3947,268 +3986,6 @@
       "description": "SEBI proposes to cut REIT and InvIT listing timeline to three days &nbsp;&nbsp; PropNewsTime",
       "source": "PropNewsTime",
       "publishedAt": "2026-12-02T14:01:46.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "b29f05a2",
-      "title": "Top 3 Real Estate Stocks with Strong Q2 Results to Watch in 2027: Lodha, Sri Lotus and Anant Raj - Univest",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxcDFIYnJtTVZOMUR6VWd1aDFNNTBOcWpRX2pSOFF6NHNiYUlBeDFJSzE5Mmw1dGZERGRlS1paZWtSTTh3ck5ERXpjVWczRXNuTHhxbTZCbW9IN2F5TXlGS3NzY1lKZi1YQU41OTFBNEp2NkNOWFliS3VwMA?oc=5",
-      "description": "Top 3 Real Estate Stocks with Strong Q2 Results to Watch in 2027: Lodha, Sri Lotus and Anant Raj &nbsp;&nbsp; Univest",
-      "source": "Univest",
-      "publishedAt": "2026-12-02T06:46:00.000Z",
-      "city": "Mumbai",
-      "category": "Land & acquisitions",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [
-        "Lodha Developers"
-      ],
-      "stream": "land"
-    },
-    {
-      "id": "f3dc2b13",
-      "title": "Puravankara Acquires 4-Acre Land in Bengaluru for Commercial Project - Rediff Money",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQlUzcm41Mk5WSFA4QWRWVUFvR0htOXV2ZU83X3Fsby1aSGRQUzA1X3ZweVhzLV9LVDhLVTNwVno1S1lVb2VxT3lQVE42b0gwV2xrM2JiTXhrYUxVelF5bEdHa1Q3c0JDcUJmUHFBRDVmTU9LLWdCaVRSQWdXbndiTElLaGlnWkxfaUhwY1p0aElVelRaY1dvOWp2SXJicHV6eGdIa05xNkdaTU43eS1BZlR1eHNmNjliTDJIWlVXdzVmQdIBwgFBVV95cUxQQlUzcm41Mk5WSFA4QWRWVUFvR0htOXV2ZU83X3Fsby1aSGRQUzA1X3ZweVhzLV9LVDhLVTNwVno1S1lVb2VxT3lQVE42b0gwV2xrM2JiTXhrYUxVelF5bEdHa1Q3c0JDcUJmUHFBRDVmTU9LLWdCaVRSQWdXbndiTElLaGlnWkxfaUhwY1p0aElVelRaY1dvOWp2SXJicHV6eGdIa05xNkdaTU43eS1BZlR1eHNmNjliTDJIWlVXdzVmQQ?oc=5",
-      "description": "Puravankara Acquires 4-Acre Land in Bengaluru for Commercial Project &nbsp;&nbsp; Rediff Money",
-      "source": "Rediff Money",
-      "publishedAt": "2026-12-02T05:21:14.000Z",
-      "city": "Bengaluru",
-      "category": "Land & acquisitions",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [
-        "Puravankara Limited"
-      ],
-      "stream": "land"
-    },
-    {
-      "id": "893c9039",
-      "title": "Sebi to slash listing time for REITs, InvITs to 3 days - Construction Week India",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ01FTVh5bXRNR1MyekE4WVM3WkJqc3FiUHVGTFpUZnhyMV9TWDE2TEVLS1l4bFY3ajV1NVMyV1UwOElQa29LaGs0Y3JWQ2pjMkJCUDFObkc0V3hZQmdqQV9sWFFxUllTcWRYUFZuZnNDS0p5akRfUURna1BQVG01Y3dGdlJqVUJSOXJ2cmx0anBwYnFlYmlCZDJkVWlhYmxlWGc?oc=5",
-      "description": "Sebi to slash listing time for REITs, InvITs to 3 days &nbsp;&nbsp; Construction Week India",
-      "source": "Construction Week India",
-      "publishedAt": "2026-12-02T03:55:00.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "2e874e3d",
-      "title": "Puravankara acquires 3.68-acre land parcel in Bengaluru for commercial use - scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd09XMVIzVlBkck9yRzlCM0FRSFdIR1ZIeWF2Y2NZd1VEOTEweHI0aGxNaDYyaWdJdmRhNkZzdXk1NnB0QnZrUTBEU0RJcVVKX1F1Zk5FS1RGWGNYbkFYbFdqNWU2cVVzb1JYLWdqTk93MC01RXFJR1lDMFRHLWtJZVVKelpBQi1SYmYwbFJqVnFyZkdNcS0yZ2tpRXhTaXhGaEJnUW9DdVpJbUVfWTZiRnFSUW43Vkt0OXh2NzBWamRvUQ?oc=5",
-      "description": "Puravankara acquires 3.68-acre land parcel in Bengaluru for commercial use &nbsp;&nbsp; scanx.trade",
-      "source": "scanx.trade",
-      "publishedAt": "2026-12-02T03:52:45.000Z",
-      "city": "Bengaluru",
-      "category": "Land & acquisitions",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [
-        "Puravankara Limited"
-      ],
-      "stream": "land"
-    },
-    {
-      "id": "ea9b7ec4",
-      "title": "Puravankara PURVA Acquires 3.68-Acre Land in Hebbal Bengaluru - Kalkine India",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSUZmQnhFV2ZqRTVWQ0p4bFp4OTh4TE9iUU0xSWdnbGszb1hISGtOeW1BSHRWeWtoYkhVcHFhYW16SUIwNTlNSmxMNHRhWGVpU2pQUnFxUkEzQlJaeS10VUdsTUxwNkVVaXR1TjF3RFVORnkzd3laU2l4bkZkYzNmZjBfa2tYQlF1S21vME1jTm5yLUR3ZXpyYVEyREF0MG9jLVpMaWNmRFVWa2xKV29TdTYtV21uUQ?oc=5",
-      "description": "Puravankara PURVA Acquires 3.68-Acre Land in Hebbal Bengaluru &nbsp;&nbsp; Kalkine India",
-      "source": "Kalkine India",
-      "publishedAt": "2026-12-02T03:43:00.000Z",
-      "city": "Bengaluru",
-      "category": "Land & acquisitions",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [
-        "Puravankara Limited"
-      ],
-      "stream": "land"
-    },
-    {
-      "id": "73321ff3",
-      "title": "SEBI eyes faster REIT, InvIT listings to accelerate asset monetisation; reduce listing timeline to T+3 - The Hindu",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWFlfZDRRQ244am5ESElYbktmRllyS2xKUTJqdEJOMVlQd0dpMF9QbmJJYjNqdTJ4cnNRQUdvV3kyOFh5N3dPRjhya08xOUVidHVYeDVMcVMtVTVwSFB5NHBuUUhSXzIzb0VieFlpci1HaDJsZG5TRGhmMlJTb0twM3dJcDVnYnE4OTRSVUQ3aEpCRFBhbjFXZm9aRkREbmtPSlNoRGx6UlhvQWhyWnpOY3JoYjVDcjcxSzV5enY5Zm05eDhYZUFSeGI2M3lFd0hJa1ZuWTlLYkQ1Wk01OXdkWjZDZXkyVUh6VHVxSzU3VdIB7wFBVV95cUxNWFlfZDRRQ244am5ESElYbktmRllyS2xKUTJqdEJOMVlQd0dpMF9QbmJJYjNqdTJ4cnNRQUdvV3kyOFh5N3dPRjhya08xOUVidHVYeDVMcVMtVTVwSFB5NHBuUUhSXzIzb0VieFlpci1HaDJsZG5TRGhmMlJTb0twM3dJcDVnYnE4OTRSVUQ3aEpCRFBhbjFXZm9aRkREbmtPSlNoRGx6UlhvQWhyWnpOY3JoYjVDcjcxSzV5enY5Zm05eDhYZUFSeGI2M3lFd0hJa1ZuWTlLYkQ1Wk01OXdkWjZDZXkyVUh6VHVxSzU3VQ?oc=5",
-      "description": "SEBI eyes faster REIT, InvIT listings to accelerate asset monetisation; reduce listing timeline to T+3 &nbsp;&nbsp; The Hindu",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-01T13:53:51.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "637d1a61",
-      "title": "SEBI eyes faster REIT, InvIT listings to accelerate asset monetisation; reduce listing timeline to T+3 - The Hindu",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNzNuOEpGZkRTaGtPNHlXU2FJcDdQTWNwNF9LQUs2VTVDTTdqNy1oNnlQUmFNS0ZKZXZmSnFXUDJmZjVpUzB0clpkWXlocm12anliNTNTNnNUcGtZWUIyaElLcjdnS2piTER0aXhrb1kwZThFcU9wQmlyOENhQ05SbklaTFJ1T3M5Y01NQXJIQUhmelJlTDZqbGFacHJUU25ZcVNibVlaVG5ZWHJpMkVzMDhFM0tWcC0xRE9OOU9QYkJQZzg4NU9qb3BIaG5RUW9Ncl85dVdMZXZkTEFWNEZzcTBxLVJGTGUw0gHvAUFVX3lxTE1YWV9kNFFDbjhqbkRISVhuS2ZGWXJLbEpRMmp0Qk4xWVB3R2kwX1BuYkliM2p1Mnhyc1FBR29XeTI4WHk3d09GOHJrTzE5RWJ0dVh4NUxxUy1VNXBIUHk0cG5RSFJfMjNvRWJ4WWlyLUdoMmxkblNEaGYyUlNvS3Azd0lwNWdicTg5NFJVRDdoSkJEUGFuMVdmb1pGRERua09KU2hEbHpSWG9BaHJaek5jcmhiNUNyNzFLNXl6djlmbTl4OFhlQVJ4YjYzeUV3SElrVm5ZOUtiRDVaTTU5d2RaNkNleTJVSHpUdXFLNTdV?oc=5",
-      "description": "SEBI eyes faster REIT, InvIT listings to accelerate asset monetisation; reduce listing timeline to T+3 &nbsp;&nbsp; The Hindu",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-01T13:53:51.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "66085e65",
-      "title": "SEBI engaging with govt PSUs to promote REIT InvITs for asset monetisation Chairman - The Week",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQkZ6VGh1YU5xRFV2TENSczFCdy0zSVZxZS1xYUVRTFE1RVdqWEJYRFNEVW81RUJvU2p5RmlsaW9ndnI4OFlNSzZRZmtLTm5INjlEa1dYbXl1LWRSRFhhLUdHOGx2ZkQwcHRSUkNTSmxHY29oQXgyRFlxQndmcThrWlAtdC1ZbE5ic1pFRmFoUmM4NmdneGFVMENXbU9HbWhkVFN2ZElOQ21sZXBPMjdZZW92ZFJfM3pmOUdFN08wM2VLUnhFeU1COC05MENsa0RHeHlkSWNmX0VhLTRC0gHiAUFVX3lxTE9KT2U1YnBhYk5ma19xcUJ3dHBtS0FEeUpPdi1mQkJ1VHlZTE43NE1JaXNRYlVzNUV5cXRxY2ZXbWZ0cGZkWFVfN19RN2paUkZ4UnB2ekw1clJxdXRWQjFDbk1ReGNlMmpjanVlNWtTXzlYeTMwRUtpVFJCNTBGbHZJbWJxSmtzaHhXZjRtZXRWb0p6STRnNlVXU1RaSlpoNS01MkpzZW1yTE93U1M3M0FFS0lfa0ExQklBbVBjM2JjMG51RjNjV0d2OGtiWUM5dVNISXJYdXpJZVZTeU5IZVNmVXc?oc=5",
-      "description": "SEBI engaging with govt PSUs to promote REIT InvITs for asset monetisation Chairman &nbsp;&nbsp; The Week",
-      "source": "The Week",
-      "publishedAt": "2026-12-01T13:43:00.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "797532da",
-      "title": "Embassy Citadel records ₹1,600 crore sales: All about this Mumbai real estate project that is selling like hotcakes - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxObENDeGlsUjVkbzhYaXZmWDhnTXNWZFJWZmo5TlR0UUtmaTJPWTlreDFLcHdwUmNhc3R1eEFuOHVSTGJjNGcwSkM2UDNYUDJjWXBxVzg0ZVBXNGl4cGFRc1FCa25qa2lkNnFRVHM0U0EzckxmdWNWeHVGS3paRUU5ZFdJTkpnSmRTNW5yMWFEOC1jU3dXRWlCU29ZSHVhM3Bsa2V0VldJNkU2NFhqN1VWVDJUTUY4Tk8wQngxWmQySmRURHltcDRQbGRNcmxxZkFhZjcwb0MyNlBMZTlvd2RudHIxSk5kbWhIUGdINk93OUp0LXhDbThWZ3oxSXlaQzloTTUwR0dJWDdlWXZ3TkNfQXBB0gGXAkFVX3lxTE5DQXl3ZWdpMTBpLV9Gc3NNR29wY1Q0a3RSNWRJakJ2OHpaR1ByVXFlSzZkNmFZTkxsc0dvNjZCTW5rOHZaS0JvUkRNeUZJVHZqWi1RN015NlpKQWNrSzhDQUVRRkpuZzdpNldwTXVpVk1VWFIyR3dmR180em0wZ082dWhRS3pqX1hjN2R1REw3LTRvVkM1T2tEMnNMQlhfdHd4ckkxT29fdzRpOGxXTmwtVkNaeEk0YzVBVzEwLWV1Y0tlUVFYd0xUZHZiRExZTml6OFFNdlN1M2JnaDN4bnp5c3hVbVFxdVpMNEptRHNDcnFOV0g3dXAwWjM0RkpndFhJTUs4elRmbkpteE84V2Y2M1RRR0hhYw?oc=5",
-      "description": "Embassy Citadel records ₹1,600 crore sales: All about this Mumbai real estate project that is selling like hotcakes &nbsp;&nbsp; Livemint",
-      "source": "Livemint",
-      "publishedAt": "2026-12-01T13:14:13.000Z",
-      "city": "Mumbai",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "f55c2a03",
-      "title": "Sebi plans faster listings for REIT and InvIT market - Urban Acres",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByUjNxb3lPQ0ZMb3p0VkFkSDJ2U0Zvc1NOWTZHWWloMXFIS2RMRjdkeElFblhTcnFZX19NSmQza0ZnR2RwWDVhLVkzRFNpNTRCMTBQS21RaUZZOTFqdHlWZjgzODNyWW9HVjY0RXNMXzQ0QUpndDlsUFhn?oc=5",
-      "description": "Sebi plans faster listings for REIT and InvIT market &nbsp;&nbsp; Urban Acres",
-      "source": "Urban Acres",
-      "publishedAt": "2026-12-01T13:07:32.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "a7ac97dc",
-      "title": "India's REIT, InvIT market scales Rs 10.5 lakh crore; Sebi eyes next phase of growth - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNMWFMNi1MaTZHcTI3RVNEelVUNTRKMHNCQnlrWGJGdlpRUWozZjJhb19CRVEzZHRaMVBtQlZyZ0tIREpyTVhNUXh1ZTh3Vnl5N1dpUDF3aGY3UTFFckkzX095OXg4eTB4MHh1WFdDVFdJRUpXVU12NGdZcnJBd0JYcjZaWENXa0E0U0tqdjhBaE02TGlyN3l5YkRFczFySEZweU82N2h3ZjJfemRDUHFoeVV4QzdGTGJ5VU93Z3U2YjZxalhGSzY5V3l1QTV0djA4QnFRUmNsTDNJSzlXN1ZqM3NpSm1sNjg5TlY3RHpqUmthYmpUa0dza0o0eXYzbXV6VVZsdzZn0gGLAkFVX3lxTE1iNWRlamZaZzZBekVlMFBId2xEdTdoRFhDZFBuNExtRmc3QVQ1Njk0R2t4NnpQVUpYZVBWcG9pZlo2c2FOWFR2dURzeHRoUVlCdlRuSnBTYlZqRlRhN0psV3dQNXFmaTlrOGV2aXhzQkdFdDZ1Q2tleHF6SmFVOFdtWGIyZnE0enJzTlU1Z1VuY1Z1SWtGdEs1VTl1X0pRZnNweGRsRnI3b3Z4aHJXWjFuLW50U1RnWlN5Y0tTc28yUVlhTFlEQm1GSGoybDJUdDFyUzZUSVVhLVk5cmZjeTB2bjhXSjJqak1wd0hFN2g1VEJHc0cxV0U0RDlhV19sd3k2TFR1TmFMWUY4bw?oc=5",
-      "description": "India's REIT, InvIT market scales Rs 10.5 lakh crore; Sebi eyes next phase of growth &nbsp;&nbsp; The Economic Times",
-      "source": "The Economic Times",
-      "publishedAt": "2026-12-01T12:40:05.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "2a01bc00",
-      "title": "SEBI Plans Faster REIT and InvIT Listings, Regulatory Reforms - SMEStreet",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ1lQRVFsb19xbDgtcUtpcmhJV3BGNVpxUlF1UHYxOUk0bWp6TlNJVG9ReVhDSWxJci12dmNvbTByTnhlSEc0ZDQ2SzRHZmRGZndOWXFXbWpNQUo3QTFWZ0tHWUVHM3RQbktIY3BNZk9Idk9XeHNSbjFLR05RaG1lbXQyYTdpaDVYbThEbXFacXctWXRDLXQtdnd3Q1Jzd9IBngFBVV95cUxOZ1lQRVFsb19xbDgtcUtpcmhJV3BGNVpxUlF1UHYxOUk0bWp6TlNJVG9ReVhDSWxJci12dmNvbTByTnhlSEc0ZDQ2SzRHZmRGZndOWXFXbWpNQUo3QTFWZ0tHWUVHM3RQbktIY3BNZk9Idk9XeHNSbjFLR05RaG1lbXQyYTdpaDVYbThEbXFacXctWXRDLXQtdnd3Q1Jzdw?oc=5",
-      "description": "SEBI Plans Faster REIT and InvIT Listings, Regulatory Reforms &nbsp;&nbsp; SMEStreet",
-      "source": "SMEStreet",
-      "publishedAt": "2026-12-01T12:14:37.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "e80b0115",
-      "title": "Embassy Developments sells homes worth ₹1,600 cr at Worli luxury project - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMVk2am9CQmtiZ3RTdk1xMGctRlI4dzN6Y19QM3JMSXJkaHRCakVnS05PT3NGTFk1QkFZTDNJeE9WM1Y2aUVrM1dQR2dfTmhsV1pTT3ZoN2VIVkkyaTlNdjBaQmVta3V5dFBIZmxKa19oNGNQSy12cW5oTUpxSDkycWFZTzIxY01VV1MxdU5ZYjV3UUU3dWtZNHdYMlN4ejVhc09hQmp3MGVHcmJDYUZlZm5hekJTd0RDOXJ1T2lzUFZKOFctT1lncDE5blhTQlVzaTgxQ1ZB0gHbAUFVX3lxTE9ZcEdSZjZOUzhRV0xqVGdYTWhjSzg0TXpCV2k5dWNMQ1BBTGNlVVpCVl9xZjkxSXNwcDNhcGtUdUZabXBuTVFLVUR0Nmo2Tk9fdjFyY19pOVdQbEg3c25yT1RaaUZkTzk3akNEdlVPMzhaTklvSGcyMVl5ekxvYVM2cnlodW5pdEY5bTk3d3FZWVQySzI0QkpfUlF4VFdtYTJ4UDlHclFHdnVXcDZUc2VUS05SclkwTEllcEJzRWFPNS1ZZEQzZWdRY2ZBVXVPbjRDZzdCRW54N3lkYw?oc=5",
-      "description": "Embassy Developments sells homes worth ₹1,600 cr at Worli luxury project &nbsp;&nbsp; Business Standard",
-      "source": "Business Standard",
-      "publishedAt": "2026-12-01T11:46:30.000Z",
-      "city": "Bengaluru",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [
-        "Embassy Developments"
-      ],
-      "stream": "projects"
-    },
-    {
-      "id": "6f8e388a",
-      "title": "SEBI plans faster REIT and InvIT listings, simpler rights issues: What could change for investors - Business Today",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPdGNlRGxhWnVWTTBvamUtRmVuMVhRNHFBQW1fcTlJVzlIS1dOTE03WVNnUjVjY0IyNlhrUG00WTY5OTd4LWZvRG1QMngxQVhUczh4T0ZWb25JRDFJMy1zOFZjODFTSl9UQmQ5Q0VSRGJvX09iemxUUlBueW9Jci1SX1RNMy1PUXBYanRvcTRVS3ZGbC1MQjhDTTAzUy1rRWNvTV93UENEd1RDTmstNHdTMDNDZEVjbFZKXzFRcEtFeUEtNGxKS1V4NHlPZ0ViS3dfeVEtc1A1ekFRUHRWREhhU2ZRdUZ3eUxlTE5zdEVNRlRzbGJsNFFhTtIB_gFBVV95cUxOMFJGWHVteWV1QjZiOUlCSi1nQl9Bdy0tVE9yZ044OVFhRTJLeFd6eTFNZDBWM2R4V0F6YUk0V1FTU0VZaEhjQklqdWEwREw2aEkyQlE3M18xUlVycHdKcl80X2s3M3dDOXNLYks2WktKcVZIaEtUcU9FbzFReGc4bXA3SlBFc3RfOHdnUVY2N1JJYmpBN21XWmFPMDd4dll1WkdYQWZCQm41QXItN1g0TnRmalZQQXVmdnZSZ3BieVFfbFRYZG5paWpZMGdBNDFGM3RGMUlwcU94eHJYYkw1cHJCZHZKelJKZ2hpcGJJOFVlZkZLWGdtSmUwX3VQQQ?oc=5",
-      "description": "SEBI plans faster REIT and InvIT listings, simpler rights issues: What could change for investors &nbsp;&nbsp; Business Today",
-      "source": "Business Today",
-      "publishedAt": "2026-12-01T10:43:44.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "b682663a",
-      "title": "Embassy Citadel records Rs 16 billion in sales in Worli - Construction World",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORmNoOVJGajhyZHNYU19XX0pSdnF4WXVOejhRLVdUalVSSG5YQ2lxSi1ua1ozNWs5b21sUGRTNU0zeXNpRlBhQU52azB3SVJsY1dlWDhJLTYzTnNBT2NtUWJKTWUzaU5vQkxQNXdGRzE3ajJrUk5Pc3VrbU44UGdTSzVUV2VrMDdNMUxxQVhZMU9ibXdCclhkVy13S1dfNmd2SkRGQlpVbVk3Tk1wbkpmdXJ4OTE4SE1rUlNpVlFZTmszcVFQcUxJNmNwZ09nZk9haGpr?oc=5",
-      "description": "Embassy Citadel records Rs 16 billion in sales in Worli &nbsp;&nbsp; Construction World",
-      "source": "Construction World",
-      "publishedAt": "2026-12-01T10:39:58.000Z",
-      "city": "Mumbai",
-      "category": "Projects & launches",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "projects"
-    },
-    {
-      "id": "53d70836",
-      "title": "Sebi weighs faster listings for REIT and InvIT rules - Urban Acres",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9HaXRRV1FoMURld0o3Z0tfQ2t0a2o3SHIzR2VjcFdENzIyUUFGZ2JQMUlIdUZ2UmtTQm90T0g5VG80ME5ZWUpyaHRxTTZEY18zVGZULTRQU2p0d204S0xZZ0s4cHlMaDFTVWoxc1A4ekZtZXJTLUJQXw?oc=5",
-      "description": "Sebi weighs faster listings for REIT and InvIT rules &nbsp;&nbsp; Urban Acres",
-      "source": "Urban Acres",
-      "publishedAt": "2026-12-01T10:24:50.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "408514b0",
-      "title": "SEBI targets faster REIT and InvIT listings for asset recycling - Urban Acres",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YT2U5YThvS0ZaRUZCNjl1cVpLQUlta2xLOVZKY0ljMWozb2VYSkNRbGVpZ0Vodk0tZ1NXMlBvRFlXMFQ5WlU2Q29QQmRvOEVQdG1aQ2lXT1dNMTRZd09xT3padExtU3ZXRDRzZ0stMnZQTUZ6NExiakJR?oc=5",
-      "description": "SEBI targets faster REIT and InvIT listings for asset recycling &nbsp;&nbsp; Urban Acres",
-      "source": "Urban Acres",
-      "publishedAt": "2026-12-01T10:07:09.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "48ba3ad7",
-      "title": "Sebi wants stronger REIT, InvIT rules as combined assets hit Rs 10.5 lakh crore - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbFFJbmhwVGNPbGZCLTA3YWZ2VzZwci00SEdZcjdOYVRGeDZjbkVkelBGRDNtYW1NTHAwZ29TR1hBOVlSZVBfa2x2X3lwMWhLTUNkZWswZ2I1VDNFZVRzT3dmMEk4RXZjTVZEQlZ3OF9RemEtekJMRlVRVjVVdHlQNkhkRFlPWnlaTGRuTldnUTY0dXY0cjVWUWVhWW5PWnJ0bkpDVUNpVzhsalBBeHFxNmYxZlRCRGhSS0poYzFlTU1aVnQ2akt2d0dtMENuSTk0TS1IMkV1LVl5TWw3M1ljYVdGcDhXQUXSAewBQVVfeXFMTmdGWXE3WnZKZHlicjBZamhORmFBWER2cGZ3WTVZdWFwVUx3RTc3c19MMFQyV2RRSzF3VGFqYzVjOGpnYVlVODY5TTFMVzY0RlZEYWZnOXNoVXNpcmFsV2x4emNfNWFaVzRIMjNJZkN2b0RuY0tfWUVNejNNR3FTUWdCYXYwZFA2SjJyWmVMSDFRTXVmNTYwWVJlTFRHallMTWNMb0hOX0gteDRzYUVsMVdSUzAzcHBBTGJrUS1Cb3otRWlXOFRXa0NsbmdkSzdsbmY5aE5XdUxFYVg5ZmpUaWlrbmlhSjNORGJsSng?oc=5",
-      "description": "Sebi wants stronger REIT, InvIT rules as combined assets hit Rs 10.5 lakh crore &nbsp;&nbsp; The Economic Times",
-      "source": "The Economic Times",
-      "publishedAt": "2026-12-01T10:03:34.000Z",
       "city": "India",
       "category": "Market & policy",
       "tone": "neutral",
