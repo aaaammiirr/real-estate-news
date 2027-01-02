@@ -1,24 +1,17 @@
 {
-  "generatedAt": "2027-01-01T10:01:13.077Z",
+  "generatedAt": "2027-01-02T09:27:47.038Z",
   "timezone": "Asia/Kolkata",
   "provider": "Google News RSS public search feeds",
-  "itemCount": 253,
-  "todayCount": 6,
+  "itemCount": 252,
+  "todayCount": 7,
   "streamCount": 34,
-  "successfulStreams": 25,
+  "successfulStreams": 34,
   "note": "Public web news discovery, not a complete record of all online or offline information. Tone and priority are keyword triage labels, not verified conclusions. Review original sources.",
   "streams": [
     {
       "label": "undefined · undefined",
-      "status": "failed",
-      "items": 0,
-      "error": "HTTP 429"
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "failed",
-      "items": 0,
-      "error": "HTTP 429"
+      "status": "ok",
+      "items": 1
     },
     {
       "label": "undefined · undefined",
@@ -42,74 +35,13 @@
     },
     {
       "label": "undefined · undefined",
-      "status": "failed",
-      "items": 0,
-      "error": "HTTP 429"
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "failed",
-      "items": 0,
-      "error": "HTTP 429"
+      "status": "ok",
+      "items": 2
     },
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "failed",
-      "items": 0,
-      "error": "HTTP 429"
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "failed",
-      "items": 0,
-      "error": "HTTP 429"
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "failed",
-      "items": 0,
-      "error": "HTTP 429"
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "failed",
-      "items": 0,
-      "error": "HTTP 429"
+      "items": 2
     },
     {
       "label": "undefined · undefined",
@@ -138,9 +70,93 @@
     },
     {
       "label": "undefined · undefined",
-      "status": "failed",
-      "items": 0,
-      "error": "HTTP 429"
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 1
+    },
+    {
+      "label": "undefined · undefined",
+      "status": "ok",
+      "items": 0
     },
     {
       "label": "undefined · undefined",
@@ -160,42 +176,45 @@
     {
       "label": "undefined · undefined",
       "status": "ok",
-      "items": 1
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 4
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 0
-    },
-    {
-      "label": "undefined · undefined",
-      "status": "ok",
-      "items": 11
+      "items": 9
     }
   ],
   "todayItems": [
     {
-      "id": "1aebe899",
-      "title": "Embassy Office Parks REIT Share Price Target at Rs 500: Motilal Oswal Stock Research - topnews.in",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTkVadFhjWm01Q1dNVlpWWGQwblBnZFA0RXVTb3NiMHRTRVdIUEVYcE1oMnNrNUM4TVZjVzdEQWoxLXJNNlM4VE11dkliS2FZUWUtSkFybkJfNmYzSFZNS3lkV1cwcl9QQ01WTUp2bDBjZmYxZ2R6dVVoRC13NWFVMkx4UUZzMkY4VERGX2duLV9QTkVzczIxYTQ2RGNmUGgwVS1FaGo3ZlFuTEU?oc=5",
-      "description": "Embassy Office Parks REIT Share Price Target at Rs 500: Motilal Oswal Stock Research &nbsp;&nbsp; topnews.in",
-      "source": "topnews.in",
-      "publishedAt": "2027-01-01T07:26:09.000Z",
+      "id": "ad6099cd",
+      "title": "BMRDA app helps homebuyers verify layout approvals in Bengaluru region - ET Realty",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMTdyemZVcmVwaHo0NUhPTUxhTzhKaHlvdmsyWGdUQUNZZnNMSDBITWZlZWJ3bVdocW4zb1h1NzQ3TWhzekhmbHFsUW04blFQUkxoTEpVQzNvS3M3Yy0zNFhhT3c0WEI4VDB3dDJsZnNzbnBtaWtUVDRJTFpTNU16ZUY1cG9EeDlkZ0tFUTI0eHFfQmxvY0JGRlNFSkhwYk1aWEEtUXZYd3FYcFVzYU5GVS1VUzVSLVpTVldSallvbDBra1lDYm1QUjlUZlR4b2lmT3d5OGNMVdIB3AFBVV95cUxNbVdZaVpDenZpMTE1eGJ5czJ3YWY5c1RPVmQ1T0h2dVppMGkwWThfbWYxZV95R0ZNbWplSV9vZVg3SENmelBpck84cDBnRVY1MWJBcGkxRTRLc3hTRVRvbVR5Q1FlTGViTGdBa2dUcTVGbEJ3SktteVdPb1FOdDRSZ184eVN2ZE1QeTJqM0lJOFM5azA2ZEpkamVXSGltelhKTmQyeHlRZlBSNG83M2ptd3JaZHB3amVOSTBhVXliTC1KZzN6THRLS0V6c2VxSFJBeDNlTU9VWk0tVlJK?oc=5",
+      "description": "BMRDA app helps homebuyers verify layout approvals in Bengaluru region &nbsp;&nbsp; ET Realty",
+      "source": "ET Realty",
+      "publishedAt": "2027-01-02T06:18:55.000Z",
+      "city": "Bengaluru",
+      "category": "Approvals & regulation",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "policy"
+    },
+    {
+      "id": "71dc378c",
+      "title": "BM Property - Bangalore Mirror",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYXBTWXJrTmdyVDNfSXdKdDVIMElHNk9SMFpTTHNVYU5KNGgyVzk4ejQ4QlRqajFoelVucFVaSkZoSk9PM3ppamhlc2h0eklrcUIzNWNrTU9IdGxsVlNORlRfNGZnMmozaWpoV2hZc25hUzh0SUpuNXVVS0QwdFV2MWZaT1owdGdueFpYR0wxVlhreGZxX05adNIBngFBVV95cUxOWFFfMmF4YnEyVE9HdF9teWtjRWNSSl9CbjdwNUZQa2ZvWTRIWHdXNHAwX1ljX3hJcWhGNHU4ZS15RWplS1pLLXZrOXFiMGxTd3g1RW5ZenlzYkQ4RTRyOHNjRFhTREhIWEwydm5hLUdEYm5LY21LNEVBLWlJeHpZMlRGOGhuMFVKaTlJeHljSllfRldZVDRyX3NxM19rZw?oc=5",
+      "description": "BM Property &nbsp;&nbsp; Bangalore Mirror",
+      "source": "Bangalore Mirror",
+      "publishedAt": "2027-01-02T01:00:00.000Z",
+      "city": "Bengaluru",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "projects"
+    },
+    {
+      "id": "fa3191e3",
+      "title": "Embassy Office Parks REIT Share Price Target at Rs 500: Motilal Oswal Stock Research - TopNews",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRnpvQmhhRjRaSWU1UzBxMjdBakZzZC1KRVhXaUM5dDBONk5zTFRUcW9lVWZUVkVQcFRpeHZ2N1E3ei1wZlMwODRZZFZOZ09MUjZLWmoySmdRQ1RHX2VSTFpGaTgzT293d2dGbUc2djE5QklOS013TGtGSVlLWUhiZWpmQ1hCd0F5Umx3U0pIMDctNEhqQV9iUEJmM3laVVJibFNwZ202VWlvdFFJVkdZ?oc=5",
+      "description": "Embassy Office Parks REIT Share Price Target at Rs 500: Motilal Oswal Stock Research &nbsp;&nbsp; TopNews",
+      "source": "TopNews",
+      "publishedAt": "2027-01-01T08:38:40.000Z",
       "city": "India",
       "category": "Market & policy",
       "tone": "neutral",
@@ -204,6 +223,34 @@
         "Embassy Developments"
       ],
       "stream": "reit"
+    },
+    {
+      "id": "8c78f0b3",
+      "title": "Where Should You Buy a Home in Pune in 2026? The Pune Property Guide to 21 Localities - Dailyhunt",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPQlVMa1VGSFh0MzM5REhEa1ZmV1VjNkZGTmM0R3EzR3dGMk5jTHFOaEZkZGc3ZEZLVC1oVFBxLWRMLVVLZE5tdUdKdFI2OHRIdjZvd2RmX1puVV9yUXRFekRKM2x2ZWh6d293VmNKczIyU3lYOEpJckNVRDl5V3A3ZW1rX0pDaWlUS2c4ems2M25kcldETURmOEt1QXc2bzNRZ1IwRzVacmxJNmxFNTRPQjljUjhOdEViVnpzRjkwYnFzQVgtaVdaSENHZTIwZ0lpUTBlSm0wRnhQWjZFcEVoTGxNMEdEMVRrSDNVTlZrdWlOWFJ6LWFDQ2dRY2x1elFwaEFmNVJaUzJhdw?oc=5",
+      "description": "Where Should You Buy a Home in Pune in 2026? The Pune Property Guide to 21 Localities &nbsp;&nbsp; Dailyhunt",
+      "source": "Dailyhunt",
+      "publishedAt": "2027-01-01T07:44:26.000Z",
+      "city": "Pune",
+      "category": "Land & acquisitions",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "land"
+    },
+    {
+      "id": "6ebb6e03",
+      "title": "Hyderabad housing market faces inventory glut in 2027 as premium homes drive demand - The New Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQb1d4YVdhVW1VOWNnQmlfLWZPRm1sVlQ0aU9uYWVOZUhlOV9uamZTSWVEVkpQLU1hRXVjalk1Qm1kcUUtSG9wUFYxaU5La0VqOFBfVWR2TnpRaWVZSDNicWFIMnY2bjJ2YlhxamN1UWFXVFFjWWdsN2xsdHhkNkkzNktEX1ZrMTVTY1lNbWgzNUJvcVExbEoxVzVJTGVfZEtReTZ5UnBiWHRzSXRIQ21KVnBBUFFWNXhHTFNxMDBFa0NqdjVyQ0ZtcjFuMHBkZlM2cDdtZEZXakhzeG9oX3fSAesBQVVfeXFMTlpSTGNoZWlxYklycG0wOXBJRmRsVzh0TUU5cVBIdDdWUFFsWjZraGlXY1lhd00tTnl6NVpBTEtnMVQxYzJCOXhnbnp6YXZkSDIyUmJBcWFsQXVtVUNyVl8zaTdYWEhpT3Nuc09wOUdoV2syVjhJTDgyUkt6MzRya0paV3kyOVRveU12emFUTk82TWhYVUdvdm9tT0VNQzhEOFhpYW9DOTJtbmN6YmtqTUxUWnNxWTA1aWRmb19paEJ5TTNXb1Rabl9sZ2lEWDRhQm0wdnEyRHRLMExpdmRfOVRaSk9YN0h2c0FKUQ?oc=5",
+      "description": "Hyderabad housing market faces inventory glut in 2027 as premium homes drive demand &nbsp;&nbsp; The New Indian Express",
+      "source": "The New Indian Express",
+      "publishedAt": "2027-01-01T03:57:15.000Z",
+      "city": "Hyderabad",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "projects"
     },
     {
       "id": "f97ebdb9",
@@ -232,53 +279,67 @@
       "priority": "normal",
       "entities": [],
       "stream": "funds"
-    },
-    {
-      "id": "d10b8406",
-      "title": "Anubhav Singh Bassi buys Rs. 7 crore apartment at DLF project in Mumbai - The Realty Today",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb0pSbEpPejNPQTc4WTgwaHR0T1NJVGg4ODIxZld4cXhDR3RkcTFob2tSZzlWMEcyOWJCcnVBNlRnSVhKdFRZT3ZUdjhQOG5lNVJ2bVhFb0Y0c0VQaDZYZ2N0NldTamlzRXd3dmFXQ19WaUtIYXQ1RlBOLVMxN0hDakxxM01mWGxIdDJtUmpzejR0UWw4NG1CYUI5VUVHSEU0QmdCRGZKSXV6eWdxNnF5VU5qcXQ?oc=5",
-      "description": "Anubhav Singh Bassi buys Rs. 7 crore apartment at DLF project in Mumbai &nbsp;&nbsp; The Realty Today",
-      "source": "The Realty Today",
-      "publishedAt": "2026-12-31T09:20:06.000Z",
-      "city": "Mumbai",
-      "category": "Land & acquisitions",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [
-        "DLF Limited"
-      ],
-      "stream": "land"
-    },
-    {
-      "id": "9fa3762b",
-      "title": "Indian banks' bad loan ratio falls to 1.5%, but real estate exposure rises: RBI - PropNewsTime",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ1ZveFN5Y3J2c1pIR3lDNFNta0lCMUM5QThMODJhb1l4OVBmaVN0WjdKNWFRbHFpZFhuSUY1bHJXMkFHUkQtcThuLW93cHlTVUU4TnlUbHdaUGpRSjd1TzJMcTU1R09ZNFFvV3RlTGw2T045QkRyYkl1VVFoYl9UWkNwZlA1WnI2MlJFYlRnSC1HUUFzbGsxb3liQi15eDF2cDZvRWhCREd4SVY5N3pZaUtFYjZmbGw1VzFfWjJ2M1RxbUtPeUJR?oc=5",
-      "description": "Indian banks' bad loan ratio falls to 1.5%, but real estate exposure rises: RBI &nbsp;&nbsp; PropNewsTime",
-      "source": "PropNewsTime",
-      "publishedAt": "2026-12-31T04:45:00.000Z",
-      "city": "India",
-      "category": "Capital & lending",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "funds"
-    },
-    {
-      "id": "bbba4aa4",
-      "title": "Beyond Mumbai 3.0, Nine Real Estate Leaders Identify Redevelopment, Commercial Leasing and Emerging Cities as Growth Drivers for 2027 - Prittle Prattle News",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaUlybzJ6emhaSWEwOWh0a25nYVNlTDMwZ01rbktudVJLUzFya1hQUVZWQ0pXQVJzQ3dmSXVxeUJwUlBHOUZ6dVlKejBhNWNnQ2JuSGZtTVhBVkxfMDZJLXk3R3Nva2wxaXNUdVJzQ1E5VGdkM3o2V0F5SWJZUHhERVJxWnhOeVlYZUdNU1NVdG5IMHFKdHJpNmo1ZXNtU1Z2UHdfLXVyQnRycGNrYXh1Z3l0QkR3ZzlaYzZic3BwYkpWZDVRUW5HZGJ2a1VSbmlZSy10bm1IRlloVllKMzZuSnNfOHdSTDB2VkE?oc=5",
-      "description": "Beyond Mumbai 3.0, Nine Real Estate Leaders Identify Redevelopment, Commercial Leasing and Emerging Cities as Growth Drivers for 2027 &nbsp;&nbsp; Prittle Prattle News",
-      "source": "Prittle Prattle News",
-      "publishedAt": "2026-12-30T11:02:15.000Z",
-      "city": "Mumbai",
-      "category": "Company & leadership",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "leadership"
     }
   ],
   "items": [
+    {
+      "id": "ad6099cd",
+      "title": "BMRDA app helps homebuyers verify layout approvals in Bengaluru region - ET Realty",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMTdyemZVcmVwaHo0NUhPTUxhTzhKaHlvdmsyWGdUQUNZZnNMSDBITWZlZWJ3bVdocW4zb1h1NzQ3TWhzekhmbHFsUW04blFQUkxoTEpVQzNvS3M3Yy0zNFhhT3c0WEI4VDB3dDJsZnNzbnBtaWtUVDRJTFpTNU16ZUY1cG9EeDlkZ0tFUTI0eHFfQmxvY0JGRlNFSkhwYk1aWEEtUXZYd3FYcFVzYU5GVS1VUzVSLVpTVldSallvbDBra1lDYm1QUjlUZlR4b2lmT3d5OGNMVdIB3AFBVV95cUxNbVdZaVpDenZpMTE1eGJ5czJ3YWY5c1RPVmQ1T0h2dVppMGkwWThfbWYxZV95R0ZNbWplSV9vZVg3SENmelBpck84cDBnRVY1MWJBcGkxRTRLc3hTRVRvbVR5Q1FlTGViTGdBa2dUcTVGbEJ3SktteVdPb1FOdDRSZ184eVN2ZE1QeTJqM0lJOFM5azA2ZEpkamVXSGltelhKTmQyeHlRZlBSNG83M2ptd3JaZHB3amVOSTBhVXliTC1KZzN6THRLS0V6c2VxSFJBeDNlTU9VWk0tVlJK?oc=5",
+      "description": "BMRDA app helps homebuyers verify layout approvals in Bengaluru region &nbsp;&nbsp; ET Realty",
+      "source": "ET Realty",
+      "publishedAt": "2027-01-02T06:18:55.000Z",
+      "city": "Bengaluru",
+      "category": "Approvals & regulation",
+      "tone": "positive",
+      "priority": "normal",
+      "entities": [],
+      "stream": "policy"
+    },
+    {
+      "id": "71dc378c",
+      "title": "BM Property - Bangalore Mirror",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYXBTWXJrTmdyVDNfSXdKdDVIMElHNk9SMFpTTHNVYU5KNGgyVzk4ejQ4QlRqajFoelVucFVaSkZoSk9PM3ppamhlc2h0eklrcUIzNWNrTU9IdGxsVlNORlRfNGZnMmozaWpoV2hZc25hUzh0SUpuNXVVS0QwdFV2MWZaT1owdGdueFpYR0wxVlhreGZxX05adNIBngFBVV95cUxOWFFfMmF4YnEyVE9HdF9teWtjRWNSSl9CbjdwNUZQa2ZvWTRIWHdXNHAwX1ljX3hJcWhGNHU4ZS15RWplS1pLLXZrOXFiMGxTd3g1RW5ZenlzYkQ4RTRyOHNjRFhTREhIWEwydm5hLUdEYm5LY21LNEVBLWlJeHpZMlRGOGhuMFVKaTlJeHljSllfRldZVDRyX3NxM19rZw?oc=5",
+      "description": "BM Property &nbsp;&nbsp; Bangalore Mirror",
+      "source": "Bangalore Mirror",
+      "publishedAt": "2027-01-02T01:00:00.000Z",
+      "city": "Bengaluru",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "projects"
+    },
+    {
+      "id": "fa3191e3",
+      "title": "Embassy Office Parks REIT Share Price Target at Rs 500: Motilal Oswal Stock Research - TopNews",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRnpvQmhhRjRaSWU1UzBxMjdBakZzZC1KRVhXaUM5dDBONk5zTFRUcW9lVWZUVkVQcFRpeHZ2N1E3ei1wZlMwODRZZFZOZ09MUjZLWmoySmdRQ1RHX2VSTFpGaTgzT293d2dGbUc2djE5QklOS013TGtGSVlLWUhiZWpmQ1hCd0F5Umx3U0pIMDctNEhqQV9iUEJmM3laVVJibFNwZ202VWlvdFFJVkdZ?oc=5",
+      "description": "Embassy Office Parks REIT Share Price Target at Rs 500: Motilal Oswal Stock Research &nbsp;&nbsp; TopNews",
+      "source": "TopNews",
+      "publishedAt": "2027-01-01T08:38:40.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [
+        "Embassy Developments"
+      ],
+      "stream": "reit"
+    },
+    {
+      "id": "8c78f0b3",
+      "title": "Where Should You Buy a Home in Pune in 2026? The Pune Property Guide to 21 Localities - Dailyhunt",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPQlVMa1VGSFh0MzM5REhEa1ZmV1VjNkZGTmM0R3EzR3dGMk5jTHFOaEZkZGc3ZEZLVC1oVFBxLWRMLVVLZE5tdUdKdFI2OHRIdjZvd2RmX1puVV9yUXRFekRKM2x2ZWh6d293VmNKczIyU3lYOEpJckNVRDl5V3A3ZW1rX0pDaWlUS2c4ems2M25kcldETURmOEt1QXc2bzNRZ1IwRzVacmxJNmxFNTRPQjljUjhOdEViVnpzRjkwYnFzQVgtaVdaSENHZTIwZ0lpUTBlSm0wRnhQWjZFcEVoTGxNMEdEMVRrSDNVTlZrdWlOWFJ6LWFDQ2dRY2x1elFwaEFmNVJaUzJhdw?oc=5",
+      "description": "Where Should You Buy a Home in Pune in 2026? The Pune Property Guide to 21 Localities &nbsp;&nbsp; Dailyhunt",
+      "source": "Dailyhunt",
+      "publishedAt": "2027-01-01T07:44:26.000Z",
+      "city": "Pune",
+      "category": "Land & acquisitions",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "land"
+    },
     {
       "id": "1aebe899",
       "title": "Embassy Office Parks REIT Share Price Target at Rs 500: Motilal Oswal Stock Research - topnews.in",
@@ -294,6 +355,20 @@
         "Embassy Developments"
       ],
       "stream": "reit"
+    },
+    {
+      "id": "6ebb6e03",
+      "title": "Hyderabad housing market faces inventory glut in 2027 as premium homes drive demand - The New Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQb1d4YVdhVW1VOWNnQmlfLWZPRm1sVlQ0aU9uYWVOZUhlOV9uamZTSWVEVkpQLU1hRXVjalk1Qm1kcUUtSG9wUFYxaU5La0VqOFBfVWR2TnpRaWVZSDNicWFIMnY2bjJ2YlhxamN1UWFXVFFjWWdsN2xsdHhkNkkzNktEX1ZrMTVTY1lNbWgzNUJvcVExbEoxVzVJTGVfZEtReTZ5UnBiWHRzSXRIQ21KVnBBUFFWNXhHTFNxMDBFa0NqdjVyQ0ZtcjFuMHBkZlM2cDdtZEZXakhzeG9oX3fSAesBQVVfeXFMTlpSTGNoZWlxYklycG0wOXBJRmRsVzh0TUU5cVBIdDdWUFFsWjZraGlXY1lhd00tTnl6NVpBTEtnMVQxYzJCOXhnbnp6YXZkSDIyUmJBcWFsQXVtVUNyVl8zaTdYWEhpT3Nuc09wOUdoV2syVjhJTDgyUkt6MzRya0paV3kyOVRveU12emFUTk82TWhYVUdvdm9tT0VNQzhEOFhpYW9DOTJtbmN6YmtqTUxUWnNxWTA1aWRmb19paEJ5TTNXb1Rabl9sZ2lEWDRhQm0wdnEyRHRLMExpdmRfOVRaSk9YN0h2c0FKUQ?oc=5",
+      "description": "Hyderabad housing market faces inventory glut in 2027 as premium homes drive demand &nbsp;&nbsp; The New Indian Express",
+      "source": "The New Indian Express",
+      "publishedAt": "2027-01-01T03:57:15.000Z",
+      "city": "Hyderabad",
+      "category": "Projects & launches",
+      "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "projects"
     },
     {
       "id": "f97ebdb9",
@@ -519,6 +594,20 @@
       "city": "India",
       "category": "Market & policy",
       "tone": "neutral",
+      "priority": "normal",
+      "entities": [],
+      "stream": "reit"
+    },
+    {
+      "id": "e397d2b0",
+      "title": "GCCs take the largest share of India’s biggest office leases in 2026; Bengaluru and Hyderabad dominate | Real Estate News - Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQY1luR1RlXzhPWXRabHAta0lxMHZPSmpzZDc1ZFkxOURJQVBFYlMtMG54QU9oenRJdUpfT19uQ3VQVTNoMmVjaFM1T2NLWC1NSllCQ2o4YmJHZkNGazFwb2k3Ym4tREdEOXBkN21ETXRUbWNxa21EdmhHMUhVZmlPTnctaUtrUVlOYlFVS1JPN0JobzhUeVRpVVczTE1zSUh3Tmsyb1hyV2xPaVcwbEFwR3NCUUJ6ejRnRDFOVHRXQUlrMWQ5c3h5ZkxHVXdYSldONWlRYkdDV2ZEZ2hLOVk0dFZRSXpZS3hXdm0xRzdkRTlab25GQ01QOdIB_gFBVV95cUxNX19pdWRXTGFYOFRJdF9GeEM1V3BTSXhoNFdCSjVDVDl6c1hRTnFmOTRiQXlRZGUtUm9yaWNtQWlNY0ZmLW5fSzhXVWlrakVWNHcxd3BOSEVKMFh5QnN5ZFpMZE81NFkwRGlOVFRKR3lyZFNsLUVKNkdBaTdtMk9iUDd1SThWMGFpb1BheGQ4a0x3dEQ4eEFQRkpMVkV4SmNpbUNCRUo3Rk5zT3lmb3BSQzZ1UG1aMmZnOVE2UkxHZG1BbzYwQ1M1ckE1ZlZYR3NnVXhjeEpoV0gwenRxdHdnVnEzVU9LWUVDWlNPVjBEbGdFSG84Wi1JRGF4dG5YQQ?oc=5",
+      "description": "GCCs take the largest share of India’s biggest office leases in 2026; Bengaluru and Hyderabad dominate | Real Estate News &nbsp;&nbsp; Hindustan Times",
+      "source": "Hindustan Times",
+      "publishedAt": "2026-12-28T05:52:54.000Z",
+      "city": "India",
+      "category": "Market & policy",
+      "tone": "positive",
       "priority": "normal",
       "entities": [],
       "stream": "reit"
@@ -3892,106 +3981,6 @@
       "priority": "normal",
       "entities": [],
       "stream": "lenders"
-    },
-    {
-      "id": "7c43388f",
-      "title": "DLF gets RERA approval for second phase of Mumbai's The Westpark; launch likely this month - Fortune India",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTWVJNUFZTGtsdXNOUzJTWUtGd3I2LVlCcElyVlVRZlpDcXNnMV9kOG5WbGZWaV9KaHZDaVR2eHFkek9XbkhrODFVSzZiZnRuSDVVRUFjd1RlM1lNNDNSaDNzX21PejR4WnFzWTlVSVIyYXhEdDU2UUk0NUlTMnNvcmxoTUFfcDY4YlVRS090bVZYc0M5ZjdITEV2ZC1HMEJuMEkzSW5NZ185aFJNY1I4WnUtUVdROTNhYzBrTUx0Z3hzTTdjUGdDMkJMaWJHbHZTa2fSAd8BQVVfeXFMUEY3YzhPak5JWHRyc1J6WXFQQ0w2MEdMSi1uMXFndmVRRG8zT09pbWkwMnM1dHNoZWJ2clpMSlNUbm1BUGU4bVI1MTNmczNVUmFnenpRaS1WZTRxS1Y5OG9JaGdGRGItV29ITklhLWhHZVpKcHMwejR2TDg3aXdtS2JtR3hfcGViSG1RUDU5YTVmTmptalNjRjZFZmRILW5qTmdtdk1CX3d1emp0QlBaYzhsSjBNTmxaTlFzdGZkQVNKajhvTjBGRWFuWUFOUlBhblNZa0Jac2w2QUpYa1NzTQ?oc=5",
-      "description": "DLF gets RERA approval for second phase of Mumbai's The Westpark; launch likely this month &nbsp;&nbsp; Fortune India",
-      "source": "Fortune India",
-      "publishedAt": "2026-12-03T08:22:18.000Z",
-      "city": "Mumbai",
-      "category": "Projects & launches",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [
-        "DLF Limited"
-      ],
-      "stream": "projects"
-    },
-    {
-      "id": "fc096511",
-      "title": "Bagmane Prime Office REIT (BSE:544758) - Stock Analysis - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON1RsZjhfdzBWYXVNMTJCRjVRZG90YmxlTEFwelFwdlJQaEFqOVRXOVB0Wi02aGhjeU40VlFqcm5XclpPOU9hVnkzMmpQbXBmOHExbUNEYXN3Z1BpcFAwNnZ1WWZVMXB4SEdaNHJDbkJra1R0QkRHYWRxcXJOWTVFM0o5cDBuWnBxZzRtNUFoTFQ?oc=5",
-      "description": "Bagmane Prime Office REIT (BSE:544758) - Stock Analysis &nbsp;&nbsp; Simply Wall St",
-      "source": "Simply Wall St",
-      "publishedAt": "2026-12-03T08:00:00.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "a4450641",
-      "title": "Hebbal commercial project adds 0.94m sq ft to pipeline - Urban Acres",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWRk9tUFdjTExyWnBNQThHMzFRSUlGamV3c1MxSWlUZm9FR0k3UlFYNF9UMnBudjdyM1hBb1VuMF9IZHI5OXFRTDhUSmsxNDMybEZzVDdlZjZWRkxYRXhHV2w4aGh0R0RiUDZvc3lyaWZKNHFCajdZeUJB?oc=5",
-      "description": "Hebbal commercial project adds 0.94m sq ft to pipeline &nbsp;&nbsp; Urban Acres",
-      "source": "Urban Acres",
-      "publishedAt": "2026-12-03T07:51:33.000Z",
-      "city": "Bengaluru",
-      "category": "Land & acquisitions",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "land"
-    },
-    {
-      "id": "927a47de",
-      "title": "OPINION | What is driving India's real estate investment shift? - Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRmJVR1ZHSVh2REM5SXdBMHNkbmpLakxkeDlPV2tPZVlPRHd5RFNfOWRTVFBTLVlEYUVlNnk5bXdDcmpFaGJKcWp6U1ZxQmtwRUJrUDVxeDlMSURBV0k3UWhleUg3bURZUGtDbjQtdzROemZtb0ZmZE5KRTUyR093OXBCcUxaZjAwcHUtYVpuSjVEWXNvZ2tHbExhTzRiWUpDa2ZJY0sxRHNJMTBC0gGyAUFVX3lxTE9IQ0VFeTFmOGpHYlFwcl8zbW9NT3NoRDBQeXZKdl9iMjZCM2Y2Yk5RRFRiOHlMenRvYkVHSV9wdWNBOFdkTjdKOU94b0pMRHZVR1RTcEd5aEI4QVhrR2xHVG1HN01JejdZdGE4WFdGVkVxUWhDb0ZKQzVzdzl4STJreHIwLVowbVdONWZOWjd4Y3NBS3RCcGVQMUZVN3FQN0dSMnNrNS1tZUlKT1Nob2N0YXc?oc=5",
-      "description": "OPINION | What is driving India's real estate investment shift? &nbsp;&nbsp; Moneycontrol.com",
-      "source": "Moneycontrol.com",
-      "publishedAt": "2026-12-03T04:23:50.000Z",
-      "city": "India",
-      "category": "Capital & lending",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "funds"
-    },
-    {
-      "id": "ccc278eb",
-      "title": "SEBI Pushes REITs and InvITs for Asset Monetisation & Infra Funding - Realty Plus Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMS1yelhVUU16NWpmTTdPelBEbWl0N2dCRHEwSkpCa1RiTHZMVFE4aXE1bjRTT2FuUDNENnM3V3FYdEd3Sm8xcEVwVGZXQUZtRmlKNkYyeDdQeS1McUR0MXFCZUp5ZWFBcmZRYldtSXpOMEFnM2drTWdqY2xiQ3AycXFhZzBCS05abEZ1RHRtdG5ra0pjU3M3bEgtdWJGRlI3czhwd01KUkI2NlNOdGRqV18tSVI3T3du?oc=5",
-      "description": "SEBI Pushes REITs and InvITs for Asset Monetisation & Infra Funding &nbsp;&nbsp; Realty Plus Magazine",
-      "source": "Realty Plus Magazine",
-      "publishedAt": "2026-12-03T03:33:42.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
-    },
-    {
-      "id": "9025ad9c",
-      "title": "WS Industries approves binding term sheet for Chennai senior living project - scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRG5rT0xTRGNEVklsWnloQTFNMlpDSDF2N0Yyam5rOVE1Yk1QWHloeUMyc19va0xHOFVsdC1CUl9Ga2Jmd0tkZW1ESnI3OVcwT0MxTnFMdFNjWUI0ZzdUbFYyMW13d3EwNVpDTkNxYnV6TUx3NFRxQ1VaWkdpQWxqS3lFb0pER2MtWWlYdHBMSHlVREhzVHVKZnA0LXVOX1BmazF3VjVvSmI2WEtMMkNfdTU0UWhEa29MVGpIUUc1V3FqLVZrM003VnRSdk9SbWdKazFsSHZiRnl5ZURteFdadDUzOFFBaUE?oc=5",
-      "description": "WS Industries approves binding term sheet for Chennai senior living project &nbsp;&nbsp; scanx.trade",
-      "source": "scanx.trade",
-      "publishedAt": "2026-12-02T21:30:53.000Z",
-      "city": "Chennai",
-      "category": "Land & acquisitions",
-      "tone": "positive",
-      "priority": "normal",
-      "entities": [],
-      "stream": "land"
-    },
-    {
-      "id": "67209ab2",
-      "title": "SEBI proposes to cut REIT and InvIT listing timeline to three days - PropNewsTime",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRWwxT213dUdTWHRvVk43Z0x6Wjc1QmxtTWNiMzBOcng0MW0yR1JtYmdQR2ZJZWJ3OGNxaGw0RmFRZENaWmxZRnpNVm9NalEwbkhfdUFaLTJ4R0ktY1hfckR3TW5iUGdhVk9Cb09BRWxCRW5YNFJGNjg2SXQtNFlfcGFsZ2hLTklYSnU1WmJfZWlVZzRBRm44ZlFjdW1HN3J5bFRrZ29ZUzMzV05OOU5ubDNhbmpIR2EtM0E?oc=5",
-      "description": "SEBI proposes to cut REIT and InvIT listing timeline to three days &nbsp;&nbsp; PropNewsTime",
-      "source": "PropNewsTime",
-      "publishedAt": "2026-12-02T14:01:46.000Z",
-      "city": "India",
-      "category": "Market & policy",
-      "tone": "neutral",
-      "priority": "normal",
-      "entities": [],
-      "stream": "reit"
     }
   ]
 }
